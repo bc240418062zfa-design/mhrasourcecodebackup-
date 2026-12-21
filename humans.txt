@@ -2,8 +2,10 @@
   Co-Founder & Principal Systems Architect: M. Matti ul Hasnain
   Co-Founder & Operations Director: Omema Iqbal
   Organization: MIHORA.TECH (PRIVATE) LIMITED
-  Command Hubs: London (UK) & Islamabad (Pakistan)
-  Contact: hr@mihora.tech | dispatch@mihora.tech
+  Command Hubs: London (UK) & Systems Hub
+  Contact: hello@mihora.tech | info@mihora.tech | contact@mihora.tech | support@mihora.tech
+  Careers: careers@mihora.tech | Sales: sales@mihora.tech | Marketing: marketing@mihora.tech
+  HR: hr@mihora.tech | Dispatch: dispatch@mihora.tech
 
 /* SITE */
   Canonical URL: https://mihora.tech/

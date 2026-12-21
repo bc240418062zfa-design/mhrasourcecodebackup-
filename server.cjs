@@ -81,8 +81,8 @@ var FALLBACK_DISPATCHES = [
     category: "DATACENTER & FIBER",
     publishedDate: "August 2026",
     summary: "Field data confirms dual-homed diverse terrestrial routing over disparate geographic fault lines mitigates 99.8% of subsea cable cut transit interruptions between Europe and Central Asia.",
-    keyFinding: "Sub-85ms roundtrip latency achieved between London and Islamabad corridors",
-    relevance: "Confirms the strategic geographic thesis behind MIHORA\u2019s London-Islamabad dual command hubs.",
+    keyFinding: "Sub-85ms roundtrip latency achieved between London and our Systems Hub corridors",
+    relevance: "Confirms the strategic geographic thesis behind MIHORA\u2019s London\u2013Systems Hub dual command hubs.",
     url: "https://subtelforum.com"
   }
 ];
