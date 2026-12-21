@@ -55,7 +55,7 @@ const ALLIANCE_TRACKS = [
       'White-label or co-branded physical infrastructure and distributed software engineering delivery for global consultancies requiring verified execution capability.',
     points: [
       'Clear non-compete governance overseen by Executive Operations',
-      'Shared UK (London) and Pakistan (Islamabad) follow-the-sun shifts',
+      'Shared UK (London) and Systems Hub follow-the-sun shifts',
       'Strict NDA containment and full client source ownership handoffs',
     ],
   },
@@ -184,7 +184,7 @@ export default function Partnerships() {
           </Reveal>
           <Reveal delay={0.08}>
             <p className="text-base text-slate-300 max-w-2xl mx-auto">
-              Connect directly with our London and Islamabad partner operations teams at{' '}
+              Connect directly with our London and Systems Hub partner operations teams at{' '}
               <a href="mailto:hr@mihora.tech" className="text-amber-400 font-semibold hover:underline">
                 hr@mihora.tech
               </a>{' '}

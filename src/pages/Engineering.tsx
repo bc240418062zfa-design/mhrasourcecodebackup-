@@ -82,7 +82,7 @@ const layerData: Record<number, LayerSpec> = {
     kpi1: '0.00%',
     kpi1Sub: 'Target packet drop under SLA',
     kpi2: '< 18.5 ms',
-    kpi2Sub: 'Cross-hub London-Islamabad transport RTT',
+    kpi2Sub: 'Cross-hub London–Systems Hub transport RTT',
   },
   6: {
     code: 'Layer 06 · Compute & NVMe Storage',
@@ -125,7 +125,7 @@ const layerData: Record<number, LayerSpec> = {
     title: 'Operations Layer',
     tier: '24/7 Dual-Hub Custody',
     description:
-      'Around-the-clock engineering observation uniting optical, thermal, and microservice traces across our synchronized London and Islamabad watchdesks.',
+      'Around-the-clock engineering observation uniting optical, thermal, and microservice traces across our synchronized London and our Systems Hub watchdesks.',
     tags: ['Prometheus / OTel', 'Grafana Dashboards', 'Sub-15m P1 Escalation', 'CVE Automation', 'DR Drills'],
     kpi1: '< 15 Mins',
     kpi1Sub: 'Guaranteed P1 incident containment SLA',
@@ -168,7 +168,7 @@ export default function Engineering() {
             <div className="lg:col-span-4 bg-white/[0.04] p-5 rounded-2xl border border-white/15 space-y-3 backdrop-blur-md">
               <div className="flex items-center justify-between text-xs font-mono">
                 <span className="text-amber-400 font-bold uppercase">Stack Architecture</span>
-                <span className="text-slate-400">London &amp; Islamabad</span>
+                <span className="text-slate-400">London &amp; Systems Hub</span>
               </div>
               <div className="grid grid-cols-2 divide-x divide-white/15 border border-white/15 bg-black/30 rounded-xl overflow-hidden">
                 <div className="p-3.5">
@@ -358,7 +358,7 @@ export default function Engineering() {
               },
               {
                 img: VISUAL_ASSETS.sovereignCommandHub,
-                alt: 'London and Islamabad synchronized NOC command studio',
+                alt: 'London and our Systems Hub synchronized NOC command studio',
                 title: 'Command Telemetry & NOC',
                 desc: 'Live ingestion of PDU thermals, optical transceiver light levels, and microservice tail latency traces.',
                 spec: 'Follow-the-Sun Dual-Hub Watchdesk',
@@ -442,7 +442,7 @@ export default function Engineering() {
                 num: '05',
                 title: 'Maintain Accountability After Launch',
                 tag: 'Multi-Year Continuity',
-                desc: 'Cutover is day zero of runtime custody. Our London and Islamabad teams stand behind every deployment with contracted 24/7 telemetry.',
+                desc: 'Cutover is day zero of runtime custody. Our London and our Systems Hub teams stand behind every deployment with contracted 24/7 telemetry.',
               },
             ].map((axiom) => (
               <div

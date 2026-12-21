@@ -32,8 +32,8 @@ const SYSTEM_NODES: SystemNode[] = [
   },
   {
     id: 'node-isb-01',
-    name: 'Islamabad Sovereign Datacenter Cluster',
-    location: 'Islamabad, Pakistan (Tier IV National Sovereign Facility)',
+    name: 'Systems Hub Sovereign Datacenter Cluster',
+    location: 'Systems Hub (Tier IV National Sovereign Facility)',
     type: 'Primary Compute & Air-Gapped Core',
     status: 'operational',
     uptime90Days: 100.0,
@@ -43,7 +43,7 @@ const SYSTEM_NODES: SystemNode[] = [
   {
     id: 'node-dwdm-ring',
     name: 'Trans-Continental Optical DWDM Backbone',
-    location: 'London <-> Islamabad Trans-Eurasian Fiber Highway',
+    location: 'London <-> Systems Hub Trans-Eurasian Fiber Highway',
     type: 'Optical Transport (Layer 1)',
     status: 'operational',
     uptime90Days: 99.998,
@@ -63,7 +63,7 @@ const SYSTEM_NODES: SystemNode[] = [
   {
     id: 'node-sre-desk',
     name: '24/7 Sovereign SRE Watchdesk & Kinetic Dispatch',
-    location: 'Dual Command Centers (London & Islamabad)',
+    location: 'Dual Command Centers (London & Systems Hub)',
     type: 'Human-in-the-Loop Operations',
     status: 'operational',
     uptime90Days: 100.0,
@@ -87,7 +87,7 @@ export default function Status() {
   const [refreshing, setRefreshing] = useState(false);
   const [telemetryValues, setTelemetryValues] = useState({
     londonPing: 18.2,
-    islamabadPing: 8.4,
+    systemsPing: 8.4,
     transContinentalLatency: 82.6,
     pueIndex: 1.14,
     activeThroughput: 4.86,
@@ -103,7 +103,7 @@ export default function Status() {
     setTimeout(() => {
       setTelemetryValues({
         londonPing: Number((17.5 + Math.random() * 1.5).toFixed(1)),
-        islamabadPing: Number((7.8 + Math.random() * 1.2).toFixed(1)),
+        systemsPing: Number((7.8 + Math.random() * 1.2).toFixed(1)),
         transContinentalLatency: Number((81.8 + Math.random() * 1.6).toFixed(1)),
         pueIndex: Number((1.13 + Math.random() * 0.02).toFixed(2)),
         activeThroughput: Number((4.8 + Math.random() * 0.25).toFixed(2)),
@@ -147,7 +147,7 @@ export default function Status() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
-                  Real-time operational status, network latency benchmarks, and 90-day SLA telemetry across MIHORA’s dual command hubs in London (UK) and Islamabad (Pakistan).
+                  Real-time operational status, network latency benchmarks, and 90-day SLA telemetry across MIHORA’s dual command hubs in London (UK) and our Systems Hub.
                 </p>
               </Reveal>
             </div>
@@ -180,7 +180,7 @@ export default function Status() {
             </div>
 
             <div className="p-3.5 bg-black/45 rounded-xl border border-white/15 space-y-1">
-              <div className="text-[10px] text-slate-400 uppercase font-semibold">LON - ISB RTT</div>
+              <div className="text-[10px] text-slate-400 uppercase font-semibold">LON - SYS RTT</div>
               <div className="text-lg font-extrabold text-sky-400 tabular-nums">{telemetryValues.transContinentalLatency} ms</div>
               <div className="text-[10px] text-slate-400">Protected Terrestrial</div>
             </div>
@@ -213,14 +213,14 @@ export default function Status() {
           <div className="relative rounded-2xl overflow-hidden border border-white/15 aspect-[16/5] sm:aspect-[21/5] bg-[#080d18]">
             <img
               src={VISUAL_ASSETS.sovereignCommandHub}
-              alt="MIHORA.TECH Dual-Hub Network Operations Command Desk in London and Islamabad"
+              alt="MIHORA.TECH Dual-Hub Network Operations Command Desk in London and our Systems Hub"
               className="w-full h-full object-cover"
             />
             <div data-photo-overlay="true" className="contents">
               <div className="absolute inset-0 bg-gradient-to-r from-[#060a14]/90 via-[#060a14]/55 to-transparent" />
               <div className="absolute inset-y-0 left-5 sm:left-7 flex flex-col justify-center space-y-1 max-w-lg">
                 <span className="font-mono text-[11px] uppercase tracking-widest text-amber-400 font-bold">
-                  Watchdesk Visual Telemetry · UK-LON-01 ↔ PK-ISB-01
+                  Watchdesk Visual Telemetry · UK-LON-01 ↔ SYS-01
                 </span>
                 <span className="font-headline text-base sm:text-xl font-bold text-white">
                   Continuous 24/7/365 NOC &amp; Physical OTDR Monitoring
@@ -334,7 +334,7 @@ export default function Status() {
 
               <div className="p-4 bg-surface-container rounded-xl border border-outline/20 space-y-1.5">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 font-mono text-on-surface-variant">
-                  <span className="text-primary font-semibold">[Completed Maintenance] Islamabad Tier-IV Generator Load Testing</span>
+                  <span className="text-primary font-semibold">[Completed Maintenance] Systems Hub Tier-IV Generator Load Testing</span>
                   <span>September 04, 2026 · 01:00 - 02:30 UTC</span>
                 </div>
                 <p className="text-on-surface-variant text-sm leading-relaxed">

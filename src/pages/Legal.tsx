@@ -100,7 +100,7 @@ export default function Legal() {
                   At MIHORA.TECH (Private) Limited, data sovereignty is treated as an architectural boundary. Personal and enterprise inquiry records submitted through our contact or procurement portals are processed solely for technical scoping, dispatch coordination, and contracted SLA fulfillment.
                 </p>
                 <p>
-                  We operate in strict conformance with UK-GDPR, EU-GDPR, and applicable regional data protection regulations across our London and Islamabad hubs. Production telemetry streams processed on behalf of managed clients remain strictly sandboxed within contracted jurisdictional boundaries.
+                  We operate in strict conformance with UK-GDPR, EU-GDPR, and applicable regional data protection regulations across our London and Systems Hub hubs. Production telemetry streams processed on behalf of managed clients remain strictly sandboxed within contracted jurisdictional boundaries.
                 </p>
                 <p>
                   Requests for data access, correction, or erasure may be directed to{' '}

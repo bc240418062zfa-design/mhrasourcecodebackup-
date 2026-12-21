@@ -15,6 +15,7 @@ import {
   AnimatedCounter,
 } from '../components/MotionPrimitives';
 import { playUiChime } from '../utils/audio';
+import { COMPANY_CONTACT_EMAILS } from '../config/contact';
 
 export default function Company() {
   return (
@@ -39,7 +40,7 @@ export default function Company() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Operating synchronized command hubs in London (United Kingdom) and Islamabad (Pakistan), MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
+                  Operating synchronized command hubs in London (United Kingdom) and our Systems Hub, MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
                 </p>
               </Reveal>
 
@@ -65,7 +66,7 @@ export default function Company() {
                 <div className="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                   <img
                     src={VISUAL_ASSETS.sovereignCommandHub}
-                    alt="MIHORA.TECH engineering operations studio across London and Islamabad"
+                    alt="MIHORA.TECH engineering operations studio across London and our Systems Hub"
                     className="w-full aspect-[4/3] object-cover"
                   />
                 </div>
@@ -77,7 +78,7 @@ export default function Company() {
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 border border-white/15 bg-black/35 rounded-xl overflow-hidden">
             <div className="p-5 space-y-1">
               <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Command Hubs</div>
-              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">LON + ISB</div>
+              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">LON + SYS</div>
             </div>
             <div className="p-5 space-y-1">
               <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Architectural Span</div>
@@ -134,7 +135,7 @@ export default function Company() {
                       />
                       <div className="text-right font-mono text-xs">
                         <div className="text-primary font-bold uppercase tracking-wider">Co-Founder · Principal Architect</div>
-                        <div className="text-on-surface-variant mt-1">UK &amp; Pakistan Engineering Labs</div>
+                        <div className="text-on-surface-variant mt-1">UK &amp; Systems Hub Engineering Labs</div>
                       </div>
                     </div>
                     <div>
@@ -146,7 +147,7 @@ export default function Company() {
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the UK, EMEA, and Pakistan.
+                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the UK, EMEA, and Systems Hub.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
@@ -288,7 +289,7 @@ export default function Company() {
                 Global Operating Model
               </h2>
               <p className="text-base text-on-surface-variant">
-                Two primary command centers in London and Islamabad coordinate engineering design, continuous monitoring, and global field dispatch.
+                Two primary command centers in London and our Systems Hub coordinate engineering design, continuous monitoring, and global field dispatch.
               </p>
             </div>
           </Reveal>
@@ -310,12 +311,12 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <div className="flex items-center justify-between font-mono text-xs text-primary font-bold uppercase">
-                  <span>PK · Systems &amp; R&amp;D Labs</span>
+                  <span>SYS · Systems &amp; R&amp;D Labs</span>
                   <MapPin size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">Islamabad Hub (UTC+5)</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Systems Hub (UTC+5)</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Blue Area, Islamabad 44000. Core systems R&amp;D, distributed backend engineering, hardware burn-in testing, and 24/7 watchdesk operations.
+                  Core systems R&amp;D, distributed backend engineering, hardware burn-in testing, and 24/7 watchdesk operations.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -334,6 +335,14 @@ export default function Company() {
             </StaggerItem>
           </StaggerGrid>
 
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 pt-2 text-sm">
+            {COMPANY_CONTACT_EMAILS.map((entry) => (
+              <span key={entry.address}>
+                <span className="text-on-surface-variant">{entry.label}: </span>
+                <a href={`mailto:${entry.address}`} className="text-primary font-semibold hover:underline">{entry.address}</a>
+              </span>
+            ))}
+          </div>
           <div className="flex flex-wrap justify-center gap-3 pt-4">
             <Link
               to="/our-story/"

@@ -80,7 +80,7 @@ export default function Resources() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in London and Islamabad—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
+                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in London and our Systems Hub—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
                 </p>
               </Reveal>
             </div>

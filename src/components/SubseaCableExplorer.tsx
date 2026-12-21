@@ -24,24 +24,24 @@ const TRANSIT_ROUTES: CableRoute[] = [
     id: 'route-terrestrial',
     name: 'Trans-Eurasian Terrestrial Sovereign Backbone',
     type: 'Terrestrial Dark Fiber',
-    span: 'Islamabad (Pakistan) ↔ Central Asia ↔ Western Europe ↔ London (UK)',
+    span: 'Systems Hub ↔ Central Asia ↔ Western Europe ↔ London (UK)',
     lengthKm: 8900,
     capacityTbps: 38.4,
     latencyMs: 78.4,
-    landingStations: ['Islamabad Sovereign Cluster', 'Tashkent Repeater', 'Frankfurt IX', 'London Telehouse'],
+    landingStations: ['Systems Hub Sovereign Cluster', 'Tashkent Repeater', 'Frankfurt IX', 'London Telehouse'],
     sovereignRating: 'Tier-1 Air-Gap Immune',
     description: 'Direct inland buried fiber optic highway traversing sovereign landmasses. Completely immune to maritime anchor drags, undersea seismic tremors, and naval choke point interdictions.',
     primaryUseCase: 'Defense telemetry, central bank real-time gross settlement (RTGS), zero-exposure diplomatic comms.'
   },
   {
     id: 'route-peace',
-    name: 'PEACE Subsea Cable System (Pakistan-Europe-Africa)',
+    name: 'PEACE Subsea Cable System (Europe-Africa)',
     type: 'Subsea Optical Cable',
-    span: 'Gwadar & Karachi (Pakistan) ↔ Djibouti ↔ Egypt ↔ Marseille ↔ London',
+    span: 'Regional landing stations ↔ Djibouti ↔ Egypt ↔ Marseille ↔ London',
     lengthKm: 15000,
     capacityTbps: 96.0,
     latencyMs: 82.2,
-    landingStations: ['Gwadar Landing Station', 'Karachi Landing Hub', 'Marseille MRS1', 'London Slough'],
+    landingStations: ['Regional Landing Station', 'Regional Landing Hub', 'Marseille MRS1', 'London Slough'],
     sovereignRating: 'Tier-2 High Sovereign',
     description: 'Ultra-high-density 200G PAM4 coherent subsea trunk providing high-throughput transit between South Asia, the Mediterranean basin, and Western Europe.',
     primaryUseCase: 'High-bandwidth enterprise peering, cloud replication, sovereign academic research exchange.'
@@ -50,24 +50,24 @@ const TRANSIT_ROUTES: CableRoute[] = [
     id: 'route-smw5',
     name: 'SMW5 (South East Asia - Middle East - Western Europe)',
     type: 'Subsea Optical Cable',
-    span: 'Karachi (Pakistan) ↔ Arabian Gulf ↔ Red Sea ↔ Sicily ↔ Marseille',
+    span: 'Regional landing station ↔ Arabian Gulf ↔ Red Sea ↔ Sicily ↔ Marseille',
     lengthKm: 20000,
     capacityTbps: 24.0,
     latencyMs: 89.6,
-    landingStations: ['Karachi Hub', 'Fujairah', 'Suez Canal Diversion', 'Palermo Landing'],
+    landingStations: ['Regional Landing Hub', 'Fujairah', 'Suez Canal Diversion', 'Palermo Landing'],
     sovereignRating: 'Tier-2 Protected Standard',
     description: 'Multi-party consortium trans-oceanic trunk line utilized by MIHORA for bulk data egress redundancy and diverse regional peering.',
     primaryUseCase: 'Global internet transit, fallback content delivery, wholesale data carrier interconnect.'
   },
   {
     id: 'route-domestic-ring',
-    name: 'Pakistan National Sovereign Dark Fiber Ring',
+    name: 'Sovereign Dark Fiber Ring',
     type: 'Terrestrial Dark Fiber',
-    span: 'Islamabad ↔ Rawalpindi ↔ Lahore ↔ Multan ↔ Karachi ↔ Gwadar',
+    span: 'Systems Hub ↔ Regional Core Node ↔ Cable Gateway ↔ Landing Station',
     lengthKm: 2400,
     capacityTbps: 64.0,
     latencyMs: 11.4,
-    landingStations: ['Islamabad Command Hub', 'Lahore Core Node', 'Karachi Cable Gateway', 'Gwadar Free Zone'],
+    landingStations: ['Systems Command Hub', 'Regional Core Node', 'Regional Cable Gateway', 'Regional Landing Station'],
     sovereignRating: 'Tier-1 Air-Gap Immune',
     description: 'Continuous G.652D/G.657A2 singlemode dark fiber ring with dedicated core-alignment splices (≤ 0.03 dB) and autonomous optical protection switching (OPS).',
     primaryUseCase: 'Inter-datacenter replication, sovereign government cloud, national financial switch rails.'
@@ -125,7 +125,7 @@ export function SubseaCableExplorer() {
               Subsea Cable &amp; Terrestrial Sovereign Fiber Explorer
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-3xl">
-              Inspect the physical fiber optic pathways connecting MIHORA’s dual command hubs in London (UK) and Islamabad (Pakistan) across maritime subsea cables and overland dark fiber rings.
+              Inspect the physical fiber optic pathways connecting MIHORA’s dual command hubs in London (UK) and our Systems Hub across maritime subsea cables and overland dark fiber rings.
             </p>
           </div>
 

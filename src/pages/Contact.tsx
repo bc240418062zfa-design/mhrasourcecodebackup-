@@ -10,6 +10,7 @@ import {
 } from '../components/MotionPrimitives';
 import { playUiChime } from '../utils/audio';
 import { VISUAL_ASSETS } from '../assets/visuals';
+import { CONTACT_EMAILS } from '../config/contact';
 
 interface ContactFormData {
   fullName: string;
@@ -82,7 +83,7 @@ export default function Contact() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our dual-hub London &amp; Islamabad engineering leads for mission-critical systems deployment.
+                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our dual-hub London &amp; Systems Hub engineering leads for mission-critical systems deployment.
                 </p>
               </Reveal>
             </div>
@@ -146,14 +147,14 @@ export default function Contact() {
               <SpotlightSurface className="surface-card rounded-2xl overflow-hidden">
                 <div className="relative h-28 w-full overflow-hidden border-b border-outline/15">
                   <img
-                    src={VISUAL_ASSETS.islamabadEngineeringHub}
-                    alt="MIHORA.TECH Islamabad Blue Area Systems Architecture and Optical Hub"
+                    src={VISUAL_ASSETS.systemsEngineeringHub}
+                    alt="MIHORA.TECH Systems Hub Systems Architecture and Optical Hub"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                     <span className="absolute bottom-2 left-5 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                      PK-ISB-01 &middot; Core Systems Hub
+                      SYS-01 &middot; Core Systems Hub
                     </span>
                   </div>
                 </div>
@@ -164,13 +165,13 @@ export default function Contact() {
                       Systems &amp; R&amp;D Center · UTC+5
                     </div>
                     <h2 className="font-headline text-base text-on-surface font-bold">
-                      Pakistan Systems Hub (Islamabad)
+                      Systems Hub
                     </h2>
                     <p className="text-sm text-on-surface-variant">
-                      Blue Area, Islamabad 44000 — Core Systems Architecture, Simulation Labs &amp; 24/7 SRE Telemetry
+                      Core Systems Architecture, Simulation Labs &amp; 24/7 SRE Telemetry
                     </p>
                     <p className="font-mono text-[11px] text-on-surface-variant pt-0.5 tabular-nums">
-                      33.6844° N · 73.0479° E
+                      Systems Architecture & Optical Labs
                     </p>
                   </div>
                 </div>
@@ -189,15 +190,23 @@ export default function Contact() {
               <SpotlightSurface className="surface-card p-6 rounded-2xl flex gap-4 items-start">
                 <Mail className="text-primary mt-0.5 shrink-0" size={22} />
                 <div className="space-y-1">
-                  <h2 className="font-headline text-base text-on-surface font-bold">Direct Executive &amp; Dispatch Mail</h2>
-                  <div className="flex flex-wrap gap-4 font-mono text-sm">
-                    <a href="mailto:hr@mihora.tech" className="text-primary hover:underline font-semibold">
-                      hr@mihora.tech
-                    </a>
-                    <a href="mailto:dispatch@mihora.tech" className="text-secondary hover:underline font-semibold">
-                      dispatch@mihora.tech
-                    </a>
-                  </div>
+                  <h2 className="font-headline text-base text-on-surface font-bold">Direct Contact Directory</h2>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 font-mono text-sm pt-1">
+                    {CONTACT_EMAILS.map((entry) => (
+                      <li key={entry.address}>
+                        <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">{entry.label} · {entry.purpose}</span>
+                        <a href={`mailto:${entry.address}`} className="text-primary hover:underline font-semibold break-all">
+                          {entry.address}
+                        </a>
+                      </li>
+                    ))}
+                    <li>
+                      <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">Dispatch · Emergency field SLA</span>
+                      <a href="mailto:dispatch@mihora.tech" className="text-secondary hover:underline font-semibold break-all">
+                        dispatch@mihora.tech
+                      </a>
+                    </li>
+                  </ul>
                   <p className="font-mono text-[11px] text-on-surface-variant pt-0.5">
                     Encrypted intake · P99 response window &lt; 2 business hours
                   </p>

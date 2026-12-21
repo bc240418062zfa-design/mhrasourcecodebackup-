@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, Globe, Plane, Home, Send, CheckCircle2, X, Briefcase, ArrowRight } from 'lucide-react';
 import { playUiChime } from '../utils/audio';
+import { contactByLabel } from '../config/contact';
 import { VISUAL_ASSETS } from '../assets/visuals';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
@@ -17,7 +18,7 @@ const OPEN_CADRES = [
   { role: 'Sr. Distributed Systems Engineer', loc: 'UK / Remote', div: 'Digital Engineering' },
   { role: 'Lead Field Technician (Cabling & Racks)', loc: 'EMEA / On-Site', div: 'Physical Optics' },
   { role: 'Automation Architect (Python / K8s)', loc: 'Global', div: 'Automation & AI' },
-  { role: 'NOC Telemetry Specialist', loc: 'UK / PK Hubs', div: '24/7 SRE Operations' },
+  { role: 'NOC Telemetry Specialist', loc: 'UK / Systems Hubs', div: '24/7 SRE Operations' },
 ];
 
 export default function Careers() {
@@ -59,7 +60,7 @@ export default function Careers() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Briefcase size={14} />
-                  <span>Engineering Recruitment · UK &amp; Pakistan Hubs</span>
+                  <span>Engineering Recruitment · UK &amp; Systems Hub</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
@@ -75,12 +76,20 @@ export default function Careers() {
               <Reveal delay={0.15}>
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <a
-                    href="mailto:hr@mihora.tech"
+                    href={`mailto:${contactByLabel('Careers').address}`}
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-6 py-3 btn-primary-gradient text-sm font-semibold rounded-lg transition-all shadow-sm"
                   >
                     <Mail size={16} />
-                    <span>Apply Direct: hr@mihora.tech</span>
+                    <span>Apply Direct: {contactByLabel('Careers').address}</span>
+                  </a>
+                  <a
+                    href={`mailto:${contactByLabel('HR').address}`}
+                    onClick={() => playUiChime('click')}
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-white/[0.04] border border-white/15 text-white text-sm font-semibold rounded-lg transition-all"
+                  >
+                    <Mail size={16} />
+                    <span>HR: {contactByLabel('HR').address}</span>
                   </a>
                 </div>
               </Reveal>
@@ -89,14 +98,14 @@ export default function Careers() {
             <div className="lg:col-span-5 space-y-4">
               <div className="relative aspect-[16/8] rounded-2xl overflow-hidden border border-white/15 bg-[#080d18]">
                 <img
-                  src={VISUAL_ASSETS.islamabadEngineeringHub}
+                  src={VISUAL_ASSETS.systemsEngineeringHub}
                   alt="MIHORA.TECH Engineering Labs and Systems Architecture Studio"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/85 via-transparent to-transparent" />
                   <span className="absolute bottom-2.5 left-4 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                    London City Road &middot; Islamabad Blue Area
+                    London City Road &middot; Systems Hub
                   </span>
                 </div>
               </div>
@@ -250,7 +259,7 @@ export default function Careers() {
                 Global Relocation &amp; Deployment Support
               </h2>
               <p className="text-sm sm:text-base text-on-surface-variant">
-                We recruit experienced engineering talent globally and sponsor relocation across our United Kingdom and Pakistan dual hubs or active client operational zones.
+                We recruit experienced engineering talent globally and sponsor relocation across our United Kingdom and Systems Hub dual hubs or active client operational zones.
               </p>
             </div>
           </Reveal>

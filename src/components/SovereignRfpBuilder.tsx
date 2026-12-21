@@ -7,7 +7,7 @@ import { playUiChime } from '../utils/audio';
 
 interface RfpState {
   sector: 'Banking & Financial Core' | 'Defense & National Air-Gap' | 'AI Accelerated Compute' | 'Telco DWDM Core';
-  hubLocation: 'Dual Synchronized (London + Islamabad)' | 'London Command Hub' | 'Islamabad Sovereign Cluster';
+  hubLocation: 'Dual Synchronized (London + Systems Hub)' | 'London Command Hub' | 'Systems Hub Sovereign Cluster';
   rackCount: number;
   powerKwPerRack: number;
   tierLevel: 'Tier IV 2(N+1) Fault-Tolerant' | 'Tier III 2N Concurrently Maintainable';
@@ -19,7 +19,7 @@ interface RfpState {
 export function SovereignRfpBuilder() {
   const [rfp, setRfp] = useState<RfpState>({
     sector: 'Banking & Financial Core',
-    hubLocation: 'Dual Synchronized (London + Islamabad)',
+    hubLocation: 'Dual Synchronized (London + Systems Hub)',
     rackCount: 16,
     powerKwPerRack: 12,
     tierLevel: 'Tier IV 2(N+1) Fault-Tolerant',
@@ -160,9 +160,9 @@ export function SovereignRfpBuilder() {
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-space-xs">
                   {[
-                    'Dual Synchronized (London + Islamabad)',
+                    'Dual Synchronized (London + Systems Hub)',
                     'London Command Hub',
-                    'Islamabad Sovereign Cluster'
+                    'Systems Hub Sovereign Cluster'
                   ].map((hub) => (
                     <button
                       key={hub}
@@ -453,7 +453,7 @@ export function SovereignRfpBuilder() {
                     RFP DISPATCHED SUCCESSFULLY: {generatedRefId}
                   </h4>
                   <p className="text-xs text-on-surface-variant max-w-lg mx-auto font-sans">
-                    Your architecture specification has been received at the London and Islamabad command desks. A designated Principal Systems Architect will reach out within 4 business hours.
+                    Your architecture specification has been received at the London and our Systems Hub command desks. A designated Principal Systems Architect will reach out within 4 business hours.
                   </p>
                 </div>
               )}

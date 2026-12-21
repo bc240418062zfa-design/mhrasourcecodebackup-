@@ -31,7 +31,7 @@
 ### 🌐 Dual Synchronized Command Centers
 Operating continuous synchronized engineering centers across two strategic geopolitical hubs:
 1. **London Command Hub (United Kingdom):** Primary European network architecture, enterprise governance, high-density client advisory, and financial infrastructure monitoring.
-2. **Islamabad Command Hub (Pakistan):** High-cadence physical field deployment, round-the-clock site reliability engineering (SRE), SCADA telemetry labs, and hardware fabrication bridges.
+2. **Systems Command Hub:** High-cadence physical field deployment, round-the-clock site reliability engineering (SRE), SCADA telemetry labs, and hardware fabrication bridges.
 
 ---
 
@@ -111,7 +111,7 @@ mihora-tech/
 │   │   ├── Documentation.tsx   # Comprehensive systems codex & hardware guides
 │   │   ├── FAQ.tsx             # Official verified knowledge base
 │   │   ├── Careers.tsx         # Engineering cadre recruitment
-│   │   ├── Contact.tsx         # Direct dispatch to London & Islamabad hubs
+│   │   ├── Contact.tsx         # Direct dispatch to London & Systems Hub
 │   │   └── Legal.tsx           # SOC 2 Type II, ISO 27001, and sovereignty terms
 │   ├── App.tsx                 # Root application wrapper & route matrix
 │   ├── main.tsx                # Client entry point
@@ -180,9 +180,11 @@ For urgent systems architecture consultations, datacenter infrastructure dispatc
 
 * **Executive Dispatch:** [dispatch@mihora.tech](mailto:dispatch@mihora.tech)
 * **Human Resources & Cadre:** [hr@mihora.tech](mailto:hr@mihora.tech)
+* **General:** [hello@mihora.tech](mailto:hello@mihora.tech) · **Information:** [info@mihora.tech](mailto:info@mihora.tech) · **Contact:** [contact@mihora.tech](mailto:contact@mihora.tech) · **Support:** [support@mihora.tech](mailto:support@mihora.tech)
+* **Careers:** [careers@mihora.tech](mailto:careers@mihora.tech) · **Sales:** [sales@mihora.tech](mailto:sales@mihora.tech) · **Marketing:** [marketing@mihora.tech](mailto:marketing@mihora.tech)
 * **Official Website:** [https://mihora.tech](https://mihora.tech)
 * **London Command Center:** EC2A 4NE, Greater London, United Kingdom
-* **Islamabad Command Center:** Blue Area Financial & Commercial District, Islamabad, Pakistan
+* **Systems Command Center:** Systems Architecture & Optical Labs
 
 ---
 
@@ -190,4 +192,4 @@ For urgent systems architecture consultations, datacenter infrastructure dispatc
 
 © 2026 **MIHORA.TECH**. All rights reserved.  
 Founded and stewarded by **M. Matti ul Hasnain** & **Omema Iqbal**.  
-Unauthorized reproduction, extraction of proprietary 9-layer architectural blueprints, or reverse engineering of sovereign systems telemetry protocols is strictly prohibited under international copyright laws and UK/Pakistan dual sovereign jurisdictions.
+Unauthorized reproduction, extraction of proprietary 9-layer architectural blueprints, or reverse engineering of sovereign systems telemetry protocols is strictly prohibited under international copyright laws and international sovereign jurisdictions.

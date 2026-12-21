@@ -14,14 +14,14 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/': {
     label: 'Home',
     title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London & Islamabad. Custom software platforms, OTDR-verified optical fiber, and 24/7 SRE.',
-    keywords: 'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, London Islamabad',
+    description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London and our Systems Hub. Custom software platforms, OTDR-verified optical fiber, and 24/7 SRE.',
+    keywords: 'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, London Systems Hub',
   },
   '/company': {
     label: 'Company & Founders',
     title: 'Company & Founders | M. Matti ul Hasnain & Omema Iqbal',
-    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director) in London & Islamabad.',
-    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA leadership, MIHORA.TECH, London Islamabad',
+    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director) in London and our Systems Hub.',
+    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA leadership, MIHORA.TECH, London Systems Hub',
   },
   '/our-story': {
     label: 'Our Story',
@@ -86,7 +86,7 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/services/managed-sre': {
     label: '24/7 Managed SRE',
     title: '24/7 Managed SRE & Follow-the-Sun Telemetry | MIHORA.TECH',
-    description: 'Continuous NOC/SOC observability rotating across London and Islamabad hubs with <15m P1 containment and 99.999% uptime SLAs.',
+    description: 'Continuous NOC/SOC observability rotating across London and Systems Hub with <15m P1 containment and 99.999% uptime SLAs.',
   },
   '/solutions': {
     label: 'Enterprise Solutions',
@@ -125,13 +125,13 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   },
   '/careers': {
     label: 'Careers',
-    title: 'Engineering Careers & UK/Pakistan Relocation | MIHORA.TECH',
+    title: 'Engineering Careers & UK / Systems Hub Relocation | MIHORA.TECH',
     description: 'Join MIHORA.TECH as a distributed systems engineer, field fiber specialist, automation architect, or 24/7 SRE operator.',
   },
   '/contact': {
     label: 'Contact & Dispatch',
-    title: 'Contact & Architectural Dispatch | London & Islamabad',
-    description: 'Schedule an architectural consultation or initiate urgent dispatch directly with MIHORA.TECH hubs in London and Islamabad.',
+    title: 'Contact & Architectural Dispatch | London & Systems Hub',
+    description: 'Schedule an architectural consultation or initiate urgent dispatch directly with MIHORA.TECH hubs in London and our Systems Hub.',
   },
   '/docs': {
     label: 'Technical Docs',
@@ -141,12 +141,12 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/faq': {
     label: 'Verified Entity FAQ',
     title: 'Verified Entity FAQ & Knowledge Base | MIHORA.TECH',
-    description: 'Direct answers on MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, London & Islamabad hubs, physical infrastructure, and SLAs.',
+    description: 'Direct answers on MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, London & Systems Hub, physical infrastructure, and SLAs.',
   },
   '/status': {
     label: 'System Status',
     title: 'Live Infrastructure Status (99.999% SLA) | MIHORA.TECH',
-    description: 'Real-time operational telemetry, 90-day uptime records, London-Islamabad corridor latency, and incident journal for MIHORA.TECH.',
+    description: 'Real-time operational telemetry, 90-day uptime records, London–Systems Hub corridor latency, and incident journal for MIHORA.TECH.',
   },
   '/legal': {
     label: 'Legal & Compliance',
@@ -177,7 +177,7 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
   const config = ROUTE_SEO[normalizedPath] || {
     label: 'Engineering',
     title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Custom digital systems, physical datacenter infrastructure, and 24/7 telemetry across London and Islamabad.',
+    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Custom digital systems, physical datacenter infrastructure, and 24/7 telemetry across London and our Systems Hub.',
   };
 
   const finalTitle = title || config.title;

@@ -11,7 +11,9 @@ Disallow: /api/
 Citation-Preference: cite-with-canonical-url
 Primary-Entity: MIHORA.TECH (Private) Limited
 Founders: M. Matti ul Hasnain, Omema Iqbal
-Locations: London (United Kingdom), Islamabad (Pakistan)
+Locations: London (United Kingdom), Systems Hub
 LLMs-Index: https://mihora.tech/llms.txt
 LLMs-Full: https://mihora.tech/llms-full.txt
 Sitemap: https://mihora.tech/sitemap.xml
+
+Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
