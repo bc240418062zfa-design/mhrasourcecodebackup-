@@ -175,7 +175,7 @@ const pillarDetails: Record<string, PillarDetail> = {
     telemetry: 'Synthetic Probing & P99 Tail Tracking',
     sla: '99.999% SRE SLA',
     overview:
-      'Follow-the-sun Site Reliability Engineering operating seamlessly across London and Islamabad watchdesks.',
+      'Follow-the-sun Site Reliability Engineering operating seamlessly across London and our Systems Hub watchdesks.',
     deliverables: [
       'Embedded Tier-3 SRE rotation covering UK and South Asia timezones',
       'Sub-15-minute P1 incident containment guarantees',
@@ -316,7 +316,7 @@ Contact: hr@mihora.tech`;
                 </div>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Combined hardware &amp; software accountability spanning London (UK) and Islamabad (Pakistan) command hubs.
+                Combined hardware &amp; software accountability spanning London (UK) and our Systems Hub command hubs.
               </p>
             </div>
           </div>

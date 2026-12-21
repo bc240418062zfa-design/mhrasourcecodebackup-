@@ -32,7 +32,7 @@ const COMPARISON_ROWS = [
   },
   {
     criterion: 'Operational Response Structure',
-    mihora: 'Synchronized London (UTC+0) & Islamabad (UTC+5) SRE watchdesks',
+    mihora: 'Synchronized London (UTC+0) & Systems Hub (UTC+5) SRE watchdesks',
     hyperscale: 'Tiered ticket queues without dedicated physical dispatch rigs',
     agency: 'Business-hours support; no 4-hour emergency hardware break-fix',
   },

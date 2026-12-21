@@ -30,7 +30,7 @@ const CASE_STUDIES: CaseStudy[] = [
     challenge:
       'Offshore public cloud latency averaged 340 ms, violating national regulatory data localization laws and exposing the clearing backbone to geopolitical disruption and submarine cable bottlenecks.',
     solution:
-      'Engineered a dual-site synchronous active-active Tier IV datacenter cluster in Islamabad and Karachi. Deployed dedicated physical FIPS 140-3 HSM hardware, sub-1ms deterministic database consensus, and dual-homed dark fiber links.',
+      'Engineered a dual-site synchronous active-active Tier IV datacenter cluster across dual sites. Deployed dedicated physical FIPS 140-3 HSM hardware, sub-1ms deterministic database consensus, and dual-homed dark fiber links.',
     architecture: [
       'Active-Active Synchronous Replication across 1,200 km Protected Dark Fiber',
       'Hardware-Enforced Microsecond Cryptographic Signing with Thales HSMs',

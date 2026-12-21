@@ -54,7 +54,7 @@ const CONTROL_LAYERS = [
       'Strict regional data residency pinning for UK-GDPR, EU-GDPR, and sovereign banking mandates',
       'Zero-egress private LLM inference nodes preventing proprietary data exposure to external APIs',
       'Automated CIS Level 2 continuous posture verification across host OS and Kubernetes nodes',
-      'Cryptographically signed incident timelines and full audit trails across London & Islamabad NOCs',
+      'Cryptographically signed incident timelines and full audit trails across London & Systems Hub NOCs',
     ],
   },
 ];
@@ -264,7 +264,7 @@ export default function Security() {
                   24/7 Dual-Hub SOC
                 </h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Continuous intrusion correlation across London and Islamabad watchdesks with rapid
+                  Continuous intrusion correlation across London and our Systems Hub watchdesks with rapid
                   packet quarantine capabilities.
                 </p>
               </SpotlightSurface>

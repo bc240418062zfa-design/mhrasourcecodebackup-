@@ -34,11 +34,11 @@ const CHAPTERS = [
   },
   {
     phase: 'Chapter 02 · Dual-Hub Synchrony',
-    title: 'London (UTC+0) & Islamabad (UTC+5) Command Continuity',
+    title: 'London (UTC+0) & Systems Hub (UTC+5) Command Continuity',
     summary:
       'Rather than concentrating single-point-of-failure talent or relying on outsourced night shifts, MIHORA.TECH structured two synchronized primary engineering hubs spanning EMEA and South Asia.',
     detail:
-      'London anchors EMEA enterprise delivery, UK-GDPR compliance governance, and IXP carrier peering from 128 City Road. Islamabad anchors core systems engineering R&D, optical calibration labs, and follow-the-sun Site Reliability Operations.',
+      'London anchors EMEA enterprise delivery, UK-GDPR compliance governance, and IXP carrier peering from 128 City Road. The Systems Hub anchors core systems engineering R&D, optical calibration labs, and follow-the-sun Site Reliability Operations.',
     link: { label: 'View Live Hub Telemetry', path: '/status' },
   },
   {
@@ -70,7 +70,7 @@ export default function OurStory() {
     <div className="flex flex-col w-full">
       <SEOHead
         title="Our Story | Founding Doctrine & Dual-Hub Engineering | MIHORA.TECH"
-        description="Discover why M. Matti ul Hasnain and Omema Iqbal co-founded MIHORA.TECH to unify software architecture, physical datacenter infrastructure, and 24/7 operations across London and Islamabad."
+        description="Discover why M. Matti ul Hasnain and Omema Iqbal co-founded MIHORA.TECH to unify software architecture, physical datacenter infrastructure, and 24/7 operations across London and our Systems Hub."
         canonicalPath="/our-story"
         schemaData={SCHEMA_OUR_STORY}
       />
@@ -107,7 +107,7 @@ export default function OurStory() {
                 <div className="flex flex-wrap items-center gap-6 pt-2 border-t border-outline/15 text-xs font-mono text-on-surface-variant">
                   <span>UK HUB: LONDON EC2A</span>
                   <span className="text-outline">/</span>
-                  <span>PK HUB: ISLAMABAD 44000</span>
+                  <span>SYSTEMS HUB</span>
                   <span className="text-outline">/</span>
                   <span className="text-primary font-bold">100% CLIENT IP CUSTODY</span>
                 </div>
@@ -192,19 +192,19 @@ export default function OurStory() {
               <SpotlightSurface className="surface-card rounded-2xl overflow-hidden h-full flex flex-col">
                 <div className="aspect-[16/9] overflow-hidden border-b border-outline/15">
                   <img
-                    src={VISUAL_ASSETS.islamabadEngineeringHub}
-                    alt="Islamabad Blue Area systems engineering and optical calibration studio"
+                    src={VISUAL_ASSETS.systemsEngineeringHub}
+                    alt="Systems Hub systems engineering and optical calibration studio"
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.03]"
                   />
                 </div>
                 <div className="p-7 space-y-4 flex-1 flex flex-col justify-between">
                   <div className="space-y-2.5">
                     <div className="flex items-center justify-between font-mono text-xs text-primary font-bold">
-                      <span>PK-ISB-01 · UTC+5</span>
-                      <span>Blue Area, Islamabad 44000</span>
+                      <span>SYS-01 · UTC+5</span>
+                      <span>Systems Architecture & Optical Labs</span>
                     </div>
                     <h3 className="font-headline text-2xl font-bold text-on-surface">
-                      Islamabad Systems Architecture &amp; Optical Labs
+                      Systems Architecture &amp; Optical Labs
                     </h3>
                     <p className="text-sm text-on-surface-variant leading-relaxed">
                       Houses core distributed systems engineering, hardware calibration rigs, fusion
@@ -213,7 +213,7 @@ export default function OurStory() {
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between text-xs font-mono text-on-surface-variant">
-                    <span>Jurisdiction: Pakistan</span>
+                    <span>Systems & Optical Labs</span>
                     <Link to="/services/field-engineering/" className="text-primary font-semibold hover:underline">
                       Field Dispatch Rig Spec →
                     </Link>

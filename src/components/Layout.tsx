@@ -12,6 +12,7 @@ import { BrandLogo } from './BrandLogo';
 import { SEOHead } from './SEOHead';
 import { ScrollProgressBar } from './MotionPrimitives';
 import { queryAIEngine, type AIResponse } from './AIEngine';
+import { FOOTER_CONTACT_EMAILS } from '../config/contact';
 
 interface SearchItem {
   title: string;
@@ -25,7 +26,7 @@ const SEARCH_CATALOG: SearchItem[] = [
   { title: 'Automation & Applied Intelligence', category: 'Services', path: '/services/automation-intelligence/', description: 'Deterministic Kafka/Temporal orchestration, Modbus SCADA bridges, and private inference' },
   { title: 'Physical Datacenter Infrastructure', category: 'Services', path: '/services/physical-infrastructure/', description: 'Tier III/IV server racks, OS2 fiber splicing (<=0.03 dB), EVPN-VXLAN, and 2N ATS power' },
   { title: 'Tactical Field Engineering Rigs', category: 'Services', path: '/services/field-engineering/', description: '4-hour emergency SLA dispatch, EXFO OTDR & Fluke DSX-8000 certification, and NEMA CCTV' },
-  { title: 'Managed Technology & 24/7 SRE', category: 'Services', path: '/services/managed-sre/', description: 'Follow-the-sun London & Islamabad NOC/SOC oversight with 99.999% uptime orchestration' },
+  { title: 'Managed Technology & 24/7 SRE', category: 'Services', path: '/services/managed-sre/', description: 'Follow-the-sun London & Systems Hub NOC/SOC oversight with 99.999% uptime orchestration' },
   { title: 'How It Works — 5-Phase Methodology', category: 'Methodology', path: '/how-it-works/', description: 'Discovery, 9-layer blueprinting, hardware/software fabrication, zero-downtime cutover, and 24/7 SRE' },
   { title: 'Enterprise Case Studies & Benchmarks', category: 'Case Studies', path: '/case-studies/', description: 'National interbank RTGS repatriation, 1,400 km DWDM corridor, and substation SCADA air-gaps' },
   { title: 'Engineering Knowledge Hub & Standards', category: 'Resources', path: '/resources/', description: 'Optical splice budgets (TIA-568-D), Uptime Tier downtime math, whitepapers, and tools' },
@@ -34,13 +35,13 @@ const SEARCH_CATALOG: SearchItem[] = [
   { title: '9-Layer Sovereign Architecture Stack', category: 'Engineering', path: '/engineering/#architecture', description: 'Silicon substrates to cloud telemetry full-span technical model' },
   { title: 'Subsea Cable & Terrestrial Fiber Explorer', category: 'Engineering', path: '/engineering/#subsea-cable-explorer', description: 'Interactive global maritime optical cables, PEACE, SMW5, and terrestrial dark fiber rings' },
   { title: 'Industries & Regulated Sectors', category: 'Industries', path: '/industries/', description: 'Financial Settlement, Healthcare Diagnostics, Energy SCADA, Logistics, Telecom, and Enterprise' },
-  { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London (UK) and Islamabad (Pakistan)' },
+  { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London (UK) and our Systems Hub' },
   { title: 'Technical Documentation Codex', category: 'Docs', path: '/docs/', description: 'Authoritative engineering codex covering cabling tolerances, kernel tuning, and hub quorum' },
   { title: 'Engineering Papers & Live Research', category: 'Insights', path: '/insights/', description: 'Empirical systems research, whitepapers, and grounded industry intelligence' },
   { title: 'Verified Entity FAQs', category: 'FAQ', path: '/faq/', description: 'Direct answers on MIHORA.TECH governance, founders, global hubs, and service SLAs' },
   { title: 'Infrastructure Status & Telemetry', category: 'Status', path: '/status/', description: 'Live 99.999% operational record, PUE metrics, and dual-hub corridor latency' },
-  { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in UK & Pakistan' },
-  { title: 'Contact & Direct Dispatch', category: 'Contact', path: '/contact/', description: 'Engage London or Islamabad architecture teams or initiate urgent field dispatch' },
+  { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in UK & Systems Hub' },
+  { title: 'Contact & Direct Dispatch', category: 'Contact', path: '/contact/', description: 'Engage London or Systems Hub architecture teams or initiate urgent field dispatch' },
   { title: 'Our Story & Founding Thesis', category: 'Company', path: '/our-story/', description: 'Origin story of M. Matti ul Hasnain & Omema Iqbal uniting glass optics and cloud architecture' },
   { title: 'Zero-Trust Security & Compliance Center', category: 'Security', path: '/security/', description: 'FIPS 140-3 HSM key custody, optical SCADA diodes, ISO 27001 & UK-GDPR governance' },
   { title: 'SLA, Optical Fiber & TCO Calculators', category: 'Tools', path: '/tools/', description: 'Interactive downtime budget, TIA-568-D link attenuation, and 5-year TCO estimators' },
@@ -84,7 +85,7 @@ const NAV_GROUPS: NavGroup[] = [
       { label: '02 · Automation & Intelligence', desc: 'Event orchestration, SCADA bridges & private AI', path: '/services/automation-intelligence/' },
       { label: '03 · Physical Infrastructure', desc: 'Tier III/IV server racks, OS2 fiber & 2N power', path: '/services/physical-infrastructure/' },
       { label: '04 · Tactical Field Engineering', desc: '4-hour emergency SLA, OTDR splicing & Fluke certification', path: '/services/field-engineering/' },
-      { label: '05 · 24/7 Managed SRE', desc: 'Follow-the-sun London & Islamabad NOC/SOC telemetry', path: '/services/managed-sre/' },
+      { label: '05 · 24/7 Managed SRE', desc: 'Follow-the-sun London & Systems Hub NOC/SOC telemetry', path: '/services/managed-sre/' },
     ],
     featured: {
       kicker: 'Full-Stack Accountability',
@@ -138,14 +139,14 @@ const NAV_GROUPS: NavGroup[] = [
     primaryPath: '/company/',
     items: [
       { label: 'Company & Founders', desc: 'M. Matti ul Hasnain & Omema Iqbal · Dual-Hub Leadership', path: '/company/' },
-      { label: 'Our Story & Founding Thesis', desc: 'How London & Islamabad became one unified spine', path: '/our-story/', badge: 'Story' },
+      { label: 'Our Story & Founding Thesis', desc: 'How London & Systems Hub became one unified spine', path: '/our-story/', badge: 'Story' },
       { label: 'Strategic Partnerships', desc: 'Carrier peering, sovereign colocation & hardware OEMs', path: '/partnerships/' },
       { label: 'Press Kit & Citations', desc: 'Official vector marks, entity bio & technical references', path: '/press/' },
-      { label: 'Engineering Careers', desc: 'Open technical positions & UK/Pakistan relocation', path: '/careers/' },
+      { label: 'Engineering Careers', desc: 'Open technical positions & UK / Systems Hub relocation', path: '/careers/' },
     ],
     featured: {
       kicker: 'Executive Governance',
-      title: 'London (UK) & Islamabad (Pakistan)',
+      title: 'London (UK) & Systems Hub',
       detail: 'Synchronized follow-the-sun command hubs uniting systems architecture under unified engineering custody.',
       ctaLabel: 'Meet the Founders',
       ctaPath: '/company/#leadership',
@@ -193,7 +194,7 @@ const MOBILE_NAV_LINKS = [
   { label: 'Press Kit & Citations', path: '/press/', icon: FileText, desc: 'Media boilerplate, marks & BibTeX references' },
   { label: 'Infrastructure Status', path: '/status/', icon: Activity, desc: 'Live 99.999% SLA & dual-hub telemetry' },
   { label: 'Verified Entity FAQ', path: '/faq/', icon: HelpCircle, desc: 'Direct answers & corporate governance' },
-  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Engineering roles across UK & Pakistan' },
+  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Engineering roles across UK & Systems Hub' },
 ];
 
 export default function Layout() {
@@ -208,7 +209,7 @@ export default function Layout() {
   const [aiResponse, setAiResponse] = useState<AIResponse | null>(null);
   const [isAiProcessing, setIsAiProcessing] = useState(false);
   const [timeLondon, setTimeLondon] = useState('');
-  const [timeIslamabad, setTimeIslamabad] = useState('');
+  const [timeSystems, setTimeSystems] = useState('');
 
   const navContainerRef = useRef<HTMLDivElement>(null);
   const closeTimeoutRef = useRef<number | null>(null);
@@ -217,7 +218,7 @@ export default function Layout() {
     const updateClocks = () => {
       const now = new Date();
       setTimeLondon(now.toLocaleTimeString('en-GB', { timeZone: 'Europe/London', hour12: false }));
-      setTimeIslamabad(now.toLocaleTimeString('en-GB', { timeZone: 'Asia/Karachi', hour12: false }));
+      setTimeSystems(now.toLocaleTimeString('en-GB', { timeZone: 'Etc/GMT-5', hour12: false }));
     };
     updateClocks();
     const timer = setInterval(updateClocks, 1000);
@@ -582,8 +583,8 @@ export default function Layout() {
                 <span className="font-bold text-on-surface">{timeLondon || '00:00:00'}</span>
               </div>
               <div>
-                <span className="text-on-surface-variant">Islamabad (UTC+5): </span>
-                <span className="font-bold text-on-surface">{timeIslamabad || '05:00:00'}</span>
+                <span className="text-on-surface-variant">Systems Hub (UTC+5): </span>
+                <span className="font-bold text-on-surface">{timeSystems || '05:00:00'}</span>
               </div>
             </div>
 
@@ -869,7 +870,7 @@ export default function Layout() {
                 Sovereign Digital Systems &amp; Physical Infrastructure
               </p>
               <p className="text-sm text-slate-400 leading-relaxed">
-                Operating synchronized engineering command hubs in London (UK) and Islamabad (Pakistan) with global physical field and 24/7 SRE delivery.
+                Operating synchronized engineering command hubs in London (UK) and our Systems Hub with global physical field and 24/7 SRE delivery.
               </p>
             </div>
 
@@ -880,8 +881,8 @@ export default function Layout() {
                 <span className="text-slate-500 ml-1">UTC+0</span>
               </div>
               <div className="px-4 py-3">
-                <span className="text-slate-400">Islamabad (PK): </span>
-                <span className="font-bold text-white tabular-nums">{timeIslamabad || '05:00:00'}</span>
+                <span className="text-slate-400">Systems Hub: </span>
+                <span className="font-bold text-white tabular-nums">{timeSystems || '05:00:00'}</span>
                 <span className="text-slate-500 ml-1">UTC+5</span>
               </div>
               <div className="px-4 py-3 flex items-center">
@@ -960,9 +961,19 @@ export default function Layout() {
                   <div className="text-xs">128 City Road, EC2A 2NX</div>
                 </div>
                 <div>
-                  <div className="font-semibold text-white text-xs">Islamabad, Pakistan</div>
-                  <div className="text-xs">Blue Area, Islamabad 44000</div>
+                  <div className="font-semibold text-white text-xs">Systems Hub</div>
+                  <div className="text-xs">Systems Architecture & Optical Labs</div>
                 </div>
+                <ul className="space-y-1 pt-1">
+                  {FOOTER_CONTACT_EMAILS.map((entry) => (
+                    <li key={entry.address} className="text-xs">
+                      <span className="text-slate-500">{entry.label}: </span>
+                      <a href={`mailto:${entry.address}`} className="text-amber-400 font-semibold hover:underline">
+                        {entry.address}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
                 <div className="pt-1">
                   <Link
                     to="/contact/"

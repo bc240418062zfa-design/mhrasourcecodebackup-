@@ -49,7 +49,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     iconKey: 'terminal',
     responseSla: 'Sub-2ms P99 API routing',
     availabilityTarget: '99.999% Multi-Region Quorum',
-    deliveryHubs: 'London (UK) & Islamabad (PK)',
+    deliveryHubs: 'London (UK) & Systems Hub',
     techStack: ['TypeScript', 'React 19', 'Go 1.23', 'Rust', 'PostgreSQL', 'Apache Kafka', 'gRPC', 'Kubernetes'],
     deliverables: [
       {
@@ -98,7 +98,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
       },
       {
         question: 'How does MIHORA achieve sub-millisecond API reliability?',
-        answer: 'By pairing compiled Go/Rust backend services with binary gRPC transport, hardware-tuned kernel TCP parameters, and co-located caching topologies across our London and Islamabad engineering clusters.'
+        answer: 'By pairing compiled Go/Rust backend services with binary gRPC transport, hardware-tuned kernel TCP parameters, and co-located caching topologies across our London and Systems Hub engineering clusters.'
       }
     ],
     relatedSlugs: ['automation-intelligence', 'managed-sre']
@@ -119,7 +119,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     iconKey: 'bot',
     responseSla: 'Sub-5ms PLC / edge polling loop',
     availabilityTarget: '99.99% Deterministic Delivery',
-    deliveryHubs: 'London (UK) & Islamabad (PK)',
+    deliveryHubs: 'London (UK) & Systems Hub',
     techStack: ['Apache Kafka', 'Temporal', 'Python 3.12', 'PyTorch', 'Modbus TCP', 'OPC-UA', 'ClickHouse', 'Vector Search'],
     deliverables: [
       {
@@ -189,7 +189,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     iconKey: 'server',
     responseSla: 'Insertion loss ≤ 0.03–0.05 dB',
     availabilityTarget: 'Tier III / Tier IV 2(N+1)',
-    deliveryHubs: 'UK, EMEA, Pakistan & Global Dispatch',
+    deliveryHubs: 'UK, EMEA, Systems Hub & Global Dispatch',
     techStack: ['Arista / Cisco', 'EVPN-VXLAN', 'NVMe-oF SAN', 'Single-Mode OS2', 'Cat6A STP', 'Proxmox / KVM', 'FIPS 140-3 HSM'],
     deliverables: [
       {
@@ -259,7 +259,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     iconKey: 'wrench',
     responseSla: '4-Hour Emergency On-Site Dispatch',
     availabilityTarget: 'Zero-Gap Regional Rig Readiness',
-    deliveryHubs: 'UK, EMEA & Pakistan Field Corridors',
+    deliveryHubs: 'UK, EMEA & Systems Hub Field Corridors',
     techStack: ['Fujikura 90S+', 'EXFO OTDR', 'Fluke DSX-8000', 'NDAA IP CCTV', 'CBRS Private 5G', 'NEMA-4X Enclosures'],
     deliverables: [
       {
@@ -308,7 +308,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
       },
       {
         question: 'Do field teams coordinate directly with software SREs?',
-        answer: 'Yes. Every field deployment is coordinated in real time with our London and Islamabad NOC watchdesks so physical rack handoffs are immediately verified in live telemetry.'
+        answer: 'Yes. Every field deployment is coordinated in real time with our London and Systems Hub NOC watchdesks so physical rack handoffs are immediately verified in live telemetry.'
       }
     ],
     relatedSlugs: ['physical-infrastructure', 'managed-sre']
@@ -321,20 +321,20 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     shortTitle: 'Managed SRE',
     tagline: 'Follow-the-sun NOC/SOC oversight, automated anomaly remediation, and zero-downtime lifecycle management.',
     summary:
-      'Continuous operational custody synchronized across London (UTC+0) and Islamabad (UTC+5)—monitoring network thermals, P99 latency, CVE patches, and multi-region disaster recovery.',
+      'Continuous operational custody synchronized across London (UTC+0) and Systems Hub (UTC+5)—monitoring network thermals, P99 latency, CVE patches, and multi-region disaster recovery.',
     overview:
       'Systems reliability is maintained after launch, not during a sales pitch. Under the operational governance of Co-Founder Omema Iqbal and Principal Architect M. Matti ul Hasnain, MIHORA’s dual-hub watchdesks monitor every physical sensor and software pod around the clock.',
     heroImage: VISUAL_ASSETS.sovereignCommandHub,
-    heroAlt: 'Synchronized London and Islamabad network operations console monitoring 24/7 telemetry',
+    heroAlt: 'Synchronized London and our Systems Hub network operations console monitoring 24/7 telemetry',
     iconKey: 'headset',
     responseSla: 'Sub-15 Minute P1 Containment',
     availabilityTarget: '99.999% Service Level Objective',
-    deliveryHubs: 'Synchronized Dual-Hub Watchdesk (LON + ISB)',
+    deliveryHubs: 'Synchronized Dual-Hub Watchdesk (LON + SYS)',
     techStack: ['Prometheus', 'OpenTelemetry', 'Grafana', 'Thanos', 'Wazuh SIEM', 'BGP Flowspec', 'Vault'],
     deliverables: [
       {
         title: 'Follow-the-Sun Tier-3 SRE Rotation',
-        detail: 'Active engineering oversight rotating seamlessly between London and Islamabad command desks.'
+        detail: 'Active engineering oversight rotating seamlessly between London and our Systems Hub command desks.'
       },
       {
         title: 'Continuous Thermal, Optical & App Telemetry',
@@ -352,7 +352,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     benchmarks: [
       { label: 'Mean Time to Detect', value: '42 sec', note: 'Continuous 500ms synthetic probing' },
       { label: 'Incident Containment', value: '< 15 min', note: 'Direct L3 engineer escalation' },
-      { label: 'Hub Quorum Failover', value: '< 120 ms', note: 'London-Islamabad active telemetry sync' }
+      { label: 'Hub Quorum Failover', value: '< 120 ms', note: 'London–Systems Hub active telemetry sync' }
     ],
     comparisonRows: [
       {
@@ -368,12 +368,12 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
       {
         capability: 'Global Coverage',
         standardVendor: 'Single-timezone staffed office hours',
-        mihoraStandard: 'Synchronized London (UK) & Islamabad (PK) 24/7 rotation'
+        mihoraStandard: 'Synchronized London (UK) & Systems Hub 24/7 rotation'
       }
     ],
     faqs: [
       {
-        question: 'How do the London and Islamabad hubs coordinate 24/7 Managed SRE?',
+        question: 'How do the London and Systems Hub coordinate 24/7 Managed SRE?',
         answer: 'Both hubs run synchronized telemetry ingestion pipelines on a follow-the-sun shift handover. If either hub experiences regional carrier disruption, the secondary node retains full operational custody within 120 milliseconds.'
       },
       {

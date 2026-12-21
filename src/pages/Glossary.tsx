@@ -70,7 +70,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
     relatedLabel: 'Security Control Matrix',
   },
   {
-    term: 'Follow-the-Sun SRE (London UTC+0 / Islamabad UTC+5)',
+    term: 'Follow-the-Sun SRE (London UTC+0 / Systems Hub UTC+5)',
     category: 'Operations & SRE',
     definition:
       'Continuous 24/7 operational custody model rotating active Site Reliability Engineering and NOC/SOC incident watchdesks seamlessly across daylight hours in geographically separated time zones.',
@@ -92,7 +92,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: 'Distributed Systems',
     definition:
       'Network addressing technique announcing identical IP prefixes from geographically distributed Points of Presence so Border Gateway Protocol automatically routes users to the nearest healthy node.',
-    mihoraSpec: 'Active sub-second transit convergence across LON, ISB, DXB, and SIN nodes.',
+    mihoraSpec: 'Active sub-second transit convergence across LON, SYS, DXB, and SIN nodes.',
     relatedPath: '/case-studies',
     relatedLabel: 'Enterprise Network Deployments',
   },

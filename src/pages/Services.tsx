@@ -228,7 +228,7 @@ const serviceNodes: ServiceNode[] = [
     icon: HardHat, tags: ['24/7 Shift Rotation'],
     latency: '< 15 Min On-Site Action', redundancy: 'Overlapping Shift Handover', sla: '100% Staffed Presence',
     capacity: 'Full Facility Stewardship',
-    deliverables: ['Embedded L2/L3 site engineers daily', 'Scheduled thermal & optical inspection logs', 'Direct voice bridge to London & Islamabad NOC', 'Managed vendor escort & rack access control']
+    deliverables: ['Embedded L2/L3 site engineers daily', 'Scheduled thermal & optical inspection logs', 'Direct voice bridge to London & Systems Hub NOC', 'Managed vendor escort & rack access control']
   },
 
   // MANAGED
@@ -266,8 +266,8 @@ const serviceNodes: ServiceNode[] = [
   },
   {
     id: '5.5', division: 'managed', intents: ['SUPPORT', 'OPTIMIZE'], name: '24/7 Dual-Hub SRE',
-    desc: 'Continuous Site Reliability Engineering rotating smoothly between London (UK) and Islamabad (Pakistan).',
-    icon: Users, tags: ['LON + ISB Watchdesk'],
+    desc: 'Continuous Site Reliability Engineering rotating smoothly between London (UK) and our Systems Hub.',
+    icon: Users, tags: ['LON + SYS Watchdesk'],
     latency: '< 15 Min P1 Containment', redundancy: 'Dual-Hub Synchronized Ops', sla: '99.999% Objective',
     capacity: 'Mission-Critical Scale',
     deliverables: ['Embedded SREs managing production reliability', 'Blameless incident post-mortems within 24h', 'Error budget & canary release enforcement', 'Automated runbooks eliminating manual toil']
@@ -355,7 +355,7 @@ Source: https://mihora.tech/services`;
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">Operating Hubs</span>
-                  <span className="font-bold text-white">London + Islamabad</span>
+                  <span className="font-bold text-white">London + Systems Hub</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">Service Objective</span>
