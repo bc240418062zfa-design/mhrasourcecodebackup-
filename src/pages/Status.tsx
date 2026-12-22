@@ -32,8 +32,8 @@ const SYSTEM_NODES: SystemNode[] = [
   },
   {
     id: 'node-isb-01',
-    name: 'Systems Hub Sovereign Datacenter Cluster',
-    location: 'Systems Hub (Tier IV National Sovereign Facility)',
+    name: 'US Hub Sovereign Datacenter Cluster',
+    location: 'US Hub (Tier IV National Sovereign Facility)',
     type: 'Primary Compute & Air-Gapped Core',
     status: 'operational',
     uptime90Days: 100.0,
@@ -43,7 +43,7 @@ const SYSTEM_NODES: SystemNode[] = [
   {
     id: 'node-dwdm-ring',
     name: 'Trans-Continental Optical DWDM Backbone',
-    location: 'London <-> Systems Hub Trans-Eurasian Fiber Highway',
+    location: 'London <-> US Hub Trans-Eurasian Fiber Highway',
     type: 'Optical Transport (Layer 1)',
     status: 'operational',
     uptime90Days: 99.998,
@@ -63,7 +63,7 @@ const SYSTEM_NODES: SystemNode[] = [
   {
     id: 'node-sre-desk',
     name: '24/7 Sovereign SRE Watchdesk & Kinetic Dispatch',
-    location: 'Dual Command Centers (London & Systems Hub)',
+    location: 'Dual Command Centers (London & US Hub)',
     type: 'Human-in-the-Loop Operations',
     status: 'operational',
     uptime90Days: 100.0,
@@ -147,7 +147,7 @@ export default function Status() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
-                  Real-time operational status, network latency benchmarks, and 90-day SLA telemetry across MIHORA’s dual command hubs in London (UK) and our Systems Hub.
+                  Real-time operational status, network latency benchmarks, and 90-day SLA telemetry across MIHORA’s dual command hubs in London (UK) and our US Hub.
                 </p>
               </Reveal>
             </div>
@@ -213,14 +213,14 @@ export default function Status() {
           <div className="relative rounded-2xl overflow-hidden border border-white/15 aspect-[16/5] sm:aspect-[21/5] bg-[#080d18]">
             <img
               src={VISUAL_ASSETS.sovereignCommandHub}
-              alt="MIHORA.TECH Dual-Hub Network Operations Command Desk in London and our Systems Hub"
+              alt="MIHORA.TECH Dual-Hub Network Operations Command Desk in London and our US Hub"
               className="w-full h-full object-cover"
             />
             <div data-photo-overlay="true" className="contents">
               <div className="absolute inset-0 bg-gradient-to-r from-[#060a14]/90 via-[#060a14]/55 to-transparent" />
               <div className="absolute inset-y-0 left-5 sm:left-7 flex flex-col justify-center space-y-1 max-w-lg">
                 <span className="font-mono text-[11px] uppercase tracking-widest text-amber-400 font-bold">
-                  Watchdesk Visual Telemetry · UK-LON-01 ↔ SYS-01
+                  Watchdesk Visual Telemetry · UK-LON-01 ↔ US-01
                 </span>
                 <span className="font-headline text-base sm:text-xl font-bold text-white">
                   Continuous 24/7/365 NOC &amp; Physical OTDR Monitoring
@@ -334,7 +334,7 @@ export default function Status() {
 
               <div className="p-4 bg-surface-container rounded-xl border border-outline/20 space-y-1.5">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 font-mono text-on-surface-variant">
-                  <span className="text-primary font-semibold">[Completed Maintenance] Systems Hub Tier-IV Generator Load Testing</span>
+                  <span className="text-primary font-semibold">[Completed Maintenance] US Hub Tier-IV Generator Load Testing</span>
                   <span>September 04, 2026 · 01:00 - 02:30 UTC</span>
                 </div>
                 <p className="text-on-surface-variant text-sm leading-relaxed">

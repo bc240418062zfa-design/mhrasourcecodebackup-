@@ -83,7 +83,7 @@ export default function Contact() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our dual-hub London &amp; Systems Hub engineering leads for mission-critical systems deployment.
+                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our dual-hub London &amp; US Hub engineering leads for mission-critical systems deployment.
                 </p>
               </Reveal>
             </div>
@@ -148,13 +148,13 @@ export default function Contact() {
                 <div className="relative h-28 w-full overflow-hidden border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.systemsEngineeringHub}
-                    alt="MIHORA.TECH Systems Hub Systems Architecture and Optical Hub"
+                    alt="MIHORA.TECH US Hub Systems Architecture and Optical Hub"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                     <span className="absolute bottom-2 left-5 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                      SYS-01 &middot; Core Systems Hub
+                      US-01 &middot; Core US Hub
                     </span>
                   </div>
                 </div>
@@ -162,10 +162,10 @@ export default function Contact() {
                   <MapPin className="text-primary mt-0.5 shrink-0" size={22} />
                   <div className="space-y-1">
                     <div className="font-mono text-[11px] text-primary uppercase tracking-wider font-semibold">
-                      Systems &amp; R&amp;D Center · UTC+5
+                      United States (US) &amp; R&amp;D Center · UTC-5
                     </div>
                     <h2 className="font-headline text-base text-on-surface font-bold">
-                      Systems Hub
+                      US Hub
                     </h2>
                     <p className="text-sm text-on-surface-variant">
                       Core Systems Architecture, Simulation Labs &amp; 24/7 SRE Telemetry
@@ -182,7 +182,7 @@ export default function Contact() {
                 <div className="space-y-1">
                   <h2 className="font-headline text-base text-on-surface font-bold">Global Field Deployments</h2>
                   <p className="text-sm text-on-surface-variant">
-                    Active field engineering teams operating across the UK, EMEA, South Asia, APAC, and North America.
+                    Active field engineering teams operating across the UK, EMEA, APAC, and North America.
                   </p>
                 </div>
               </SpotlightSurface>

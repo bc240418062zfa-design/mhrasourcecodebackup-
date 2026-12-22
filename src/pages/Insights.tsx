@@ -362,7 +362,7 @@ Summary: ${article.summary}`;
             </Reveal>
             <Reveal delay={0.1}>
               <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
-                Deep-dive architectural specifications, post-mortems, and industrial case studies from our sovereign labs in London and our Systems Hub. Select any paper below to inspect full research findings.
+                Deep-dive architectural specifications, post-mortems, and industrial case studies from our sovereign labs in London and our US Hub. Select any paper below to inspect full research findings.
               </p>
             </Reveal>
           </div>

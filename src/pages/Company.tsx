@@ -40,7 +40,7 @@ export default function Company() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Operating synchronized command hubs in London (United Kingdom) and our Systems Hub, MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
+                  Operating synchronized command hubs in London (United Kingdom) and our US Hub, MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
                 </p>
               </Reveal>
 
@@ -66,7 +66,7 @@ export default function Company() {
                 <div className="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                   <img
                     src={VISUAL_ASSETS.sovereignCommandHub}
-                    alt="MIHORA.TECH engineering operations studio across London and our Systems Hub"
+                    alt="MIHORA.TECH engineering operations studio across London and our US Hub"
                     className="w-full aspect-[4/3] object-cover"
                   />
                 </div>
@@ -135,7 +135,7 @@ export default function Company() {
                       />
                       <div className="text-right font-mono text-xs">
                         <div className="text-primary font-bold uppercase tracking-wider">Co-Founder · Principal Architect</div>
-                        <div className="text-on-surface-variant mt-1">UK &amp; Systems Hub Engineering Labs</div>
+                        <div className="text-on-surface-variant mt-1">UK &amp; US Hub Engineering Labs</div>
                       </div>
                     </div>
                     <div>
@@ -147,7 +147,7 @@ export default function Company() {
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the UK, EMEA, and Systems Hub.
+                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the UK, EMEA, and US Hub.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
@@ -289,7 +289,7 @@ export default function Company() {
                 Global Operating Model
               </h2>
               <p className="text-base text-on-surface-variant">
-                Two primary command centers in London and our Systems Hub coordinate engineering design, continuous monitoring, and global field dispatch.
+                Two primary command centers in London and our US Hub coordinate engineering design, continuous monitoring, and global field dispatch.
               </p>
             </div>
           </Reveal>
@@ -314,7 +314,7 @@ export default function Company() {
                   <span>SYS · Systems &amp; R&amp;D Labs</span>
                   <MapPin size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">Systems Hub (UTC+5)</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">US Hub (UTC-5)</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
                   Core systems R&amp;D, distributed backend engineering, hardware burn-in testing, and 24/7 watchdesk operations.
                 </p>

@@ -10,7 +10,7 @@ const OFFICIAL_CITATIONS = [
   {
     id: 'entity-bio',
     title: 'Standard Corporate Boilerplate (For Directories & Press)',
-    text: 'MIHORA.TECH (MIHORA.TECH (PRIVATE) LIMITED) is an international sovereign systems engineering and physical datacenter infrastructure firm co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). Operating synchronized command hubs in London (128 City Road, EC2A 4NE) and our Systems Hub, MIHORA delivers full-lifecycle Go/TypeScript software platforms, OS2 optical fiber construction, industrial SCADA automation, and 24/7 SRE operations.',
+    text: 'MIHORA.TECH (MIHORA.TECH (PRIVATE) LIMITED) is an international sovereign systems engineering and physical datacenter infrastructure firm co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). Operating synchronized command hubs in London (128 City Road, EC2A 4NE) and our US Hub, MIHORA delivers full-lifecycle Go/TypeScript software platforms, OS2 optical fiber construction, industrial SCADA automation, and 24/7 SRE operations.',
   },
   {
     id: 'optical-bibtex',
@@ -96,7 +96,7 @@ export default function Press() {
                   { k: 'Co-Founder & Principal Architect', v: 'M. Matti ul Hasnain' },
                   { k: 'Co-Founder & Operations Director', v: 'Omema Iqbal' },
                   { k: 'London Hub (UK)', v: '128 City Road, London EC2A 4NE' },
-                  { k: 'Systems Hub', v: 'Systems Architecture & Optical Labs' },
+                  { k: 'US Hub', v: 'Systems Architecture & Optical Labs' },
                   { k: 'Press & Executive Contact', v: 'hr@mihora.tech' },
                 ].map((row) => (
                   <div key={row.k} className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
