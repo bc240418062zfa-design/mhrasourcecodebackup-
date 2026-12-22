@@ -20,13 +20,13 @@ const KNOWLEDGE_BASE: Array<{
       architecturePoints: [
         'M. Matti ul Hasnain leads systems architecture, distributed backend design, and physical datacenter infrastructure.',
         'Omema Iqbal directs international operations, dual-hub governance, and enterprise delivery execution.',
-        'Synchronized engineering command hubs operate continuously in London (UK) and our Systems Hub.'
+        'Synchronized engineering command hubs operate continuously in London (UK) and our US Hub.'
       ],
       recommendedAction: {
         label: 'View Company & Founders Profile',
         path: '/company#leadership'
       },
-      telemetryCode: '[VERIFIED] · FOUNDERS: M. MATTI UL HASNAIN & OMEMA IQBAL · LONDON & SYSTEMS HUB'
+      telemetryCode: '[VERIFIED] · FOUNDERS: M. MATTI UL HASNAIN & OMEMA IQBAL · LONDON & US HUB'
     }
   },
   {
@@ -88,7 +88,7 @@ const KNOWLEDGE_BASE: Array<{
       architecturePoints: [
         'Complete architectural bill of materials (BOM) and threat modeling prior to hardware procurement.',
         'Parallel shadow environment validation and Fluke/OTDR certification before live traffic cutover.',
-        'Seamless handover into follow-the-sun London & Systems Hub operational custody.'
+        'Seamless handover into follow-the-sun London & US Hub operational custody.'
       ],
       recommendedAction: {
         label: 'View 5-Phase Delivery Methodology',
@@ -152,7 +152,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['sre', 'managed', '24/7', 'monitoring', 'telemetry', 'noc', 'uptime', 'maintenance', 'status'],
     response: {
       summary:
-        '24/7 Managed Technology & SRE operates out of synchronized watchdesks in London (UTC+0) and Systems Hub (UTC+5), delivering sub-15-minute P1 containment and 99.999% uptime orchestration.',
+        '24/7 Managed Technology & SRE operates out of synchronized watchdesks in London (UTC+0) and US Hub (UTC-5), delivering sub-15-minute P1 containment and 99.999% uptime orchestration.',
       architecturePoints: [
         'Unified Prometheus/OpenTelemetry observability across Layer 1 optical sensors through Layer 9 APIs.',
         'Zero-downtime CVE firmware patching with pre-patch snapshots and canary verification.',
@@ -162,14 +162,14 @@ const KNOWLEDGE_BASE: Array<{
         label: 'Discover 24/7 Managed SRE Spec',
         path: '/services/managed-sre'
       },
-      telemetryCode: '[VERIFIED] · DIVISION 05 · FOLLOW-THE-SUN LONDON & SYSTEMS HUB SRE'
+      telemetryCode: '[VERIFIED] · DIVISION 05 · FOLLOW-THE-SUN LONDON & US HUB SRE'
     }
   },
   {
     keywords: ['partner', 'partnership', 'peering', 'colocation', 'alliance', 'oem', 'carrier'],
     response: {
       summary:
-        'MIHORA.TECH collaborates with Tier-1 optical carriers, Internet Exchange Points (IXPs), sovereign colocation operators, and industrial hardware OEMs across UK, EMEA, and South Asia.',
+        'MIHORA.TECH collaborates with Tier-1 optical carriers, Internet Exchange Points (IXPs), sovereign colocation operators, and industrial hardware OEMs across UK, EMEA, and North America.',
       architecturePoints: [
         'BGP peering, dark fiber cross-connect provisioning, and submarine cable terrestrial backhaul.',
         'Joint enterprise delivery alliances for multi-jurisdiction infrastructure turnkeys.',
@@ -203,7 +203,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['faq', 'question', 'questions', 'what is mihora', 'about mihora', 'info', 'help'],
     response: {
       summary:
-        'MIHORA.TECH (Private) Limited is a sovereign systems engineering and physical infrastructure company founded by M. Matti ul Hasnain and Omema Iqbal, headquartered across London (UK) and our Systems Hub.',
+        'MIHORA.TECH (Private) Limited is a sovereign systems engineering and physical infrastructure company founded by M. Matti ul Hasnain and Omema Iqbal, headquartered across London (UK) and our US Hub.',
       architecturePoints: [
         'Founded by M. Matti ul Hasnain (Principal Systems Architect) & Omema Iqbal (Operations Director).',
         'Dual command centers providing 24/7 follow-the-sun SRE and physical field dispatch.',
@@ -266,7 +266,7 @@ export function queryAIEngine(prompt: string): AIResponse {
     architecturePoints: [
       'Full 9-Layer stack accountability spanning physical optics through distributed cloud APIs.',
       'Reproducible Infrastructure-as-Code, Fluke/OTDR hardware certification, and source custody.',
-      'Dual-hub operational oversight from London (UK) and our Systems Hub.'
+      'Dual-hub operational oversight from London (UK) and our US Hub.'
     ],
     recommendedAction: {
       label: 'Schedule Architecture Consultation',

@@ -70,7 +70,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
     relatedLabel: 'Security Control Matrix',
   },
   {
-    term: 'Follow-the-Sun SRE (London UTC+0 / Systems Hub UTC+5)',
+    term: 'Follow-the-Sun SRE (London UTC+0 / US Hub UTC-5)',
     category: 'Operations & SRE',
     definition:
       'Continuous 24/7 operational custody model rotating active Site Reliability Engineering and NOC/SOC incident watchdesks seamlessly across daylight hours in geographically separated time zones.',

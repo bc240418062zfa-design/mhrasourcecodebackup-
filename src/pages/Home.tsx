@@ -50,13 +50,13 @@ interface NodeInfo {
 
 const nodeData: Record<string, NodeInfo> = {
   HQ: {
-    code: 'Dual Core Hub · SYS-01',
+    code: 'Dual Core Hub · US-01',
     title: 'Systems Architecture Hub',
     desc: 'Core architectural authority, systems telemetry operations center, optical verification labs, and regional dispatch command.',
-    lat: 'Systems Hub',
-    lon: 'UTC+5',
+    lat: 'US Hub',
+    lon: 'UTC-5',
     ping: 18.2,
-    hops: ['UK-LON-01 (Subsea + Terrestrial)', 'FRA-DE-02 (Optical IXP)', 'DXB-UAE-01 (Gulf Transit)', 'SYS-01 (Command Hub)'],
+    hops: ['UK-LON-01 (Subsea + Terrestrial)', 'FRA-DE-02 (Optical IXP)', 'DXB-UAE-01 (Gulf Transit)', 'US-01 (Command Hub)'],
     role: 'Core Architecture & Telemetry',
     cx: 590,
     cy: 235,
@@ -68,7 +68,7 @@ const nodeData: Record<string, NodeInfo> = {
     lat: '51.5074° N',
     lon: '0.1278° W',
     ping: 17.8,
-    hops: ['SYS-01 (Trans-Continental Fiber)', 'MRS-FR-01 (Marseille Gateway)', 'LDN-UK-01 (City Road Core)'],
+    hops: ['US-01 (Trans-Continental Fiber)', 'MRS-FR-01 (Marseille Gateway)', 'LDN-UK-01 (City Road Core)'],
     role: 'EMEA Headquarters & Strategy',
     cx: 465,
     cy: 155,
@@ -80,7 +80,7 @@ const nodeData: Record<string, NodeInfo> = {
     lat: '25.2048° N',
     lon: '55.2708° E',
     ping: 24.1,
-    hops: ['SYS-01 (Arabian Sea Optical Backbone)', 'DXB-UAE-01 (Gulf Transit)'],
+    hops: ['US-01 (Arabian Sea Optical Backbone)', 'DXB-UAE-01 (Gulf Transit)'],
     role: 'GCC Regional Dispatch',
     cx: 530,
     cy: 278,
@@ -92,7 +92,7 @@ const nodeData: Record<string, NodeInfo> = {
     lat: '1.3521° N',
     lon: '103.8198° E',
     ping: 36.5,
-    hops: ['SYS-01 (Bay of Bengal Subsea)', 'SIN-SG1 (Peering Core)'],
+    hops: ['US-01 (Bay of Bengal Subsea)', 'SIN-SG1 (Peering Core)'],
     role: 'APAC Optical Peering',
     cx: 735,
     cy: 318,
@@ -135,7 +135,7 @@ const MESH_ARCS = [
 const MARQUEE_SPECS = [
   { label: 'Core Quorum Availability', metric: '99.999% SLA' },
   { label: 'OS2 Fusion Splice Mean', metric: '≤ 0.03 dB' },
-  { label: 'London — Systems Hub Watchdesk', metric: '24/7/365' },
+  { label: 'London — US Hub Watchdesk', metric: '24/7/365' },
   { label: 'Field Emergency Dispatch', metric: '4h Regional SLA' },
   { label: 'Certified Optical Span', metric: '250,000+ m' },
   { label: 'Datacenter Design PUE', metric: '1.14 Ratio' },
@@ -184,9 +184,9 @@ const SCROLL_STAGES = [
     id: 'stage-04',
     num: '04',
     kicker: 'Layer 8–9 · Dual-Hub Continuous Custody',
-    title: 'Follow-the-Sun Watchdesks in London (UTC+0) & Systems Hub (UTC+5)',
+    title: 'Follow-the-Sun Watchdesks in London (UTC+0) & US Hub (UTC-5)',
     body: 'High-concurrency Go/TypeScript consensus systems monitored continuously across two synchronized daytime hubs—delivering sub-15-minute P1 containment and zero overnight handoff blindspots.',
-    spec: 'London City Road + Systems Hub Synchrony',
+    spec: 'London City Road + US Hub Synchrony',
     image: VISUAL_ASSETS.londonCommandStudio,
     alt: 'London systems engineering watchdesk overseeing distributed telemetry',
     link: '/services/managed-sre',
@@ -265,7 +265,7 @@ const serviceTabs = [
     shortTitle: '24/7 Managed SRE',
     sub: 'Dual-Hub Continuous Oversight',
     headline: 'Managed Technology & 24/7 SRE',
-    body: 'Around-the-clock systems monitoring across our synchronized London (UTC+0) and Systems Hub (UTC+5) watchdesks, tracking optical attenuation, server thermals, and microservice tail latency.',
+    body: 'Around-the-clock systems monitoring across our synchronized London (UTC+0) and US Hub (UTC-5) watchdesks, tracking optical attenuation, server thermals, and microservice tail latency.',
     points: [
       { k: 'Watchdesk Custody', v: '24/7/365 Network & Security Operations oversight' },
       { k: 'Zero-Downtime Ops', v: 'CVE firmware & kernel patching with canary verification' },
@@ -357,7 +357,7 @@ export default function Home() {
     if (configRegion === 'uk') {
       uptime = '99.999% (London Command Corridor)';
     } else if (configRegion === 'pak') {
-      uptime = '99.999% (Systems Hub Core Hub)';
+      uptime = '99.999% (US Hub Core Hub)';
     } else if (configRegion === 'gcc') {
       uptime = '99.995% (GCC Optical Transit)';
     }
@@ -391,7 +391,7 @@ export default function Home() {
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
                   Operating synchronized command hubs in{' '}
                   <strong className="text-white font-semibold">London (United Kingdom)</strong> and{' '}
-                  <strong className="text-white font-semibold">Systems Hub</strong>. One accountable team architecting custom software, OTDR-verified optical fiber networks, bare-metal datacenters, and 24/7 operational custody.
+                  <strong className="text-white font-semibold">US Hub</strong>. One accountable team architecting custom software, OTDR-verified optical fiber networks, bare-metal datacenters, and 24/7 operational custody.
                 </p>
               </Reveal>
 
@@ -435,7 +435,7 @@ export default function Home() {
                         <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/92 via-[#080d18]/25 to-transparent" />
                         <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 font-mono text-[11px]">
                           <span className="text-amber-400 font-semibold uppercase tracking-wider">
-                            UK-LON-01 &harr; SYS-01
+                            UK-LON-01 &harr; US-01
                           </span>
                           <span className="text-slate-200 font-semibold tabular-nums">
                             18.2 ms Optical Backbone
@@ -498,7 +498,7 @@ export default function Home() {
                 </button>
               </div>
               <div className="font-headline text-base sm:text-lg font-extrabold text-white">
-                {activeHubView === 'LON' ? 'UK-LON-01 · London' : 'SYS-01 · Systems Hub'}
+                {activeHubView === 'LON' ? 'UK-LON-01 · London' : 'US-01 · US Hub'}
               </div>
               <div className="font-mono text-xs text-slate-400">
                 Corridor RTT: <span className="text-white font-bold tabular-nums">{corridorRtt} ms</span>
@@ -876,7 +876,7 @@ export default function Home() {
                   <path d="M 438 110 L 502 92 L 548 115 L 540 165 L 495 182 L 452 178 L 442 152 Z" />
                   {/* Africa */}
                   <path d="M 442 205 L 522 208 L 545 255 L 528 340 L 490 385 L 456 325 L 428 265 Z" />
-                  {/* Middle East & South Asia Corridor */}
+                  {/* Middle East & North America Corridor */}
                   <path d="M 526 196 L 605 188 L 635 235 L 608 282 L 568 272 L 535 282 L 515 240 Z" />
                   {/* Eurasia, Central Asia & East Asia */}
                   <path d="M 548 112 L 735 95 L 840 128 L 812 185 L 748 228 L 652 248 L 608 192 Z" />
@@ -970,7 +970,7 @@ export default function Home() {
                       {id === 'HQ' && (
                         <>
                           <text fill="#f8fafc" fontFamily="JetBrains Mono" fontSize="11.5" fontWeight="700" x="608" y="232">
-                            SYSTEMS HUB
+                            US HUB
                           </text>
                           <text fill="#94a3b8" fontFamily="JetBrains Mono" fontSize="9" x="608" y="244">
                             Systems Architecture & Optical Labs
@@ -1051,7 +1051,7 @@ export default function Home() {
                 </h2>
               </MaskTextReveal>
               <p className="text-base text-on-surface-variant leading-relaxed">
-                Uniting low-level physical infrastructure craft and distributed cloud architecture under synchronized governance between London and our Systems Hub.
+                Uniting low-level physical infrastructure craft and distributed cloud architecture under synchronized governance between London and our US Hub.
               </p>
             </div>
 
@@ -1087,13 +1087,13 @@ export default function Home() {
                 <div className="h-36 w-full overflow-hidden relative border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.systemsEngineeringHub}
-                    alt="MIHORA Systems Hub core architecture hub"
+                    alt="MIHORA US Hub core architecture hub"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                     <div className="absolute bottom-3 left-6 font-mono text-[11px] uppercase tracking-widest text-amber-400 font-bold">
-                      SYS-01 · Core Systems Authority
+                      US-01 · Core US Authority
                     </div>
                   </div>
                 </div>
@@ -1116,7 +1116,7 @@ export default function Home() {
                           M. Matti ul Hasnain
                         </h3>
                         <div className="font-mono text-xs text-on-surface-variant mt-0.5">
-                          Systems &amp; Optical Architecture · UK &amp; Systems Hubs
+                          Systems &amp; Optical Architecture · UK &amp; US Hubs
                         </div>
                       </div>
                     </div>
@@ -1191,7 +1191,7 @@ export default function Home() {
                     </blockquote>
 
                     <p className="text-sm text-on-surface-variant leading-relaxed">
-                      Directs international delivery orchestration across London and our Systems Hub command hubs, ISO 27001 / UK-GDPR regulatory alignment, strategic carrier partnerships, and 24/7 watchdesk staffing.
+                      Directs international delivery orchestration across London and our US Hub command hubs, ISO 27001 / UK-GDPR regulatory alignment, strategic carrier partnerships, and 24/7 watchdesk staffing.
                     </p>
                   </div>
 
@@ -1327,7 +1327,7 @@ export default function Home() {
                   </div>
                   <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
                     <span>Dual-Hub Custody</span>
-                    <span className="text-white font-semibold">London + Systems Hub</span>
+                    <span className="text-white font-semibold">London + US Hub</span>
                   </div>
                 </div>
               </motion.div>
@@ -1398,7 +1398,7 @@ export default function Home() {
                   {[
                     { id: 'global', label: 'Dual-Hub Global' },
                     { id: 'uk', label: 'United Kingdom' },
-                    { id: 'pak', label: 'Systems Hub Core' },
+                    { id: 'pak', label: 'US Hub Core' },
                     { id: 'gcc', label: 'Middle East' },
                   ].map((item) => (
                     <button
@@ -1762,7 +1762,7 @@ export default function Home() {
                   </tr>
                   <tr>
                     <td className="py-3.5 px-5 font-semibold text-on-surface">24/7 Operations &amp; Field SLA</td>
-                    <td className="py-3.5 px-5 text-amber-500 font-mono font-bold">London + Systems Hub (99.999%)</td>
+                    <td className="py-3.5 px-5 text-amber-500 font-mono font-bold">London + US Hub (99.999%)</td>
                     <td className="py-3.5 px-5 text-on-surface-variant">No physical premises dispatch</td>
                     <td className="py-3.5 px-5 text-on-surface-variant">Business-hours ticket queues</td>
                   </tr>
@@ -1781,7 +1781,7 @@ export default function Home() {
                 Who founded MIHORA.TECH?
               </h3>
               <p className="text-sm text-on-surface-variant leading-relaxed">
-                MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), operating hubs in London and our Systems Hub.
+                MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), operating hubs in London and our US Hub.
               </p>
             </div>
 
@@ -1823,7 +1823,7 @@ export default function Home() {
               Tell Us What You&apos;re Building
             </h2>
             <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-              Digital systems, Tier III/IV datacenter builds, private automation pipelines, or 24/7 managed SRE across London, Systems Hub, and international corridors.
+              Digital systems, Tier III/IV datacenter builds, private automation pipelines, or 24/7 managed SRE across London, US Hub, and international corridors.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
               <MagneticWrapper>

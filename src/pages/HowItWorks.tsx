@@ -90,7 +90,7 @@ const PHASES: DeliveryPhase[] = [
     title: '24/7 Dual-Hub SRE Operations',
     duration: 'Ongoing SLA',
     summary:
-      'Following cutover, MIHORA’s synchronized London (UTC+0) and Systems Hub (UTC+5) watchdesks assume optional 24/7 observability, automated patching, and 4-hour emergency field dispatch.',
+      'Following cutover, MIHORA’s synchronized London (UTC+0) and US Hub (UTC-5) watchdesks assume optional 24/7 observability, automated patching, and 4-hour emergency field dispatch.',
     deliverables: [
       'Sub-15-minute Tier-3 P1 engineer response without scripted Layer-1 deflection',
       'Unified environmental PDU, optical attenuation, and microservice alerting',
@@ -340,7 +340,7 @@ export default function HowItWorks() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <Activity size={24} className="text-primary" />
-                <h3 className="font-headline text-xl font-bold text-on-surface">London + Systems Hub Continuity</h3>
+                <h3 className="font-headline text-xl font-bold text-on-surface">London + US Hub Continuity</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
                   Two independent engineering timezones collaborate directly on complex transitions so deployments proceed smoothly around the clock.
                 </p>

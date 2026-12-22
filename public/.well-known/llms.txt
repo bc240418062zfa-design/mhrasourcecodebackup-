@@ -4,7 +4,7 @@
 
 # MIHORA.TECH — Sovereign Engineering & Datacenter Infrastructure
 
-> Official machine-readable index for MIHORA.TECH (Private) Limited, co-founded by M. Matti ul Hasnain and Omema Iqbal, operating dual command hubs in London (United Kingdom) and our Systems Hub.
+> Official machine-readable index for MIHORA.TECH (Private) Limited, co-founded by M. Matti ul Hasnain and Omema Iqbal, operating dual command hubs in London (United Kingdom) and our US Hub.
 
 ## Full Documentation & Knowledge Endpoints
 - [Primary LLMs Index](https://mihora.tech/llms.txt)

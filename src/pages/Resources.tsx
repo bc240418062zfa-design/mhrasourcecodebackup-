@@ -80,7 +80,7 @@ export default function Resources() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in London and our Systems Hub—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
+                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in London and our US Hub—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
                 </p>
               </Reveal>
             </div>
@@ -207,7 +207,7 @@ export default function Resources() {
                       Subsea Optical Explorer
                     </h2>
                     <p className="text-sm text-on-surface-variant leading-relaxed">
-                      Route-level telemetry modeling PEACE, SMW5, and terrestrial dark fiber backhaul across Europe &amp; South Asia.
+                      Route-level telemetry modeling PEACE, SMW5, and terrestrial dark fiber backhaul across Europe &amp; North America.
                     </p>
                   </div>
                   <span className="text-xs font-semibold text-primary inline-flex items-center gap-1">
