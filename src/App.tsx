@@ -29,13 +29,21 @@ const Faq = lazy(() => import('./pages/Faq'));
 const Status = lazy(() => import('./pages/Status'));
 const Legal = lazy(() => import('./pages/Legal'));
 const NotFound = lazy(() => import('./pages/NotFound'));
+const MotionLab = import.meta.env.DEV ? lazy(() => import('./pages/MotionLab')) : null;
 
 function RouteLoadingFallback() {
   return (
     <div className="w-full min-h-[60vh] flex items-center justify-center p-8">
-      <div className="flex items-center gap-3 text-on-surface-variant font-mono text-xs font-medium tracking-wider">
-        <span className="w-4 h-4 rounded-full border-2 border-primary border-t-transparent animate-spin" />
-        <span>Loading view...</span>
+      <div className="w-full max-w-2xl space-y-4" role="status" aria-label="Loading view">
+        <div className="skeleton-shimmer h-10 w-2/3 rounded-xl" />
+        <div className="skeleton-shimmer h-5 w-full rounded-lg" />
+        <div className="skeleton-shimmer h-5 w-5/6 rounded-lg" />
+        <div className="grid grid-cols-3 gap-4 pt-2">
+          <div className="skeleton-shimmer h-28 rounded-2xl" />
+          <div className="skeleton-shimmer h-28 rounded-2xl" />
+          <div className="skeleton-shimmer h-28 rounded-2xl" />
+        </div>
+        <div className="font-mono text-xs text-on-surface-variant tracking-wider">Loading view...</div>
       </div>
     </div>
   );
@@ -127,6 +135,7 @@ export default function App() {
               <Route path="privacy" element={<Legal />} />
               <Route path="terms" element={<Legal />} />
               <Route path="disclaimer" element={<Legal />} />
+              {MotionLab && <Route path="motion-lab" element={<MotionLab />} />}
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>
