@@ -27,13 +27,20 @@ import {
   Reveal,
   StaggerGrid,
   StaggerItem,
-  AnimatedCounter,
   ParallaxFrame,
   SpotlightSurface,
   MagneticWrapper,
   InfiniteMarquee,
   Tilt3DFrame,
 } from '../components/MotionPrimitives';
+import {
+  PixiHeroCanvas,
+  AnimeHeadline,
+  AnimeCounter,
+  AnimeDrawOnView,
+  GsapScrollStory,
+  MotionCta,
+} from '../components/AnimationSuite';
 
 interface NodeInfo {
   code: string;
@@ -371,6 +378,7 @@ export default function Home() {
     <div className="flex flex-col w-full">
       {/* 01. LUMINOUS OBSIDIAN SOVEREIGN ATELIER HERO */}
       <section className="relative w-full min-h-[84vh] flex flex-col justify-between overflow-hidden obsidian-band obsidian-grid hero-ambient-mesh border-b border-white/10">
+        <PixiHeroCanvas />
         <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 lg:pt-20 lg:pb-16 flex-1 flex items-center">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
             {/* Left Typographic Hero Hierarchy */}
@@ -381,11 +389,10 @@ export default function Home() {
                 </div>
               </Reveal>
 
-              <MaskTextReveal delay={0.04}>
-                <h1 className="font-headline font-extrabold text-[clamp(2.35rem,4.6vw,4.25rem)] text-white tracking-[-0.03em] leading-[1.05]">
-                  Sovereign Engineering From Physical Glass to Distributed Cloud
-                </h1>
-              </MaskTextReveal>
+              <AnimeHeadline
+                text="Sovereign Engineering From Physical Glass to Distributed Cloud"
+                className="font-headline font-extrabold text-[clamp(2.35rem,4.6vw,4.25rem)] text-white tracking-[-0.03em] leading-[1.05]"
+              />
 
               <Reveal delay={0.12}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
@@ -408,6 +415,7 @@ export default function Home() {
                     </Link>
                   </MagneticWrapper>
 
+                  <MotionCta>
                   <Link
                     to="/engineering/"
                     onClick={() => playUiChime('click')}
@@ -416,6 +424,7 @@ export default function Home() {
                     <span>Explore 9-Layer Stack</span>
                     <ArrowUpRight size={15} className="text-amber-400" />
                   </Link>
+                  </MotionCta>
                 </div>
               </Reveal>
             </div>
@@ -510,7 +519,7 @@ export default function Home() {
                 Quorum Availability
               </div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                <AnimatedCounter target={99.999} decimals={3} suffix="%" />
+                <AnimeCounter target={99.999} decimals={3} suffix="%" />
               </div>
               <div className="font-mono text-xs text-emerald-400">Synchronized Dual-Hub SRE</div>
             </Link>
@@ -520,7 +529,7 @@ export default function Home() {
                 Certified Fiber Span
               </div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                <AnimatedCounter target={250000} suffix="+ m" />
+                <AnimeCounter target={250000} suffix="+ m" />
               </div>
               <div className="font-mono text-xs text-slate-400">EXFO Bidirectional OTDR</div>
             </Link>
@@ -912,6 +921,7 @@ export default function Home() {
                       fill="none"
                       stroke={arc.primary ? 'url(#arcPrimaryGrad)' : '#38bdf8'}
                       strokeWidth={arc.primary ? 2.4 : 1.75}
+                      data-anime-draw
                       className={arc.primary ? 'flow-line' : 'flow-line-reverse'}
                     />
                   </g>
@@ -1848,6 +1858,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <GsapScrollStory />
+      <AnimeDrawOnView />
     </div>
   );
 }
