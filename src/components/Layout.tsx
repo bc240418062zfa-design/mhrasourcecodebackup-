@@ -11,6 +11,7 @@ import clsx from 'clsx';
 import { BrandLogo } from './BrandLogo';
 import { SEOHead } from './SEOHead';
 import { ScrollProgressBar } from './MotionPrimitives';
+import { MotionRouteTransition, GlobalMotion } from './AnimationSuite';
 import { queryAIEngine, type AIResponse } from './AIEngine';
 import { FOOTER_CONTACT_EMAILS } from '../config/contact';
 
@@ -348,6 +349,7 @@ export default function Layout() {
     <div className="flex flex-col w-full min-h-screen bg-surface text-on-surface">
       <SEOHead />
       <ScrollProgressBar />
+      <GlobalMotion routeKey={location.pathname} />
 
       {/* WCAG Accessibility Skip Link */}
       <a
@@ -560,8 +562,14 @@ export default function Layout() {
         </AnimatePresence>
 
         {/* Mobile / Tablet Navigation Drawer */}
+        <AnimatePresence>
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-outline/20 bg-surface/98 px-4 py-4 shadow-2xl backdrop-blur-2xl max-h-[85vh] overflow-y-auto space-y-3">
+          <motion.div
+            initial={{ opacity: 0, height: 0, y: -14 }}
+            animate={{ opacity: 1, height: 'auto', y: 0 }}
+            exit={{ opacity: 0, height: 0, y: -14 }}
+            transition={{ type: 'spring', stiffness: 320, damping: 30 }}
+            className="lg:hidden border-t border-outline/20 bg-surface/98 px-4 py-4 shadow-2xl backdrop-blur-2xl max-h-[85vh] overflow-y-auto space-y-3">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
@@ -625,8 +633,9 @@ export default function Layout() {
                 <ArrowRight size={13} />
               </Link>
             </div>
-          </div>
+          </motion.div>
         )}
+        </AnimatePresence>
       </header>
 
       {/* Command Palette / Architecture Search Modal */}
@@ -845,9 +854,9 @@ export default function Layout() {
 
       {/* Main Content Landmark (overflow-x-clip preserves position:sticky across all pages) */}
       <main id="main-content" className="w-full pt-16 bg-surface min-h-screen flex-1 overflow-x-clip">
-        <div key={location.pathname} className="w-full">
+        <MotionRouteTransition routeKey={location.pathname}>
           <Outlet />
-        </div>
+        </MotionRouteTransition>
       </main>
 
       {/* Authoritative 5-Column Obsidian Atelier Footer */}

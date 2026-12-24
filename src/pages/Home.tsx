@@ -35,11 +35,16 @@ import {
 } from '../components/MotionPrimitives';
 import {
   PixiHeroCanvas,
+  PixiWaveBand,
   AnimeHeadline,
   AnimeCounter,
   AnimeDrawOnView,
+  AnimeMorphShapes,
   GsapScrollStory,
+  HorizontalShowcase,
   MotionCta,
+  MotionOrbs,
+  AnimeMotionPath,
 } from '../components/AnimationSuite';
 
 interface NodeInfo {
@@ -377,14 +382,17 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* 01. LUMINOUS OBSIDIAN SOVEREIGN ATELIER HERO */}
-      <section className="relative w-full min-h-[84vh] flex flex-col justify-between overflow-hidden obsidian-band obsidian-grid hero-ambient-mesh border-b border-white/10">
+      <section data-hero className="relative w-full min-h-[84vh] flex flex-col justify-between overflow-hidden obsidian-band obsidian-grid hero-ambient-mesh border-b border-white/10">
         <PixiHeroCanvas />
-        <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 lg:pt-20 lg:pb-16 flex-1 flex items-center">
+        <AnimeMorphShapes />
+        <MotionOrbs />
+        <AnimeMotionPath />
+        <div data-hero-content className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 lg:pt-20 lg:pb-16 flex-1 flex items-center">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
             {/* Left Typographic Hero Hierarchy */}
             <div className="lg:col-span-7 space-y-6">
               <Reveal>
-                <div className="font-mono text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold">
+                <div data-scramble className="font-mono text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold">
                   MIHORA.TECH &middot; M. Matti ul Hasnain &amp; Omema Iqbal
                 </div>
               </Reveal>
@@ -430,7 +438,7 @@ export default function Home() {
             </div>
 
             {/* Right Framed Studio Showcase Visual + Architectural Ledger */}
-            <div className="lg:col-span-5">
+            <div data-hero-frame className="lg:col-span-5 will-change-transform">
               <Reveal direction="left" delay={0.14}>
                 <Tilt3DFrame maxTilt={3.5}>
                   <div className="luxury-bezel rounded-2xl overflow-hidden bg-[#080d18]">
@@ -490,7 +498,7 @@ export default function Home() {
         </div>
 
         {/* Bottom 4-Column Hairline Proof Telemetry Dock */}
-        <div className="relative z-10 w-full border-t border-white/12 bg-[#04060c]/85 backdrop-blur-xl">
+        <div data-hero-dock className="relative z-10 w-full border-t border-white/12 bg-[#04060c]/85 backdrop-blur-xl">
           <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/12">
             <div className="px-6 py-4 flex flex-col justify-between gap-1.5">
               <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-slate-400">
@@ -549,6 +557,7 @@ export default function Home() {
 
       {/* 02. CONTINUOUS ARCHITECTURAL STANDARDS MARQUEE */}
       <InfiniteMarquee items={MARQUEE_SPECS} />
+      <HorizontalShowcase items={MARQUEE_SPECS} />
 
       {/* 03. EDITORIAL ASYMMETRIC GALLERY: PHYSICAL-TO-CLOUD CUSTODY (IVORY GROUND) */}
       <section className="w-full bg-surface py-20 lg:py-28 border-b border-outline/15">
@@ -566,7 +575,7 @@ export default function Home() {
                 </h2>
               </MaskTextReveal>
             </div>
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-5 will-change-transform">
               <Reveal delay={0.1}>
                 <p className="text-base text-on-surface-variant leading-relaxed">
                   Software agencies ignore thermal limits and fiber splice quality. Field cabling subcontractors ignore consensus protocols and zero-trust cryptography. MIHORA bridges both worlds inside one accountable studio.
@@ -1720,6 +1729,15 @@ export default function Home() {
       </section>
 
       {/* 10. AEO ARCHITECTURE COMPARISON MATRIX, VERIFIED Q&A & OBSIDIAN CTA */}
+      <div className="relative w-full h-44 lg:h-56 obsidian-band obsidian-grid overflow-hidden border-b border-white/10">
+        <PixiWaveBand />
+        <MotionOrbs />
+        <div className="relative z-10 h-full flex items-center justify-center px-4 text-center">
+          <div className="font-mono text-xs sm:text-sm uppercase tracking-[0.28em] text-white/90 font-semibold bg-black/25 backdrop-blur-sm rounded-full px-5 py-2.5 border border-white/15">
+            London — US Hub Watchdesk · 24/7/365
+          </div>
+        </div>
+      </div>
       <section className="w-full bg-surface py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="space-y-6">

@@ -12,14 +12,14 @@ export default function NotFound() {
       />
       <div className="space-y-6 max-w-xl">
         <div className="flex justify-center">
-          <div className="w-20 h-20 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary border border-outline/25">
+          <div className="float-y w-20 h-20 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary border border-outline/25 shadow-[0_20px_50px_-16px_rgba(2,132,199,0.6)]">
             <Search size={36} />
           </div>
         </div>
         <div className="text-xs font-mono text-primary font-semibold tracking-widest uppercase">
           Error 404 · Endpoint Not Found
         </div>
-        <h1 className="font-headline text-3xl sm:text-5xl text-on-surface font-extrabold tracking-tight">
+        <h1 className="font-headline text-5xl sm:text-7xl text-on-surface font-extrabold tracking-tight">
           Route Not Found
         </h1>
         <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
