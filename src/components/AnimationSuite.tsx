@@ -605,7 +605,7 @@ export const GsapScrollStory: React.FC = () => {
             const tl = gsap.timeline({
               scrollTrigger: {
                 trigger: hero, start: 'top top', end: '+=75%',
-                scrub: 1, pin: true, anticipatePin: 1,
+                scrub: 1, pin: true, pinType: 'transform', anticipatePin: 1,
               },
             });
             tl.to('[data-hero-content]', { yPercent: -14, scale: 0.94, opacity: 0.12, ease: 'none' }, 0)
@@ -625,7 +625,7 @@ export const GsapScrollStory: React.FC = () => {
               ease: 'none',
               scrollTrigger: {
                 trigger: wrap, start: 'top top', end: () => `+=${dist()}`,
-                scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true,
+                scrub: 1, pin: true, pinType: 'transform', anticipatePin: 1, invalidateOnRefresh: true,
               },
             });
             gsap.to('[data-hscroll-progress]', {
