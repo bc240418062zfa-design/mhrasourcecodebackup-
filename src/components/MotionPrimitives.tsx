@@ -154,6 +154,7 @@ export const StaggerGrid: React.FC<StaggerGridProps> = ({
         },
       }}
       className={className}
+      data-motion-grid="true"
     >
       {children}
     </motion.div>
@@ -282,7 +283,7 @@ export const ParallaxFrame: React.FC<ParallaxFrameProps> = ({
   }
 
   return (
-    <div ref={ref} className={`relative overflow-hidden ${className}`}>
+    <div ref={ref} data-parallax="true" className={`relative overflow-hidden ${className}`}>
       <motion.div
         style={{ y, scale }}
         className="absolute inset-0 w-full h-full will-change-transform"
@@ -404,7 +405,7 @@ export const InfiniteMarquee: React.FC<InfiniteMarqueeProps> = ({ items, classNa
     >
       <div className="animate-marquee-track py-3.5 flex items-center">
         {[0, 1].map((dup) => (
-          <div key={dup} className="flex items-center shrink-0">
+          <div key={dup} aria-hidden={dup === 1} className="flex items-center shrink-0">
             {items.map((item, idx) => (
               <div
                 key={`${dup}-${idx}`}

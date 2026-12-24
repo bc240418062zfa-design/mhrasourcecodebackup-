@@ -472,9 +472,8 @@ section article:hover { box-shadow: 0 24px 60px -18px rgba(2,132,199,.45); borde
 :focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; border-radius: 6px; }
 input, select, textarea { transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
 input:focus, select:focus, textarea:focus { border-color: rgba(56,189,248,.75) !important; box-shadow: 0 0 0 4px rgba(56,189,248,.18), 0 10px 28px -14px rgba(2,132,199,.55); }
-button:active, a:active { transform: scale(.985); }
 footer a { position: relative; transition: color .25s ease, padding-left .25s ease; }
-footer li a:hover { padding-left: 6px; color:#7dd3fc; }
+footer li a:hover { color:#7dd3fc; }
 main table tbody tr { transition: background-color .22s ease; }
 main table tbody tr:hover { background-color: rgba(56,189,248,.08); }
 details summary { cursor: pointer; transition: color .22s ease; }
@@ -483,7 +482,6 @@ details summary:hover { color:#0284c7; }
 .skeleton-shimmer { background: linear-gradient(90deg, rgba(148,163,184,.14) 25%, rgba(56,189,248,.28) 50%, rgba(148,163,184,.14) 75%); background-size:800px 100%; animation: shimmerSlide 1.4s linear infinite; }
 @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
 .float-y { animation: floatY 5s ease-in-out infinite; }
-main img { will-change: transform; }
 
 @media (prefers-reduced-motion: reduce) {
   html {

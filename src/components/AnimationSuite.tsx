@@ -482,12 +482,13 @@ export const AnimeMorphShapes: React.FC = () => {
   useEffect(() => {
     if (prefersReduced() || !ref.current) return;
     let cancelled = false;
+    let anim: { revert: () => void } | undefined;
     (async () => {
       try {
         const { animate, stagger } = await import('animejs');
         if (cancelled || !ref.current) return;
         const shapes = ref.current.querySelectorAll('[data-morph]');
-        animate(shapes, {
+        anim = animate(shapes, {
           rotate: [0, 360],
           scale: [1, 1.35, 0.85, 1],
           translateX: (_el: Element, i: number) => [0, (i % 2 ? -34 : 34), 0],
@@ -500,7 +501,7 @@ export const AnimeMorphShapes: React.FC = () => {
         });
       } catch { /* static shapes remain */ }
     })();
-    return () => { cancelled = true; };
+    return () => { cancelled = true; anim?.revert(); };
   }, []);
   return (
     <div ref={ref} aria-hidden="true" className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -528,7 +529,7 @@ export const AnimeDrawOnView: React.FC = () => {
         if (cancelled) return;
 
         // Every SVG path on the page draws itself in when seen.
-        document.querySelectorAll<SVGPathElement>('section svg path').forEach((path) => {
+        document.querySelectorAll<SVGPathElement>('[data-anime-draw]').forEach((path) => {
           if (path.closest('[data-no-anime]')) return;
           const io = new IntersectionObserver(([e]) => {
             if (!e.isIntersecting) return;
@@ -550,7 +551,7 @@ export const AnimeDrawOnView: React.FC = () => {
             (el): el is HTMLElement => el instanceof HTMLElement && el.offsetHeight > 60,
           );
           if (cards.length < 2 || cards.length > 24) return;
-          if (grid.closest('[data-hscroll]')) return;
+          if (grid.closest('[data-hscroll], form, [data-hero], [data-motion-grid]')) return;
           const io = new IntersectionObserver(([e]) => {
             if (!e.isIntersecting) return;
             io.disconnect();
@@ -582,6 +583,7 @@ export const GsapScrollStory: React.FC = () => {
     if (prefersReduced()) return;
     let cancelled = false;
     let revert: (() => void) | undefined;
+    const cleanups: (() => void)[] = [];
 
     (async () => {
       try {
@@ -619,6 +621,8 @@ export const GsapScrollStory: React.FC = () => {
             const wrap = document.querySelector<HTMLElement>('[data-hscroll]');
             const track = document.querySelector<HTMLElement>('[data-hscroll-track]');
             if (!wrap || !track) return;
+            track.style.flexWrap = 'nowrap';
+            track.style.width = 'max-content';
             const dist = () => Math.max(0, track.scrollWidth - window.innerWidth + 96);
             gsap.to(track, {
               x: () => -dist(),
@@ -658,7 +662,7 @@ export const GsapScrollStory: React.FC = () => {
                 scrollTrigger: { trigger: h2, start: 'top 92%', once: true },
               });
             });
-            section.querySelectorAll<HTMLImageElement>('img:not(.absolute)').forEach((img) => {
+            section.querySelectorAll<HTMLImageElement>('img:not(.absolute):not([data-parallax] img)').forEach((img) => {
               gsap.fromTo(img,
                 { yPercent: -7, scale: 1.16 },
                 {
@@ -666,12 +670,6 @@ export const GsapScrollStory: React.FC = () => {
                   scrollTrigger: { trigger: img, start: 'top bottom', end: 'bottom top', scrub: true },
                 });
             });
-          });
-
-          /* ---- Left progress rail draws with the whole page ---- */
-          gsap.fromTo('[data-progress-rail]', { scaleY: 0 }, {
-            scaleY: 1, ease: 'none',
-            scrollTrigger: { start: 0, end: 'max', scrub: 0.4 },
           });
 
           /* ---- Marquee speeds up with scroll velocity ---- */
@@ -706,7 +704,7 @@ export const GsapScrollStory: React.FC = () => {
             const hero = document.querySelector<HTMLElement>('[data-hero]');
             if (!frame || !hero) return;
             const drag = Draggable.create(frame, {
-              type: 'x,y', bounds: hero, inertia: true, edgeResistance: 0.72,
+              type: 'x,y', bounds: hero, inertia: false, edgeResistance: 0.72,
               onRelease() {
                 gsap.to(frame, { x: 0, y: 0, rotation: 0, duration: 1.15, ease: 'elastic.out(1, 0.42)' });
               },
@@ -719,7 +717,7 @@ export const GsapScrollStory: React.FC = () => {
           const skewSetter = gsap.quickSetter('[data-hscroll-panel]', 'skewY', 'deg');
           const clampSkew = gsap.utils.clamp(-2.4, 2.4);
           let proxy = { skew: 0 };
-          Observer.create({
+          const velocityObserver = Observer.create({
             type: 'scroll', tolerance: 12,
             onChangeY(self) {
               const skew = clampSkew(self.velocityY / -420);
@@ -733,6 +731,9 @@ export const GsapScrollStory: React.FC = () => {
             },
           });
 
+          // Observer is not tracked by gsap.context — kill it explicitly.
+          cleanups.push(() => velocityObserver.kill());
+
           /* ---- Big background words drift opposite the scroll ---- */
           gsap.utils.toArray<HTMLElement>('[data-drift]').forEach((el) => {
             gsap.fromTo(el, { xPercent: 4 }, {
@@ -744,7 +745,7 @@ export const GsapScrollStory: React.FC = () => {
         revert = () => { mm.revert(); ctx.revert(); };
       } catch { /* static page remains fully readable */ }
     })();
-    return () => { cancelled = true; revert?.(); };
+    return () => { cancelled = true; cleanups.forEach((fn) => fn()); revert?.(); };
   }, []);
   return null;
 };
@@ -775,7 +776,7 @@ export const HorizontalShowcase: React.FC<{ items: ShowcaseItem[] }> = ({ items 
     </div>
     <div
       data-hscroll-track
-      className="flex flex-col lg:flex-row gap-5 px-4 sm:px-6 lg:px-8 py-10 lg:py-14 lg:w-max"
+      className="flex flex-col lg:flex-row lg:flex-wrap gap-5 px-4 sm:px-6 lg:px-8 py-10 lg:py-14"
       style={{ perspective: '1200px' }}
     >
       {items.map((item, i) => (
@@ -816,8 +817,8 @@ export const MotionRouteTransition: React.FC<{ routeKey: string; children: React
     <motion.div
       key={routeKey}
       className="w-full"
-      initial={{ opacity: 0, y: 34, scale: 0.992, filter: 'blur(6px)' }}
-      animate={{ opacity: 1, y: 0, scale: 1, filter: 'blur(0px)' }}
+      initial={{ opacity: 0, y: 22 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{ type: 'spring', stiffness: 210, damping: 27, mass: 0.9 }}
     >
       {children}
@@ -856,11 +857,7 @@ export const MotionOrbs: React.FC = () => {
       {orbs.map((cls, i) => (
         <motion.span
           key={cls}
-          drag
-          dragElastic={0.65}
-          dragSnapToOrigin
-          whileDrag={{ scale: 2.1, cursor: 'grabbing' }}
-          className={`absolute rounded-full shadow-[0_0_18px_rgba(56,189,248,0.8)] pointer-events-auto cursor-grab ${cls}`}
+          className={`absolute rounded-full shadow-[0_0_18px_rgba(56,189,248,0.8)] ${cls}`}
           animate={{ y: [0, -26 - i * 5, 0], x: [0, i % 2 ? 16 : -16, 0], scale: [1, 1.5, 1], opacity: [0.55, 1, 0.55] }}
           transition={{ duration: 5.5 + i, repeat: Infinity, ease: 'easeInOut', delay: i * 0.7 }}
         />
@@ -896,7 +893,7 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
   }, [shouldReduce, mx, my]);
 
   useEffect(() => {
-    if (prefersReduced()) return;
+    if (prefersReduced() || saveData()) return;
     let cancelled = false;
     const cleanups: (() => void)[] = [];
     const timer = window.setTimeout(() => {
@@ -929,7 +926,7 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
                   scrollTrigger: { trigger: h, start: 'top 94%', once: true },
                 });
               });
-              main.querySelectorAll<HTMLImageElement>('img:not(.absolute)').forEach((img) => {
+              main.querySelectorAll<HTMLImageElement>('img:not(.absolute):not([data-parallax] img)').forEach((img) => {
                 gsap.fromTo(img, { yPercent: -6, scale: 1.14 }, {
                   yPercent: 6, scale: 1.14, ease: 'none',
                   scrollTrigger: { trigger: img, start: 'top bottom', end: 'bottom top', scrub: true },
@@ -959,6 +956,7 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
               (el): el is HTMLElement => el instanceof HTMLElement && el.offsetHeight > 60,
             );
             if (cards.length < 2 || cards.length > 24) return;
+            if (grid.closest('form, [data-hero], [data-motion-grid]')) return;
             const io = new IntersectionObserver(([e]) => {
               if (!e.isIntersecting) return;
               io.disconnect();
@@ -970,7 +968,7 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
             io.observe(grid);
             cleanups.push(() => io.disconnect());
           });
-          main?.querySelectorAll<SVGPathElement>('svg path').forEach((path) => {
+          main?.querySelectorAll<SVGPathElement>('[data-anime-draw]').forEach((path) => {
             const io = new IntersectionObserver(([e]) => {
               if (!e.isIntersecting) return;
               io.disconnect();
@@ -989,8 +987,11 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
           const first = document.querySelector<HTMLElement>('main section');
           if (!first || cancelled) return;
           const cs = getComputedStyle(first);
+          const prevPosition = first.style.position;
+          const prevOverflow = first.style.overflow;
           if (cs.position === 'static') first.style.position = 'relative';
           if (cs.overflow === 'visible') first.style.overflow = 'hidden';
+          cleanups.push(() => { first.style.position = prevPosition; first.style.overflow = prevOverflow; });
           const host = document.createElement('div');
           host.setAttribute('aria-hidden', 'true');
           host.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;';
@@ -1082,7 +1083,18 @@ export const GlobalMotion: React.FC<{ routeKey: string }> = ({ routeKey }) => {
     };
   }, [routeKey, isHome]);
 
-  if (shouldReduce) return null;
+  if (shouldReduce) {
+    return showTop ? (
+      <button
+        type="button"
+        aria-label="Back to top"
+        onClick={() => window.scrollTo({ top: 0 })}
+        className="fixed bottom-6 right-6 z-[56] w-12 h-12 rounded-full bg-blue-700 text-white border border-white/25 cursor-pointer flex items-center justify-center text-lg font-bold"
+      >
+        ↑
+      </button>
+    ) : null;
+  }
   return (
     <>
       <div
@@ -1129,6 +1141,7 @@ export const AnimeMotionPath: React.FC = () => {
   useEffect(() => {
     if (prefersReduced() || !ref.current) return;
     let cancelled = false;
+    const anims: { revert: () => void }[] = [];
     (async () => {
       try {
         const { animate, createMotionPath, stagger } = await import('animejs');
@@ -1136,17 +1149,17 @@ export const AnimeMotionPath: React.FC = () => {
         const path = ref.current.querySelector('[data-motion-path]');
         const dots = ref.current.querySelectorAll('[data-path-dot]');
         if (!path || !dots.length) return;
-        animate(dots, {
+        anims.push(animate(dots, {
           ...createMotionPath(path as SVGPathElement),
           duration: 7200,
           delay: stagger(2400),
           ease: 'inOutSine',
           loop: true,
-        });
-        animate(path, { opacity: [0.14, 0.4, 0.14], duration: 5200, ease: 'inOutSine', loop: true });
+        }));
+        anims.push(animate(path, { opacity: [0.14, 0.4, 0.14], duration: 5200, ease: 'inOutSine', loop: true }));
       } catch { /* static path remains */ }
     })();
-    return () => { cancelled = true; };
+    return () => { cancelled = true; anims.forEach((a) => a.revert()); };
   }, []);
   return (
     <div ref={ref} aria-hidden="true" className="absolute inset-x-0 bottom-[16%] h-40 overflow-visible pointer-events-none hidden md:block">
