@@ -183,7 +183,7 @@ function ServiceCards() {
     <div className="grid">
       {services.map((s) => (
         <Link className="card" key={s.route} to={s.route}>
-          <h3>{s.blocks.find((b) => b.tag === 'h1')?.text || s.title}</h3>
+          <h3>{(s.blocks.find((b) => b.tag === 'h1')?.text || s.title).split('|')[0].trim()}</h3>
           <p>{s.description}</p><span className="go">Open service →</span>
         </Link>
       ))}
@@ -246,7 +246,7 @@ function PageView({ route }: { route: string }) {
   const searchable = ['/glossary/', '/faq/', '/docs/', '/insights/', '/resources/'].includes(route);
   const home = route === '/';
   return (
-    <Spring.main id="main" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: .45 }}>
+    <Spring.main key={route} id="main" tabIndex={-1} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: .45 }}>
       <Hero page={page} home={home} />
       <Ticker />
       <div className="wrap">

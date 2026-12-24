@@ -10,24 +10,10 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://mihora.tech/og-image.jpg</image:loc>
-      <image:title>MIHORA.TECH — Sovereign Engineering &amp; Datacenter Infrastructure</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://mihora.tech/founder-matti.jpg</image:loc>
-      <image:title>M. Matti ul Hasnain — Co-Founder &amp; Principal Systems Architect</image:title>
-      <image:caption>M. Matti ul Hasnain leads sovereign systems architecture and physical datacenter engineering at MIHORA.TECH</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://mihora.tech/founder-omema.jpg</image:loc>
-      <image:title>Omema Iqbal (Omaima Hasnain) — Co-Founder &amp; Operations Director</image:title>
-      <image:caption>Omema Iqbal directs global dual-hub operations and enterprise delivery at MIHORA.TECH</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://mihora.tech/mihora-logo.svg</image:loc>
-      <image:title>MIHORA.TECH Official Vector Emblem</image:title>
-    </image:image>
+    
+    
+    
+    
   </url>
 
   <!-- Tier 2: High-Value Commercial & Technical Money Pages (0.92–0.95) -->
@@ -42,14 +28,8 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://mihora.tech/founder-matti.jpg</image:loc>
-      <image:title>M. Matti ul Hasnain — Co-Founder of MIHORA.TECH</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://mihora.tech/founder-omema.jpg</image:loc>
-      <image:title>Omema Iqbal (Omaima Hasnain) — Co-Founder of MIHORA.TECH</image:title>
-    </image:image>
+    
+    
   </url>
   <url>
     <loc>https://mihora.tech/engineering/</loc>

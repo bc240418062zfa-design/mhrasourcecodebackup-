@@ -41,7 +41,7 @@ export function PixiField() {
       el.addEventListener('pointermove', onMove);
       el.addEventListener('pointerdown', onDown);
       let visible = true;
-      const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; });
+      const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) app.ticker.start(); else app.ticker.stop(); });
       io.observe(el);
       let frame = 0;
       app.ticker.maxFPS = 30;
@@ -87,17 +87,17 @@ export function AnimeTitle({ text }: { text: string }) {
   const ref = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     if (reduced() || !ref.current) return;
-    let revert = () => {};
+    let revert = () => {}; let dead=false;
     (async () => {
       const { animate, stagger } = await import('animejs');
-      if (!ref.current) return;
+      if (dead || !ref.current) return;
       const anim = animate(ref.current.querySelectorAll('.wi'), {
         translateY: ['55%', '0%'], opacity: [0, 1], rotate: [3, 0],
         duration: 900, delay: stagger(65), ease: 'outExpo',
       });
       revert = () => anim.revert();
     })();
-    return () => revert();
+    return () => { dead=true; revert(); };
   }, [text]);
   return (
     <h1 ref={ref}>
@@ -112,11 +112,12 @@ export function AnimeTitle({ text }: { text: string }) {
 export function useGsapChoreography(route: string) {
   useEffect(() => {
     if (reduced()) return;
-    let ctx: { revert: () => void } | undefined;
-    (async () => {
+    let ctx: { revert: () => void } | undefined; let dead=false;
+    (async () => { try {
       const gsapMod = await import('gsap');
       const { ScrollTrigger } = await import('gsap/ScrollTrigger');
       const gsap = gsapMod.gsap || gsapMod.default;
+      if (dead) return;
       gsap.registerPlugin(ScrollTrigger);
       ctx = gsap.context(() => {
         gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((el) => {
@@ -137,8 +138,8 @@ export function useGsapChoreography(route: string) {
           scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
         });
       });
-    })();
-    return () => ctx?.revert();
+    } catch { /* content stays visible */ } })();
+    return () => { dead=true; ctx?.revert(); };
   }, [route]);
 }
 
