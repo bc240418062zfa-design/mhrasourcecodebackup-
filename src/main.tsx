@@ -1,16 +1,7 @@
-import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
-import { MotionConfig } from 'motion/react';
-import App from './app';
-import './styles.css';
-
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <MotionConfig reducedMotion="user">
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
-    </MotionConfig>
-  </StrictMode>,
+  <main style={{fontFamily:'system-ui',padding:'4rem 1.5rem',maxWidth:720,margin:'0 auto'}}>
+    <h1>MIHORA Tech</h1>
+    <p>Our new website is being built page by page. Write to <a href="mailto:hello@mihora.tech">hello@mihora.tech</a>.</p>
+  </main>
 );
