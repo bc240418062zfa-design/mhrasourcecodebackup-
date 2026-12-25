@@ -1003,6 +1003,7 @@ export default function Layout() {
                 <li><Link to="/glossary/" className="hover:text-white transition-colors">Engineering Glossary</Link></li>
                 <li><Link to="/resources/" className="hover:text-white transition-colors">Knowledge Hub &amp; Standards</Link></li>
                 <li><Link to="/docs/" className="hover:text-white transition-colors">Technical Docs Codex</Link></li>
+                <li><Link to="/insights/" className="hover:text-white transition-colors">Technical Insights &amp; Whitepapers</Link></li>
               </ul>
             </div>
 
