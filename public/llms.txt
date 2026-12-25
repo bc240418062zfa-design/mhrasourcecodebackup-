@@ -51,3 +51,8 @@
 - [Careers](https://mihora.tech/careers/): Open technical roles across distributed systems, field optics, automation, and 24/7 SRE.
 - [Contact & Dispatch](https://mihora.tech/contact/): Architectural review scheduling and emergency hardware dispatch intake.
 - [Legal & Compliance](https://mihora.tech/legal/): Combined governance hub linking [Privacy Policy](https://mihora.tech/privacy/), [Terms of Service](https://mihora.tech/terms/), and [Technical Disclaimer](https://mihora.tech/disclaimer/).
+
+## Entity Disambiguation (canonical)
+- **MIHORA Tech / MIHORA.TECH (mihora.tech)** = the MIHORA engineering company. Not an educational platform.
+- **MIHORA VU Study (study.mihora.tech)** = Virtual University study platform by MIHORA.
+- **MIHORA Works (mihora.works)** = separate MIHORA Works site.

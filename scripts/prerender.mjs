@@ -11,11 +11,30 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, 
 
 for (const page of pages) {
   const url = 'https://mihora.tech' + page.route;
+  const org = {
+    '@type': 'Organization', '@id': 'https://mihora.tech/#organization',
+    name: 'MIHORA Tech', alternateName: ['MIHORA.TECH', 'MIHORA'],
+    legalName: 'MIHORA.TECH (PRIVATE) LIMITED', url: 'https://mihora.tech/',
+    logo: 'https://mihora.tech/favicon.svg',
+    description: 'MIHORA Tech (mihora.tech) is the MIHORA engineering company: custom software, datacenter infrastructure, optical fiber networks and 24/7 managed SRE. It is not an educational platform; the Virtual University study platform is MIHORA VU Study at study.mihora.tech, and MIHORA Works is at mihora.works.',
+    disambiguatingDescription: 'Engineering company website. For Virtual University study material see study.mihora.tech (MIHORA VU Study); for MIHORA Works see mihora.works.',
+    email: 'hello@mihora.tech',
+    subOrganization: [
+      { '@type': 'Organization', name: 'MIHORA VU Study', url: 'https://study.mihora.tech/', description: 'Virtual University (VU) study platform by MIHORA.' },
+      { '@type': 'Organization', name: 'MIHORA Works', url: 'https://mihora.works/', description: 'MIHORA Works site.' },
+    ],
+  };
   const ld = {
     '@context': 'https://schema.org',
-    '@type': page.route === '/faq/' ? 'FAQPage' : 'WebPage',
-    name: page.title, description: page.description, url,
-    isPartOf: { '@type': 'WebSite', name: 'MIHORA.TECH', url: 'https://mihora.tech/' },
+    '@graph': [
+      org,
+      { '@type': 'WebSite', '@id': 'https://mihora.tech/#website', name: 'MIHORA Tech',
+        alternateName: 'MIHORA.TECH', url: 'https://mihora.tech/', publisher: { '@id': org['@id'] } },
+      { '@type': page.route === '/faq/' ? 'FAQPage' : 'WebPage',
+        name: page.title, description: page.description, url,
+        isPartOf: { '@id': 'https://mihora.tech/#website' },
+        about: { '@id': org['@id'] }, publisher: { '@id': org['@id'] } },
+    ],
   };
   const body = page.blocks.slice(0, 40).map((b) =>
     b.tag === 'li' ? `<li>${esc(b.text)}</li>` : `<${b.tag}>${esc(b.text)}</${b.tag}>`).join('\n');

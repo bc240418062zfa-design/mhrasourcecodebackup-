@@ -1,8 +1,8 @@
 [
  {
   "route": "/",
-  "title": "MIHORA.TECH — Sovereign Engineering & Datacenter Systems",
-  "description": "Founded by M. Matti ul Hasnain & Omema Iqbal across London and our US Hub. Custom software, OTDR-certified fiber optics, datacenters, and 24/7 SRE.",
+  "title": "MIHORA Tech — Sovereign Engineering & Datacenter Systems | MIHORA.TECH",
+  "description": "MIHORA Tech (mihora.tech) is the MIHORA engineering company founded by M. Matti ul Hasnain & Omema Iqbal: custom software, datacenters, optical fiber and 24/7 SRE across London and our US Hub. VU study material is at study.mihora.tech.",
   "blocks": [
    {
     "tag": "h1",
@@ -5918,6 +5918,14 @@
    {
     "tag": "h1",
     "text": "Frequently Asked Questions (FAQ)"
+   },
+   {
+    "tag": "h2",
+    "text": "Is MIHORA Tech an educational or Virtual University platform?"
+   },
+   {
+    "tag": "p",
+    "text": "No. MIHORA Tech at mihora.tech is the MIHORA engineering company (software, datacenter infrastructure, optical fiber networks and managed SRE). The Virtual University study platform is MIHORA VU Study at study.mihora.tech. MIHORA Works is a separate site at mihora.works."
    },
    {
     "tag": "p",
