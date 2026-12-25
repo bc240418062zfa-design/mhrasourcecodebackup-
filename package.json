@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "git fetch --unshallow origin; git config user.name KIMMY; git config user.email support@mihora.tech; git read-tree --reset -u 9e77df889144db8bccb748ebbd0af3b0f7eaa768; git commit -m 'Restore exact pre-Anime tree 9e77df8 including binary assets'; git push origin HEAD:main; vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs && node scripts/generate-routes.js",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist/server.cjs && node scripts/generate-routes.js",
     "start": "node dist/server.cjs",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
