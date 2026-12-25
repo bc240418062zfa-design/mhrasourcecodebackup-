@@ -321,7 +321,7 @@
 
 .hero-ambient-mesh {
   background-image:
-    radial-gradient(65% 55% at 78% 18%, rgba(37, 99, 235, 0.18) 0%, rgba(37, 99, 235, 0.03) 48%, transparent 72%),
+    radial-gradient(65% 55% at var(--gsap-mesh-x, 78%) var(--gsap-mesh-y, 18%), rgba(37, 99, 235, 0.18) 0%, rgba(37, 99, 235, 0.03) 48%, transparent 72%),
     radial-gradient(45% 45% at 15% 82%, rgba(245, 158, 11, 0.08) 0%, transparent 70%);
 }
 
@@ -466,4 +466,11 @@
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Wave 2 GSAP layer */
+[data-gsap-hero] { --gsap-mesh-x: 78%; --gsap-mesh-y: 18%; }
+.gsap-char, .gsap-word { display: inline-block; will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  .gsap-char, .gsap-word { transform: none !important; opacity: 1 !important; }
 }

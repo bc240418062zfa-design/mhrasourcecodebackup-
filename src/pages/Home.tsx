@@ -371,13 +371,13 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* 01. LUMINOUS OBSIDIAN SOVEREIGN ATELIER HERO */}
-      <section className="relative w-full min-h-[84vh] flex flex-col justify-between overflow-hidden obsidian-band obsidian-grid hero-ambient-mesh border-b border-white/10">
+      <section data-gsap-hero className="relative w-full min-h-[84vh] flex flex-col justify-between overflow-hidden obsidian-band obsidian-grid hero-ambient-mesh border-b border-white/10">
         <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-12 lg:pt-20 lg:pb-16 flex-1 flex items-center">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
             {/* Left Typographic Hero Hierarchy */}
             <div className="lg:col-span-7 space-y-6">
               <Reveal>
-                <div className="font-mono text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold">
+                <div data-gsap-scramble className="font-mono text-xs uppercase tracking-[0.22em] text-amber-400 font-semibold">
                   MIHORA.TECH &middot; M. Matti ul Hasnain &amp; Omema Iqbal
                 </div>
               </Reveal>
@@ -427,7 +427,7 @@ export default function Home() {
             <div className="lg:col-span-5">
               <Reveal direction="left" delay={0.14}>
                 <Tilt3DFrame maxTilt={3.5}>
-                  <div className="luxury-bezel rounded-2xl overflow-hidden bg-[#080d18]">
+                  <div data-gsap-hero-panel className="luxury-bezel rounded-2xl overflow-hidden bg-[#080d18]">
                     <div className="relative aspect-[16/10] w-full overflow-hidden">
                       <motion.img
                         initial={{ scale: 1.12 }}
@@ -440,7 +440,7 @@ export default function Home() {
                       <div data-photo-overlay="true" className="contents">
                         <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/92 via-[#080d18]/25 to-transparent" />
                         <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 font-mono text-[11px]">
-                          <span className="text-amber-400 font-semibold uppercase tracking-wider">
+                          <span data-gsap-float className="text-amber-400 font-semibold uppercase tracking-wider">
                             UK-LON-01 &harr; US-01
                           </span>
                           <span className="text-slate-200 font-semibold tabular-nums">
@@ -471,7 +471,7 @@ export default function Home() {
                         </div>
                         <div className="py-2 flex items-center justify-between gap-4">
                           <dt className="text-slate-400">Optical Certification</dt>
-                          <dd className="text-emerald-400 font-semibold tabular-nums">&le; 0.03 dB Splice Mean</dd>
+                          <dd className="text-emerald-400 font-semibold tabular-nums">&le; <span data-gsap-counter="0.03" data-gsap-decimals="2" data-gsap-suffix=" dB">0.03 dB</span> Splice Mean</dd>
                         </div>
                         <div className="py-2 flex items-center justify-between gap-4">
                           <dt className="text-slate-400">Cryptographic Custody</dt>
@@ -489,7 +489,7 @@ export default function Home() {
         {/* Bottom 4-Column Hairline Proof Telemetry Dock */}
         <div className="relative z-10 w-full border-t border-white/12 bg-[#04060c]/85 backdrop-blur-xl">
           <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/12">
-            <div className="px-6 py-4 flex flex-col justify-between gap-1.5">
+            <div data-gsap-stat className="px-6 py-4 flex flex-col justify-between gap-1.5">
               <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-slate-400">
                 <span>Watchdesk Corridor</span>
                 <button
@@ -522,7 +522,7 @@ export default function Home() {
               </div>
             </div>
 
-            <Link to="/status/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
+            <Link data-gsap-stat to="/status/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
               <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
                 Quorum Availability
               </div>
@@ -532,7 +532,7 @@ export default function Home() {
               <div className="font-mono text-xs text-emerald-400">Synchronized Dual-Hub SRE</div>
             </Link>
 
-            <Link to="/case-studies/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
+            <Link data-gsap-stat to="/case-studies/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
               <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
                 Certified Fiber Span
               </div>
@@ -542,7 +542,7 @@ export default function Home() {
               <div className="font-mono text-xs text-slate-400">EXFO Bidirectional OTDR</div>
             </Link>
 
-            <Link to="/tools/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
+            <Link data-gsap-stat to="/tools/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
               <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
                 Mean Splice Loss
               </div>
@@ -639,7 +639,7 @@ export default function Home() {
 
               <div className="flex items-center justify-between pt-2 border-t border-outline/15">
                 <div className="font-mono text-xs text-on-surface-variant">
-                  <span className="text-on-surface font-bold">1,200+ Production Racks</span> · 4h Regional Field SLA
+                  <span className="text-on-surface font-bold"><span data-gsap-counter="1200" data-gsap-suffix="+">1,200+</span> Production Racks</span> · 4h Regional Field SLA
                 </div>
                 <Link
                   to="/services/"
@@ -917,7 +917,7 @@ export default function Home() {
 
                 {/* Curved Great-Circle Optical Paths */}
                 {MESH_ARCS.map((arc) => (
-                  <g key={arc.id}>
+                  <g key={arc.id} data-gsap-arc={arc.primary ? 'true' : undefined}>
                     <path
                       d={arc.d}
                       fill="none"
@@ -933,6 +933,8 @@ export default function Home() {
                     />
                   </g>
                 ))}
+
+                <circle data-gsap-arc-dot cx="465" cy="155" r="5" fill="#f59e0b" stroke="#fff7ed" strokeWidth="1.5" pointerEvents="none" />
 
                 {/* Interactive Optical Nodes */}
                 {Object.entries(nodeData).map(([id, node]) => {
@@ -1100,7 +1102,7 @@ export default function Home() {
 
           <StaggerGrid className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <StaggerItem>
-              <SpotlightSurface className="surface-card rounded-2xl overflow-hidden h-full flex flex-col justify-between">
+              <SpotlightSurface data-gsap-card className="surface-card rounded-2xl overflow-hidden h-full flex flex-col justify-between">
                 <div className="h-36 w-full overflow-hidden relative border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.systemsEngineeringHub}
@@ -1160,7 +1162,7 @@ export default function Home() {
             </StaggerItem>
 
             <StaggerItem>
-              <SpotlightSurface className="surface-card rounded-2xl overflow-hidden h-full flex flex-col justify-between">
+              <SpotlightSurface data-gsap-card className="surface-card rounded-2xl overflow-hidden h-full flex flex-col justify-between">
                 <div className="h-36 w-full overflow-hidden relative border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.londonCommandStudio}
@@ -1273,7 +1275,7 @@ export default function Home() {
             })}
           </div>
 
-          <div className="surface-card rounded-2xl p-6 sm:p-10">
+          <div data-gsap-card className="surface-card rounded-2xl p-6 sm:p-10">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeServiceIdx}
@@ -1633,7 +1635,7 @@ export default function Home() {
 
             <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
               <Tilt3DFrame maxTilt={4}>
-                <div className="surface-card rounded-2xl overflow-hidden shadow-lg">
+                <div data-gsap-card className="surface-card rounded-2xl overflow-hidden shadow-lg">
                   <img
                     src={VISUAL_ASSETS.fiberOpticsHardware}
                     alt="Certified high-density optical fiber patch array and QSFP transceivers"

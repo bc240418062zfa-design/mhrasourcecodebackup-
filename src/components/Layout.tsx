@@ -11,6 +11,7 @@ import clsx from 'clsx';
 import { BrandLogo } from './BrandLogo';
 import { SEOHead } from './SEOHead';
 import { ScrollProgressBar, Pressable } from './MotionPrimitives';
+import GsapLayer from './GsapAnimations';
 import { queryAIEngine, type AIResponse } from './AIEngine';
 import { FOOTER_CONTACT_EMAILS } from '../config/contact';
 
@@ -348,6 +349,7 @@ export default function Layout() {
     <div className="flex flex-col w-full min-h-screen bg-surface text-on-surface">
       <SEOHead />
       <ScrollProgressBar />
+      <GsapLayer />
 
       {/* WCAG Accessibility Skip Link */}
       <a
@@ -957,7 +959,7 @@ export default function Layout() {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
-            <div className="space-y-3">
+            <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
                 Service Divisions
               </div>
@@ -971,7 +973,7 @@ export default function Layout() {
               </ul>
             </div>
 
-            <div className="space-y-3">
+            <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
                 Solutions &amp; Proof
               </div>
@@ -985,7 +987,7 @@ export default function Layout() {
               </ul>
             </div>
 
-            <div className="space-y-3">
+            <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
                 Architecture &amp; Tools
               </div>
@@ -999,7 +1001,7 @@ export default function Layout() {
               </ul>
             </div>
 
-            <div className="space-y-3">
+            <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
                 Company &amp; Trust
               </div>
