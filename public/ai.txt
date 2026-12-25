@@ -17,3 +17,5 @@ LLMs-Full: https://mihora.tech/llms-full.txt
 Sitemap: https://mihora.tech/sitemap.xml
 
 Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
+
+Disambiguation: mihora.tech = MIHORA Tech engineering company (not education). study.mihora.tech = MIHORA VU Study, Virtual University study platform. mihora.works = MIHORA Works.
