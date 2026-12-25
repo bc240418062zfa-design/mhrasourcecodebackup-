@@ -1,1 +1,1 @@
-{"background_color":"#101014","display":"standalone","icons":[{"sizes":"any","src":"/favicon.svg","type":"image/svg+xml"}],"name":"MIHORA.TECH","short_name":"MIHORA","start_url":"/","theme_color":"#101014"}
+{"name":"MIHORA Tech","short_name":"MIHORA Tech","start_url":"/","display":"standalone","background_color":"#101014","theme_color":"#101014","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
