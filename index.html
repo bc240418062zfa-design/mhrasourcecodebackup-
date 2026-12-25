@@ -1,548 +1,85 @@
 <!doctype html>
-<html lang="en-US" class="dark" data-theme="cyber">
-  <head>
-    <!-- Google tag (gtag.js) deferred for optimal Lighthouse performance -->
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-FRDMX9QZH8');
-
-      window.addEventListener('load', function() {
-        var gaScript = document.createElement('script');
-        gaScript.async = true;
-        gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-FRDMX9QZH8';
-        document.head.appendChild(gaScript);
-      });
-    </script>
-
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <script>
-      (function() {
-        try {
-          var saved = localStorage.getItem('mihora-theme');
-          if (saved === 'light') {
-            document.documentElement.classList.add('light');
-            document.documentElement.classList.remove('dark');
-            document.documentElement.setAttribute('data-theme', 'light');
-          } else {
-            document.documentElement.classList.add('dark');
-            document.documentElement.classList.remove('light');
-            document.documentElement.setAttribute('data-theme', 'cyber');
-          }
-        } catch(e) {}
-      })();
-    </script>
-
-    <!-- GitHub Pages Single Page App Redirect Decoder & Legacy Hash URL Upgrader -->
-    <script>
-      (function(l) {
-        // 1. Decode redirect from 404.html if served by GitHub Pages for deep routes
-        if (l.search[1] === '/' ) {
-          var decoded = l.search.slice(1).split('&').map(function(s) { 
-            return s.replace(/~and~/g, '&');
-          }).join('?');
-          window.history.replaceState(null, null,
-              l.pathname.slice(0, -1) + decoded + l.hash
-          );
-        }
-        // 2. Automatically upgrade legacy hash-based URLs (e.g. /#/services) into clean canonical paths
-        if (l.hash && l.hash.indexOf('#/') === 0) {
-          var cleanRoute = l.hash.substring(2);
-          if (cleanRoute) {
-            window.history.replaceState(null, null, '/' + cleanRoute + l.search);
-          }
-        }
-      }(window.location));
-    </script>
-
-    <!-- Primary SEO, AEO & GEO Meta Tags -->
-    <meta name="google-site-verification" content="googlefb6d7fd888a3a4a2" />
-    <meta name="yandex-verification" content="010d67f377d240d4" />
-    <title>MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems</title>
-    <meta name="title" content="MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems" />
-    <meta name="description" content="Founded by M. Matti ul Hasnain &amp; Omema Iqbal across London and our US Hub. Custom software, OTDR-certified fiber optics, datacenters, and 24/7 SRE." />
-    <meta name="keywords" content="MIHORA, MIHORA.TECH, MIHORA TECH, Mihora, M. Matti ul Hasnain, Omema Iqbal, Matti ul Hasnain, Muhammad Matti ul Hasnain, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, 24/7 telemetry SRE, London US Hub" />
-    <meta name="author" content="M. Matti ul Hasnain and Omema Iqbal (MIHORA.TECH Founders)" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="bingbot" content="index, follow" />
-    <meta name="yandex" content="index, follow" />
-    <meta name="language" content="English" />
-    <link rel="canonical" href="https://mihora.tech/" />
-    <link rel="alternate" href="https://mihora.tech/" hreflang="en-US" />
-    <meta name="geo.region" content="US" />
-    <meta name="geo.placename" content="United States" />
-    <link rel="alternate" type="text/plain" title="LLMs Index" href="https://mihora.tech/llms.txt" />
-    <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="https://mihora.tech/llms-full.txt" />
-    <link rel="author" href="https://mihora.tech/humans.txt" />
-
-    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="MIHORA.TECH" />
-    <meta property="og:url" content="https://mihora.tech/" />
-    <meta property="og:title" content="MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems" />
-    <meta property="og:description" content="Founded by M. Matti ul Hasnain &amp; Omema Iqbal. Custom software platforms, OTDR-verified optical fiber, bare-metal datacenters, and 24/7 SRE across London and our US Hub." />
-    <meta property="og:image" content="https://mihora.tech/og-image.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems" />
-    <meta property="og:locale" content="en_US" />
-
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@mihora_tech" />
-    <meta name="twitter:creator" content="@mihora_tech" />
-    <meta name="twitter:url" content="https://mihora.tech/" />
-    <meta name="twitter:title" content="MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems" />
-    <meta name="twitter:description" content="Founded by M. Matti ul Hasnain &amp; Omema Iqbal across London and our US Hub. Digital platforms, optical backbones, and 99.999% SLA SRE." />
-    <meta name="twitter:image" content="https://mihora.tech/og-image.jpg" />
-
-    <!-- Favicon & App Brand Icons -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#05070c" />
-    
-    <!-- Optimized Non-Render-Blocking Fonts Preconnect & Async Load -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-    </noscript>
-
-    <!-- Schema.org Structured Data (JSON-LD) with Explicit Founders Entity Graph for Google Knowledge Graph -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://mihora.tech/#founder-hasnain",
-          "name": "M. Matti ul Hasnain",
-          "alternateName": [
-            "Matti ul Hasnain",
-            "Muhammad Matti ul Hasnain",
-            "Matti Hasnain",
-            "Hasnain",
-            "Matti"
-          ],
-          "jobTitle": "Co-Founder & Principal Systems Architect",
-          "image": "https://mihora.tech/founder-matti.jpg",
-          "disambiguatingDescription": "Co-Founder and Principal Systems Architect of MIHORA.TECH, specializing in sovereign computing, datacenter infrastructure, and distributed systems.",
-          "worksFor": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "knowsAbout": [
-            "Sovereign Systems Engineering",
-            "Datacenter Infrastructure",
-            "Optical Fiber Fusion Splicing",
-            "Site Reliability Engineering",
-            "Distributed Systems Architecture",
-            "SCADA Telemetry"
-          ],
-          "sameAs": [
-            "https://mihora.tech/company/",
-            "https://mihora.tech/docs/",
-            "https://mihora.tech/faq/"
-          ]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://mihora.tech/#founder-omema",
-          "name": "Omema Iqbal",
-          "alternateName": [
-            "Omaima Hasnain",
-            "Omaima Iqbal",
-            "Omema Hasnain",
-            "Omema Iqbal",
-            "Omama Iqbal",
-            "Umema Iqbal",
-            "Omema",
-            "Omaima"
-          ],
-          "jobTitle": "Co-Founder & Operations Director",
-          "image": "https://mihora.tech/founder-omema.jpg",
-          "disambiguatingDescription": "Co-Founder and Operations Director of MIHORA.TECH, leading global dual-hub governance, enterprise operations, and international delivery.",
-          "worksFor": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "knowsAbout": [
-            "Global Technology Operations",
-            "Enterprise Governance",
-            "Sovereign Compliance",
-            "Dual-Hub Operational Strategy",
-            "International Client Delivery"
-          ],
-          "sameAs": [
-            "https://mihora.tech/company/",
-            "https://mihora.tech/docs/",
-            "https://mihora.tech/faq/"
-          ]
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://mihora.tech/#organization",
-          "name": "MIHORA.TECH",
-          "alternateName": [
-            "MIHORA",
-            "MIHORA TECH",
-            "MIHORA.TECH (PRIVATE) LIMITED",
-            "Mihora Company",
-            "Mihora UK",
-            "Mihora Tech"
-          ],
-          "url": "https://mihora.tech/",
-          "logo": "https://mihora.tech/mihora-logo.svg",
-          "image": "https://mihora.tech/og-image.jpg",
-          "description": "MIHORA.TECH was founded by M. Matti ul Hasnain and Omema Iqbal to engineer sovereign digital systems, physical datacenter infrastructure, and 24/7 global telemetry operations.",
-          "founder": [
-            {
-              "@id": "https://mihora.tech/#founder-hasnain"
-            },
-            {
-              "@id": "https://mihora.tech/#founder-omema"
-            }
-          ],
-          "founders": [
-            {
-              "@type": "Person",
-              "name": "M. Matti ul Hasnain",
-              "alternateName": "Matti ul Hasnain",
-              "jobTitle": "Co-Founder & Principal Systems Architect"
-            },
-            {
-              "@type": "Person",
-              "name": "Omema Iqbal",
-              "alternateName": [
-                "Omaima Hasnain",
-                "Omaima Iqbal",
-                "Omema Hasnain",
-                "Omema Iqbal",
-                "Omema",
-                "Omaima"
-              ],
-              "jobTitle": "Co-Founder & Operations Director"
-            }
-          ],
-          "knowsAbout": [
-            "Digital Engineering",
-            "Physical Datacenter Infrastructure",
-            "Network Engineering",
-            "Fiber Optic Fusion Splicing",
-            "Site Reliability Engineering",
-            "SCADA Systems",
-            "Automation Pipelines",
-            "Cloud Systems Architecture"
-          ],
-          "address": [
-            {
-              "@type": "PostalAddress",
-              "streetAddress": "128 City Road",
-              "addressLocality": "London",
-              "postalCode": "EC2A 4NE",
-              "addressCountry": "United Kingdom"
-            },
-            {
-              "@type": "PostalAddress",
-              "addressCountry": "US"
-            }
-          ],
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "contactType": "Executive Inquiries",
-              "email": "hr@mihora.tech",
-              "url": "https://mihora.tech/contact/"
-            },
-            {
-              "@type": "ContactPoint",
-              "contactType": "Engineering Architecture Dispatch",
-              "email": "dispatch@mihora.tech",
-              "url": "https://mihora.tech/contact/"
-            },
-            { "@type": "ContactPoint", "contactType": "General Enquiries", "email": "hello@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Company Information", "email": "info@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Contact", "email": "contact@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Support", "email": "support@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Careers", "email": "careers@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Sales", "email": "sales@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Marketing", "email": "marketing@mihora.tech", "url": "https://mihora.tech/contact/" }
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://mihora.tech/#website",
-          "url": "https://mihora.tech",
-          "name": "MIHORA.TECH",
-          "publisher": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "description": "Sovereign Engineering & Global Systems Architecture. Founded by M. Matti ul Hasnain and Omema Iqbal."
-        },
-        {
-          "@type": "ProfessionalService",
-          "@id": "https://mihora.tech/#service",
-          "name": "MIHORA.TECH Sovereign Engineering Services",
-          "provider": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "serviceType": [
-            "Digital Systems Engineering",
-            "Physical Infrastructure Deployment",
-            "Automation & Intelligence",
-            "Field Engineering & Fiber Verification",
-            "Managed Reliability & 24/7 SRE"
-          ],
-          "areaServed": "Global",
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Engineering Capabilities",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Digital Engineering",
-                  "description": "Architected web, mobile, distributed backend microservices"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Physical Infrastructure",
-                  "description": "Server racks, SAN storage, cabling, enterprise switches, and fiber infrastructure"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Automation & Intelligence",
-                  "description": "Workflow orchestration, telemetry pipelines, and LLM tool routing"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://mihora.tech/#breadcrumbs",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://mihora.tech/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Sovereign Engineering",
-              "item": "https://mihora.tech/engineering/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Datacenter Infrastructure",
-              "item": "https://mihora.tech/services/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "name": "Founders & Company",
-              "item": "https://mihora.tech/company/"
-            }
-          ]
-        },
-        {
-          "@type": "ItemList",
-          "@id": "https://mihora.tech/#navigation",
-          "name": "Primary Site Navigation",
-          "itemListElement": [
-            {
-              "@type": "SiteNavigationElement",
-              "position": 1,
-              "name": "Home",
-              "description": "MIHORA.TECH official home - Sovereign engineering and digital infrastructure",
-              "url": "https://mihora.tech/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 2,
-              "name": "Engineering",
-              "description": "9-Layer sovereign stack, physical datacenter racks, and hardware integration",
-              "url": "https://mihora.tech/engineering/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 3,
-              "name": "Services",
-              "description": "Datacenter infrastructure, digital engineering, automation, and 24/7 SRE",
-              "url": "https://mihora.tech/services/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 4,
-              "name": "Solutions",
-              "description": "Mission-critical architectures, zero downtime failover, and sovereign compliance",
-              "url": "https://mihora.tech/solutions/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 5,
-              "name": "Industries",
-              "description": "Sovereign systems for banking, telecommunications, energy, and defense",
-              "url": "https://mihora.tech/industries/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 6,
-              "name": "Company & Founders",
-              "description": "Executive leadership: founders M. Matti ul Hasnain & Omema Iqbal, and dual hubs",
-              "url": "https://mihora.tech/company/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 7,
-              "name": "Insights",
-              "description": "Engineering papers, distributed systems benchmarks, and technical whitepapers",
-              "url": "https://mihora.tech/insights/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 8,
-              "name": "Documentation",
-              "description": "Technical architecture codex, datacenter hardware specs, and fiber standards",
-              "url": "https://mihora.tech/docs/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 9,
-              "name": "FAQ",
-              "description": "Knowledge base and official answers regarding MIHORA.TECH and leadership",
-              "url": "https://mihora.tech/faq/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 10,
-              "name": "Careers",
-              "description": "Engineering cadre careers across systems design, hardware, and site reliability",
-              "url": "https://mihora.tech/careers/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 11,
-              "name": "Contact",
-              "description": "Global command hubs in London (UK) and our US Hub dispatch",
-              "url": "https://mihora.tech/contact/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 12,
-              "name": "Status",
-              "description": "Live infrastructure telemetry, 99.999% SLA uptime, PUE, and incident log",
-              "url": "https://mihora.tech/status/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 13,
-              "name": "Legal",
-              "description": "Sovereign compliance, data governance, SOC 2 / ISO 27001, and terms",
-              "url": "https://mihora.tech/legal/"
-            }
-          ]
-        }
-      ]
-    }
-    </script>
-    <!-- ROUTE_JSONLD_PLACEHOLDER -->
-    <!-- Clarity tracking code for https://mihora.tech/ -->
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "ym99szo8qf");
-    </script>
-    <script type="module" crossorigin src="/assets/index-BEyFXAzh.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-framework-Bm82zbeR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-ChjQjoWj.css">
-  </head>
-  <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary selection:text-on-secondary-fixed">
-    <div id="root">
-      <div id="prerender-shell" style="min-height: 100vh; display: flex; flex-direction: column; background: #05070c; color: #f8fafc; font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-        <header style="border-bottom: 1px solid rgba(255, 255, 255, 0.1); background: rgba(7, 10, 18, 0.92); padding: 14px 24px;">
-          <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-            <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f8fafc; font-weight: 800; font-size: 18px;">
-              <span>MIHORA<span style="color: #f59e0b;">.TECH</span></span>
-            </a>
-            <nav style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
-              <a href="/services/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;">Services</a>
-              <a href="/solutions/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;">Solutions</a>
-              <a href="/engineering/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;">Engineering</a>
-              <a href="/company/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;">Company</a>
-              <a href="/resources/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600;">Resources</a>
-              <a href="/contact/" style="background: #2563eb; color: #ffffff; text-decoration: none; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 8px;">Contact Us</a>
-            </nav>
-          </div>
-        </header>
-
-        <main style="flex: 1; max-width: 1200px; margin: 0 auto; padding: 64px 24px; width: 100%; box-sizing: border-box;">
-          <section style="margin-bottom: 56px;">
-            <div style="font-size: 12px; font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #f59e0b; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 16px;">
-              MIHORA.TECH &bull; Founded by M. Matti ul Hasnain &amp; Omema Iqbal
-            </div>
-            <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 46px; font-weight: 800; color: #ffffff; line-height: 1.08; margin: 0 0 20px; letter-spacing: -0.025em; max-width: 820px;">
-              Sovereign Engineering From Physical Glass to Distributed Cloud
-            </h1>
-            <p style="font-size: 17px; color: #cbd5e1; line-height: 1.75; max-width: 780px; margin: 0 0 28px;">
-              Operating synchronized command hubs in <strong>London (United Kingdom)</strong> and <strong>US Hub</strong>. Founded by <strong>M. Matti ul Hasnain</strong> (Principal Systems Architect) and <strong>Omema Iqbal</strong> (Operations Director), MIHORA architects custom software, OTDR-verified optical fiber backbones (&le; 0.03 dB splice loss), bare-metal datacenters, and 99.999% SLA SRE custody.
-            </p>
-            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-              <a href="/contact/" style="background: #2563eb; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700; padding: 12px 24px; border-radius: 10px;">Schedule Architecture Review &rarr;</a>
-              <a href="/company/" style="background: rgba(255,255,255,0.06); color: #f8fafc; border: 1px solid rgba(255,255,255,0.16); text-decoration: none; font-size: 14px; font-weight: 700; padding: 12px 24px; border-radius: 10px;">Leadership &amp; Founding Story</a>
-            </div>
-          </section>
-
-          <section style="margin-bottom: 56px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px;">
-            <h2 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 800; color: #ffffff; margin: 0 0 16px;">
-              Co-Founded by M. Matti ul Hasnain &amp; Omema Iqbal
-            </h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
-              <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 24px;">
-                <h3 style="font-size: 20px; font-weight: 800; color: #ffffff; margin: 0 0 6px;">M. Matti ul Hasnain</h3>
-                <p style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #38bdf8; margin: 0 0 12px;">Co-Founder &amp; Principal Systems Architect</p>
-                <p style="font-size: 14px; color: #94a3b8; line-height: 1.6; margin: 0;">Directs MIHORA.TECH&apos;s 9-layer sovereign engineering architecture, distributed systems, Tier III/IV datacenters, and core-alignment optical fiber splicing across London and our US Hub.</p>
-              </article>
-              <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 24px;">
-                <h3 style="font-size: 20px; font-weight: 800; color: #ffffff; margin: 0 0 6px;">Omema Iqbal</h3>
-                <p style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; margin: 0 0 12px;">Co-Founder &amp; Operations Director</p>
-                <p style="font-size: 14px; color: #94a3b8; line-height: 1.6; margin: 0;">Directs dual-hub operations between London (UK) and our US Hub, ISO 27001 / UK-GDPR alignment, strategic carrier alliances, and 24/7 client SLA delivery.</p>
-              </article>
-            </div>
-          </section>
-        </main>
-
-        <footer style="border-top: 1px solid rgba(255,255,255,0.1); background: #04060a; padding: 32px 24px; color: #94a3b8; font-size: 13px;">
-          <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
-            <span>&copy; 2026 MIHORA.TECH (Private) Limited &bull; London &amp; US Hub</span>
-            <span><a href="/llms.txt" style="color: #38bdf8; text-decoration: none;">llms.txt</a> &middot; <a href="/sitemap.xml" style="color: #38bdf8; text-decoration: none;">sitemap.xml</a> &middot; <a href="mailto:hr@mihora.tech" style="color: #f59e0b; text-decoration: none;">hr@mihora.tech</a></span>
-          </div>
-        </footer>
-      </div>
-    </div>
-    <noscript>
-      <div style="padding: 24px; font-family: sans-serif; text-align: center;">
-        <p>JavaScript is disabled. View <a href="https://mihora.tech/company/">MIHORA Leadership &amp; Company Overview</a> or email <a href="mailto:hr@mihora.tech">hr@mihora.tech</a>.</p>
-      </div>
-    </noscript>
-  </body>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MIHORA Tech — Sovereign Engineering &amp; Datacenter Systems | MIHORA.TECH</title>
+<meta name="description" content="MIHORA Tech (mihora.tech) is the MIHORA engineering company founded by M. Matti ul Hasnain &amp; Omema Iqbal: custom software, datacenters, optical fiber and 24/7 SRE across London and our US Hub. VU study material is at study.mihora.tech." />
+<link rel="canonical" href="https://mihora.tech/" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#101014" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MIHORA Tech" />
+<meta name="application-name" content="MIHORA Tech" />
+<meta property="og:title" content="MIHORA Tech — Sovereign Engineering &amp; Datacenter Systems | MIHORA.TECH" />
+<meta property="og:description" content="MIHORA Tech (mihora.tech) is the MIHORA engineering company founded by M. Matti ul Hasnain &amp; Omema Iqbal: custom software, datacenters, optical fiber and 24/7 SRE across London and our US Hub. VU study material is at study.mihora.tech." />
+<meta property="og:url" content="https://mihora.tech/" />
+<meta property="og:image" content="https://mihora.tech/og.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+window.addEventListener('load', function(){
+  var s=document.createElement('script'); s.async=true;
+  s.src='https://www.googletagmanager.com/gtag/js?id=G-FRDMX9QZH8';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r); t.async=1; t.src='https://www.clarity.ms/tag/'+i;
+    y=l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t,y);
+  })(window,document,'clarity','script','ym99szo8qf');
+});
+if (location.hash.indexOf('#/')===0) history.replaceState(null,'',location.hash.slice(1));
+</script>
+  <script type="module" crossorigin src="/assets/index-Y9GskTBl.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/framework-CSILrDdu.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-nhLax50S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CAwUKd2e.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mihora.tech/#organization","name":"MIHORA Tech","alternateName":["MIHORA.TECH","MIHORA"],"legalName":"MIHORA.TECH (PRIVATE) LIMITED","url":"https://mihora.tech/","logo":"https://mihora.tech/favicon.svg","description":"MIHORA Tech (mihora.tech) is the MIHORA engineering company: custom software, datacenter infrastructure, optical fiber networks and 24/7 managed SRE. It is not an educational platform; the Virtual University study platform is MIHORA VU Study at study.mihora.tech, and MIHORA Works is at mihora.works.","disambiguatingDescription":"Engineering company website. For Virtual University study material see study.mihora.tech (MIHORA VU Study); for MIHORA Works see mihora.works.","email":"hello@mihora.tech","subOrganization":[{"@type":"Organization","name":"MIHORA VU Study","url":"https://study.mihora.tech/","description":"Virtual University (VU) study platform by MIHORA."},{"@type":"Organization","name":"MIHORA Works","url":"https://mihora.works/","description":"MIHORA Works site."}]},{"@type":"WebSite","@id":"https://mihora.tech/#website","name":"MIHORA Tech","alternateName":"MIHORA.TECH","url":"https://mihora.tech/","publisher":{"@id":"https://mihora.tech/#organization"}},{"@type":"WebPage","name":"MIHORA Tech — Sovereign Engineering & Datacenter Systems | MIHORA.TECH","description":"MIHORA Tech (mihora.tech) is the MIHORA engineering company founded by M. Matti ul Hasnain & Omema Iqbal: custom software, datacenters, optical fiber and 24/7 SRE across London and our US Hub. VU study material is at study.mihora.tech.","url":"https://mihora.tech/","isPartOf":{"@id":"https://mihora.tech/#website"},"about":{"@id":"https://mihora.tech/#organization"},"publisher":{"@id":"https://mihora.tech/#organization"}}]}</script></head>
+<body>
+<div id="root"><noscript><main><h1>MIHORA Tech — Sovereign Engineering &amp; Datacenter Systems | MIHORA.TECH</h1><p>MIHORA Tech (mihora.tech) is the MIHORA engineering company founded by M. Matti ul Hasnain &amp; Omema Iqbal: custom software, datacenters, optical fiber and 24/7 SRE across London and our US Hub. VU study material is at study.mihora.tech.</p><h1>Sovereign Engineering From Physical Glass to Distributed Cloud</h1>
+<p>Operating synchronized command hubs in London (United Kingdom) and US Hub . Founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), MIHORA architects custom software, OTDR-verified optical fiber backbones (≤ 0.03 dB splice loss), bare-metal datacenters, and 99.999% SLA SRE custody.</p>
+<h2>Co-Founded by M. Matti ul Hasnain &amp; Omema Iqbal</h2>
+<h3>M. Matti ul Hasnain</h3>
+<p>Co-Founder &amp; Principal Systems Architect</p>
+<p>Directs MIHORA.TECH's 9-layer sovereign engineering architecture, distributed systems, Tier III/IV datacenters, and core-alignment optical fiber splicing across London and our US Hub.</p>
+<h3>Omema Iqbal</h3>
+<p>Co-Founder &amp; Operations Director</p>
+<p>Directs dual-hub operations between London (UK) and our US Hub, ISO 27001 / UK-GDPR alignment, strategic carrier alliances, and 24/7 client SLA delivery.</p>
+<p>MIHORA.TECH &amp;middot; M. Matti ul Hasnain &amp;amp; Omema Iqbal</p>
+<p>London (United Kingdom)</p>
+<p>US Hub</p>
+<p>. One accountable team architecting custom software, OTDR-verified optical fiber networks, bare-metal datacenters, and 24/7 operational custody.</p>
+<p>Schedule Architecture Review</p>
+<p>Explore 9-Layer Stack</p>
+<p>UK-LON-01 &amp;harr; US-01</p>
+<p>18.2 ms Optical Backbone</p>
+<p>Single-Contract Span</p>
+<p>Our Story</p>
+<p>Architecture Scope</p>
+<p>Layers L01–L09 Unified</p>
+<p>Optical Certification</p>
+<p>&amp;le; 0.03 dB Splice Mean</p>
+<p>Cryptographic Custody</p>
+<p>Client-Owned FIPS 140-3 HSM</p>
+<p>Watchdesk Corridor</p>
+<p>Switch Hub</p>
+<p>Corridor RTT:</p>
+<p>Quorum Availability</p>
+<p>Synchronized Dual-Hub SRE</p>
+<p>Certified Fiber Span</p>
+<p>EXFO Bidirectional OTDR</p>
+<p>Mean Splice Loss</p>
+<p>TIA-568-D Exceedance Spec</p>
+<p>Architectural Exhibition</p>
+<p>Two Hemispheres. One Verifiable Chain of Custody.</p>
+<p>Software agencies ignore thermal limits and fiber splice quality. Field cabling subcontractors ignore consensus protocols and zero-trust cryptography. MIHORA bridges both worlds inside one accountable studio.</p>
+<p>Logical Architecture · L01–L05</p>
+<p>Distributed Go, Rust &amp;amp; React Systems</p>
+<p>Zero-trust API meshes, Kafka streams, partitioned PostgreSQL, and sovereign private inference with full source transfer.</p></main></noscript></div>
+</body>
 </html>

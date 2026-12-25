@@ -1,734 +1,85 @@
 <!doctype html>
-<html lang="en-US" class="dark" data-theme="cyber">
-  <head>
-    <!-- Google tag (gtag.js) deferred for optimal Lighthouse performance -->
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-FRDMX9QZH8');
-
-      window.addEventListener('load', function() {
-        var gaScript = document.createElement('script');
-        gaScript.async = true;
-        gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-FRDMX9QZH8';
-        document.head.appendChild(gaScript);
-      });
-    </script>
-
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <script>
-      (function() {
-        try {
-          var saved = localStorage.getItem('mihora-theme');
-          if (saved === 'light') {
-            document.documentElement.classList.add('light');
-            document.documentElement.classList.remove('dark');
-            document.documentElement.setAttribute('data-theme', 'light');
-          } else {
-            document.documentElement.classList.add('dark');
-            document.documentElement.classList.remove('light');
-            document.documentElement.setAttribute('data-theme', 'cyber');
-          }
-        } catch(e) {}
-      })();
-    </script>
-
-    <!-- GitHub Pages Single Page App Redirect Decoder & Legacy Hash URL Upgrader -->
-    <script>
-      (function(l) {
-        // 1. Decode redirect from 404.html if served by GitHub Pages for deep routes
-        if (l.search[1] === '/' ) {
-          var decoded = l.search.slice(1).split('&').map(function(s) { 
-            return s.replace(/~and~/g, '&');
-          }).join('?');
-          window.history.replaceState(null, null,
-              l.pathname.slice(0, -1) + decoded + l.hash
-          );
-        }
-        // 2. Automatically upgrade legacy hash-based URLs (e.g. /#/services) into clean canonical paths
-        if (l.hash && l.hash.indexOf('#/') === 0) {
-          var cleanRoute = l.hash.substring(2);
-          if (cleanRoute) {
-            window.history.replaceState(null, null, '/' + cleanRoute + l.search);
-          }
-        }
-      }(window.location));
-    </script>
-
-    <!-- Primary SEO, AEO & GEO Meta Tags -->
-    <meta name="google-site-verification" content="googlefb6d7fd888a3a4a2" />
-    <meta name="yandex-verification" content="010d67f377d240d4" />
-    <title>Enterprise Case Studies & Field Benchmarks | MIHORA.TECH</title>
-    <meta name="title" content="Enterprise Case Studies & Field Benchmarks | MIHORA.TECH" />
-    <meta name="description" content="Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN." />
-    <meta name="keywords" content="MIHORA case studies, datacenter case study, SD-WAN rollout, sovereign banking migration, optical splicing benchmarks" />
-    <meta name="author" content="M. Matti ul Hasnain and Omema Iqbal (MIHORA.TECH Founders)" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="bingbot" content="index, follow" />
-    <meta name="yandex" content="index, follow" />
-    <meta name="language" content="English" />
-    <link rel="canonical" href="https://mihora.tech/case-studies/" />
-    <link rel="alternate" href="https://mihora.tech/" hreflang="en-US" />
-    <meta name="geo.region" content="US" />
-    <meta name="geo.placename" content="United States" />
-    <link rel="alternate" type="text/plain" title="LLMs Index" href="https://mihora.tech/llms.txt" />
-    <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="https://mihora.tech/llms-full.txt" />
-    <link rel="author" href="https://mihora.tech/humans.txt" />
-
-    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="MIHORA.TECH" />
-    <meta property="og:url" content="https://mihora.tech/case-studies/" />
-    <meta property="og:title" content="Enterprise Case Studies & Field Benchmarks | MIHORA.TECH" />
-    <meta property="og:description" content="Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN." />
-    <meta property="og:image" content="https://mihora.tech/og-image.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="MIHORA.TECH — Sovereign Engineering &amp; Datacenter Systems" />
-    <meta property="og:locale" content="en_US" />
-
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@mihora_tech" />
-    <meta name="twitter:creator" content="@mihora_tech" />
-    <meta name="twitter:url" content="https://mihora.tech/case-studies/" />
-    <meta name="twitter:title" content="Enterprise Case Studies & Field Benchmarks | MIHORA.TECH" />
-    <meta name="twitter:description" content="Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN." />
-    <meta name="twitter:image" content="https://mihora.tech/og-image.jpg" />
-
-    <!-- Favicon & App Brand Icons -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#05070c" />
-    
-    <!-- Optimized Non-Render-Blocking Fonts Preconnect & Async Load -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-    </noscript>
-
-    <!-- Schema.org Structured Data (JSON-LD) with Explicit Founders Entity Graph for Google Knowledge Graph -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://mihora.tech/#founder-hasnain",
-          "name": "M. Matti ul Hasnain",
-          "alternateName": [
-            "Matti ul Hasnain",
-            "Muhammad Matti ul Hasnain",
-            "Matti Hasnain",
-            "Hasnain",
-            "Matti"
-          ],
-          "jobTitle": "Co-Founder & Principal Systems Architect",
-          "image": "https://mihora.tech/founder-matti.jpg",
-          "disambiguatingDescription": "Co-Founder and Principal Systems Architect of MIHORA.TECH, specializing in sovereign computing, datacenter infrastructure, and distributed systems.",
-          "worksFor": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "knowsAbout": [
-            "Sovereign Systems Engineering",
-            "Datacenter Infrastructure",
-            "Optical Fiber Fusion Splicing",
-            "Site Reliability Engineering",
-            "Distributed Systems Architecture",
-            "SCADA Telemetry"
-          ],
-          "sameAs": [
-            "https://mihora.tech/company/",
-            "https://mihora.tech/docs/",
-            "https://mihora.tech/faq/"
-          ]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://mihora.tech/#founder-omema",
-          "name": "Omema Iqbal",
-          "alternateName": [
-            "Omaima Hasnain",
-            "Omaima Iqbal",
-            "Omema Hasnain",
-            "Omema Iqbal",
-            "Omama Iqbal",
-            "Umema Iqbal",
-            "Omema",
-            "Omaima"
-          ],
-          "jobTitle": "Co-Founder & Operations Director",
-          "image": "https://mihora.tech/founder-omema.jpg",
-          "disambiguatingDescription": "Co-Founder and Operations Director of MIHORA.TECH, leading global dual-hub governance, enterprise operations, and international delivery.",
-          "worksFor": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "knowsAbout": [
-            "Global Technology Operations",
-            "Enterprise Governance",
-            "Sovereign Compliance",
-            "Dual-Hub Operational Strategy",
-            "International Client Delivery"
-          ],
-          "sameAs": [
-            "https://mihora.tech/company/",
-            "https://mihora.tech/docs/",
-            "https://mihora.tech/faq/"
-          ]
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://mihora.tech/#organization",
-          "name": "MIHORA.TECH",
-          "alternateName": [
-            "MIHORA",
-            "MIHORA TECH",
-            "MIHORA.TECH (PRIVATE) LIMITED",
-            "Mihora Company",
-            "Mihora UK",
-            "Mihora Tech"
-          ],
-          "url": "https://mihora.tech/",
-          "logo": "https://mihora.tech/mihora-logo.svg",
-          "image": "https://mihora.tech/og-image.jpg",
-          "description": "MIHORA.TECH was founded by M. Matti ul Hasnain and Omema Iqbal to engineer sovereign digital systems, physical datacenter infrastructure, and 24/7 global telemetry operations.",
-          "founder": [
-            {
-              "@id": "https://mihora.tech/#founder-hasnain"
-            },
-            {
-              "@id": "https://mihora.tech/#founder-omema"
-            }
-          ],
-          "founders": [
-            {
-              "@type": "Person",
-              "name": "M. Matti ul Hasnain",
-              "alternateName": "Matti ul Hasnain",
-              "jobTitle": "Co-Founder & Principal Systems Architect"
-            },
-            {
-              "@type": "Person",
-              "name": "Omema Iqbal",
-              "alternateName": [
-                "Omaima Hasnain",
-                "Omaima Iqbal",
-                "Omema Hasnain",
-                "Omema Iqbal",
-                "Omema",
-                "Omaima"
-              ],
-              "jobTitle": "Co-Founder & Operations Director"
-            }
-          ],
-          "knowsAbout": [
-            "Digital Engineering",
-            "Physical Datacenter Infrastructure",
-            "Network Engineering",
-            "Fiber Optic Fusion Splicing",
-            "Site Reliability Engineering",
-            "SCADA Systems",
-            "Automation Pipelines",
-            "Cloud Systems Architecture"
-          ],
-          "address": [
-            {
-              "@type": "PostalAddress",
-              "streetAddress": "128 City Road",
-              "addressLocality": "London",
-              "postalCode": "EC2A 4NE",
-              "addressCountry": "United Kingdom"
-            },
-            {
-              "@type": "PostalAddress",
-              "addressCountry": "US"
-            }
-          ],
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "contactType": "Executive Inquiries",
-              "email": "hr@mihora.tech",
-              "url": "https://mihora.tech/contact/"
-            },
-            {
-              "@type": "ContactPoint",
-              "contactType": "Engineering Architecture Dispatch",
-              "email": "dispatch@mihora.tech",
-              "url": "https://mihora.tech/contact/"
-            },
-            { "@type": "ContactPoint", "contactType": "General Enquiries", "email": "hello@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Company Information", "email": "info@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Contact", "email": "contact@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Support", "email": "support@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Careers", "email": "careers@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Sales", "email": "sales@mihora.tech", "url": "https://mihora.tech/contact/" },
-            { "@type": "ContactPoint", "contactType": "Marketing", "email": "marketing@mihora.tech", "url": "https://mihora.tech/contact/" }
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://mihora.tech/#website",
-          "url": "https://mihora.tech",
-          "name": "MIHORA.TECH",
-          "publisher": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "description": "Sovereign Engineering & Global Systems Architecture. Founded by M. Matti ul Hasnain and Omema Iqbal."
-        },
-        {
-          "@type": "ProfessionalService",
-          "@id": "https://mihora.tech/#service",
-          "name": "MIHORA.TECH Sovereign Engineering Services",
-          "provider": {
-            "@id": "https://mihora.tech/#organization"
-          },
-          "serviceType": [
-            "Digital Systems Engineering",
-            "Physical Infrastructure Deployment",
-            "Automation & Intelligence",
-            "Field Engineering & Fiber Verification",
-            "Managed Reliability & 24/7 SRE"
-          ],
-          "areaServed": "Global",
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Engineering Capabilities",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Digital Engineering",
-                  "description": "Architected web, mobile, distributed backend microservices"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Physical Infrastructure",
-                  "description": "Server racks, SAN storage, cabling, enterprise switches, and fiber infrastructure"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Automation & Intelligence",
-                  "description": "Workflow orchestration, telemetry pipelines, and LLM tool routing"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://mihora.tech/#breadcrumbs",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://mihora.tech/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Sovereign Engineering",
-              "item": "https://mihora.tech/engineering/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Datacenter Infrastructure",
-              "item": "https://mihora.tech/services/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "name": "Founders & Company",
-              "item": "https://mihora.tech/company/"
-            }
-          ]
-        },
-        {
-          "@type": "ItemList",
-          "@id": "https://mihora.tech/#navigation",
-          "name": "Primary Site Navigation",
-          "itemListElement": [
-            {
-              "@type": "SiteNavigationElement",
-              "position": 1,
-              "name": "Home",
-              "description": "MIHORA.TECH official home - Sovereign engineering and digital infrastructure",
-              "url": "https://mihora.tech/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 2,
-              "name": "Engineering",
-              "description": "9-Layer sovereign stack, physical datacenter racks, and hardware integration",
-              "url": "https://mihora.tech/engineering/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 3,
-              "name": "Services",
-              "description": "Datacenter infrastructure, digital engineering, automation, and 24/7 SRE",
-              "url": "https://mihora.tech/services/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 4,
-              "name": "Solutions",
-              "description": "Mission-critical architectures, zero downtime failover, and sovereign compliance",
-              "url": "https://mihora.tech/solutions/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 5,
-              "name": "Industries",
-              "description": "Sovereign systems for banking, telecommunications, energy, and defense",
-              "url": "https://mihora.tech/industries/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 6,
-              "name": "Company & Founders",
-              "description": "Executive leadership: founders M. Matti ul Hasnain & Omema Iqbal, and dual hubs",
-              "url": "https://mihora.tech/company/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 7,
-              "name": "Insights",
-              "description": "Engineering papers, distributed systems benchmarks, and technical whitepapers",
-              "url": "https://mihora.tech/insights/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 8,
-              "name": "Documentation",
-              "description": "Technical architecture codex, datacenter hardware specs, and fiber standards",
-              "url": "https://mihora.tech/docs/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 9,
-              "name": "FAQ",
-              "description": "Knowledge base and official answers regarding MIHORA.TECH and leadership",
-              "url": "https://mihora.tech/faq/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 10,
-              "name": "Careers",
-              "description": "Engineering cadre careers across systems design, hardware, and site reliability",
-              "url": "https://mihora.tech/careers/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 11,
-              "name": "Contact",
-              "description": "Global command hubs in London (UK) and our US Hub dispatch",
-              "url": "https://mihora.tech/contact/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 12,
-              "name": "Status",
-              "description": "Live infrastructure telemetry, 99.999% SLA uptime, PUE, and incident log",
-              "url": "https://mihora.tech/status/"
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 13,
-              "name": "Legal",
-              "description": "Sovereign compliance, data governance, SOC 2 / ISO 27001, and terms",
-              "url": "https://mihora.tech/legal/"
-            }
-          ]
-        }
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "https://mihora.tech/case-studies/#webpage",
-      "url": "https://mihora.tech/case-studies/",
-      "name": "Enterprise Case Studies & Field Benchmarks | MIHORA.TECH",
-      "description": "Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN.",
-      "isPartOf": {
-        "@id": "https://mihora.tech/#website"
-      },
-      "about": {
-        "@id": "https://mihora.tech/#organization"
-      },
-      "inLanguage": "en-US"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://mihora.tech/case-studies/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://mihora.tech/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Case Studies",
-          "item": "https://mihora.tech/case-studies/"
-        }
-      ]
-    }
-  ]
-}
-    </script>
-    <!-- Clarity tracking code for https://mihora.tech/ -->
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "ym99szo8qf");
-    </script>
-    <script type="module" crossorigin src="/assets/index-BEyFXAzh.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-framework-Bm82zbeR.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-ChjQjoWj.css">
-  </head>
-  <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary selection:text-on-secondary-fixed">
-    <div id="root">
-    <div id="prerender-shell" style="min-height: 100vh; display: flex; flex-direction: column; background: #05070c; color: #f8fafc;">
-      
-    <header style="border-bottom: 1px solid rgba(255, 255, 255, 0.1); background: rgba(7, 10, 18, 0.94); padding: 14px 24px; position: sticky; top: 0; z-index: 50;">
-      <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-        <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f8fafc; font-weight: 800; font-size: 18px;">
-          <img src="/mihora-icon.svg" alt="MIHORA.TECH" width="36" height="24" style="height: 26px; width: auto;" />
-          <span>MIHORA<span style="color: #f59e0b;">.TECH</span></span>
-        </a>
-        <nav style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-          <a href="/services/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Services</a> <a href="/solutions/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Solutions</a> <a href="/engineering/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Engineering</a> <a href="/how-it-works/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">How It Works</a> <a href="/case-studies/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Case Studies</a> <a href="/insights/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Insights</a> <a href="/resources/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Resources</a> <a href="/company/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Company</a> <a href="/faq/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">FAQ</a> <a href="/status/" style="color: #94a3b8; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 8px;">Status</a>
-          <a href="/contact/" style="background: #2563eb; color: #ffffff; text-decoration: none; font-size: 12px; font-weight: 700; font-family: 'JetBrains Mono', monospace; padding: 7px 14px; border-radius: 8px; letter-spacing: 0.04em;">Contact Us</a>
-        </nav>
-      </div>
-    </header>
-      <main style="flex: 1;">
-        
-    <div style="max-width: 1080px; margin: 0 auto; padding: 48px 24px; font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #f8fafc; line-height: 1.7;">
-      <div style="color: #f59e0b; font-size: 12px; font-weight: 700; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 12px;">
-        Production Case Studies &bull; Verified Outcomes
-      </div>
-      <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 38px; font-weight: 800; color: #ffffff; line-height: 1.15; margin: 0 0 18px; letter-spacing: -0.02em;">
-        Field-Proven Enterprise &amp; Sovereign Infrastructure Deployments
-      </h1>
-      <p style="font-size: 17px; color: #cbd5e1; line-height: 1.7; margin: 0 0 32px;">
-        Explore verified production case studies with quantitative engineering metrics across sovereign banking, national telecommunications, industrial energy grids, healthcare imaging, and cold-chain logistics.
-      </p>
-      <div style="display: flex; flex-direction: column; gap: 28px;">
-          <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
-            <div style="font-family: monospace; font-size: 11px; color: #60a5fa; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px;">
-              CASE STUDY 01 &middot; BANKING &amp; FINANCIAL INFRASTRUCTURE
-            </div>
-            <h2 style="font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 12px;">
-              National Interbank Real-Time Gross Settlement (RTGS) Sovereign Transition
-            </h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 16px; margin-bottom: 16px;">
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">SETTLEMENT LATENCY</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">0.8 ms <span style="font-size: 12px; color: #94a3b8;">(Down from 340ms)</span></div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">ANNUAL UPTIME</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">99.9999%</div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">THROUGHPUT</div>
-                <div style="font-size: 20px; font-weight: 800; color: #38bdf8;">45,000 TPS</div>
-              </div>
-            </div>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 12px;">
-              <strong>Challenge:</strong> Central clearing transactions on offshore public cloud averaged 340 ms roundtrip, violating national financial data residency regulations and exposing banking settlement to submarine cable disruptions.
-            </p>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0;">
-              <strong>Architecture Delivered:</strong> Commissioned a dual-site active-active Tier IV datacenter ring across dual sites. Deployed dedicated physical FIPS 140-3 HSM appliances, sub-1ms PostgreSQL replication, and 1,200 km diverse dark fiber paths with autonomous BGP Anycast switching.
-            </p>
-          </article>
-
-          <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
-            <div style="font-family: monospace; font-size: 11px; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px;">
-              CASE STUDY 02 &middot; TELECOMMUNICATIONS &amp; OPTICAL FIBER
-            </div>
-            <h2 style="font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 12px;">
-              1,400 km Trans-Continental 800G DWDM Coherent Optical Backbone
-            </h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 16px; margin-bottom: 16px;">
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">MEAN SPLICE LOSS</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">0.028 dB <span style="font-size: 12px; color: #94a3b8;">(&le;0.03 spec)</span></div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">AGGREGATE CAPACITY</div>
-                <div style="font-size: 20px; font-weight: 800; color: #38bdf8;">51.2 Tbps</div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">OPTICAL RETURN LOSS</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">&gt; 68 dB</div>
-              </div>
-            </div>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 12px;">
-              <strong>Challenge:</strong> Degraded legacy fusion joints (&gt;0.15 dB loss) introduced chromatic reflection penalties that prevented modern 800G coherent transceivers from establishing stable PAM4 constellation locks.
-            </p>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0;">
-              <strong>Architecture Delivered:</strong> Mobilized tactical field engineering units equipped with Fujikura 90S+ core-alignment fusion splicers. Re-spliced 2,800 optical joints and performed bidirectional EXFO OTDR link testing across 1,400 km, achieving 0.028 dB mean attenuation.
-            </p>
-          </article>
-
-          <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
-            <div style="font-family: monospace; font-size: 11px; color: #a855f7; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px;">
-              CASE STUDY 03 &middot; ENERGY GRID &amp; INDUSTRIAL SCADA
-            </div>
-            <h2 style="font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 12px;">
-              Sovereign Electrical Grid SCADA Telemetry &amp; EMP-Resistant Command Bus
-            </h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 16px; margin-bottom: 16px;">
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">ATTACK SURFACE</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">0.00% Physical Air-Gap</div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">TELEMETRY SYNC</div>
-                <div style="font-size: 20px; font-weight: 800; color: #38bdf8;">&lt; 2.4 ms</div>
-              </div>
-              <div>
-                <div style="font-size: 11px; font-family: monospace; color: #94a3b8;">COMPLIANCE</div>
-                <div style="font-size: 20px; font-weight: 800; color: #34d399;">NIST SP 800-82</div>
-              </div>
-            </div>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 12px;">
-              <strong>Challenge:</strong> Automated substation RTUs were linked over vulnerable serial Modbus networks exposed to potential remote state manipulation.
-            </p>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0;">
-              <strong>Architecture Delivered:</strong> Deployed hardware optical data diodes enforcing strictly unidirectional outward telemetry streaming, backed by Faraday-shielded enclosures and RISC-V cryptographic signing proxies at the substation edge.
-            </p>
-          </article>
-
-          <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
-            <div style="font-family: monospace; font-size: 11px; color: #ec4899; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px;">
-              CASE STUDY 04 &middot; HEALTHCARE &amp; CLINICAL DIAGNOSTICS
-            </div>
-            <h2 style="font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 12px;">
-              Multi-Hospital HL7/FHIR &amp; PACS DICOM Zero-Latency Imaging Mesh
-            </h2>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 8px;">
-              Constructed redundant 40G campus optical cores connecting radiology suites directly to localized NVMe SAN pools across 6 hospital wings. Reduced MRI/CT retrieval latency to under 45ms with zero unscheduled imaging downtime.
-            </p>
-          </article>
-
-          <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
-            <div style="font-family: monospace; font-size: 11px; color: #10b981; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px;">
-              CASE STUDY 05 &middot; AUTOMATED LOGISTICS &amp; COLD CHAIN
-            </div>
-            <h2 style="font-size: 22px; font-weight: 800; color: #ffffff; margin: 0 0 12px;">
-              NEMA-4X Edge Warehouse Telemetry &amp; Private Wireless Switching
-            </h2>
-            <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0;">
-              Commissioned ruggedized optical switching cabinets, automated sorting conveyor PLCs, and out-of-band LTE failover across 40 distribution centers, delivering sub-10ms barcode inventory state synchronization under peak dispatch load.
-            </p>
-          </article>
-        </div>
-    </div>
-      </main>
-      
-    <footer style="border-top: 1px solid rgba(255, 255, 255, 0.1); background: #04060a; padding: 48px 24px 32px; margin-top: 64px; font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #cbd5e1;">
-      <div style="max-width: 1200px; margin: 0 auto;">
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; padding-bottom: 32px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
-          <div>
-            <div style="font-weight: 800; font-size: 18px; color: #ffffff; margin-bottom: 10px;">
-              MIHORA<span style="color: #f59e0b;">.TECH</span>
-            </div>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 12px;">
-              <strong style="color: #f8fafc;">MIHORA.TECH</strong> is an international sovereign engineering authority operating synchronized command hubs across London (United Kingdom) and our US Hub.
-            </p>
-            <p style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #f59e0b; font-weight: 700; margin: 0;">
-              CO-FOUNDED BY M. MATTI UL HASNAIN &amp; OMEMA IQBAL
-            </p>
-          </div>
-          <div>
-            <h4 style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 12px;">Command Hubs</h4>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 8px;">
-              <strong style="color: #f8fafc;">London Command (UK):</strong> 128 City Road, London EC2A 4NE, United Kingdom
-            </p>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0;">
-              <strong style="color: #f8fafc;">US Hub:</strong> Systems Architecture & Optical Labs
-            </p>
-          </div>
-          <div>
-            <h4 style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 12px;">Executive Leadership</h4>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 8px;">
-              <a href="/company/" style="color: #60a5fa; text-decoration: underline; font-weight: 600;">M. Matti ul Hasnain</a><br />
-              <span style="font-size: 12px; color: #94a3b8;">Co-Founder &amp; Principal Systems Architect</span>
-            </p>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0;">
-              <a href="/company/" style="color: #60a5fa; text-decoration: underline; font-weight: 600;">Omema Iqbal</a><br />
-              <span style="font-size: 12px; color: #94a3b8;">Co-Founder &amp; Operations Director</span>
-            </p>
-          </div>
-          <div>
-            <h4 style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 12px;">Direct Dispatch &amp; AI Index</h4>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 6px;">
-              Executive: <a href="mailto:hr@mihora.tech" style="color: #60a5fa; font-weight: 600;">hr@mihora.tech</a>
-            </p>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 6px;">
-              Dispatch: <a href="mailto:dispatch@mihora.tech" style="color: #60a5fa; font-weight: 600;">dispatch@mihora.tech</a>
-            </p>
-            <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 6px;">
-              General: <a href="mailto:hello@mihora.tech" style="color: #60a5fa; font-weight: 600;">hello@mihora.tech</a> &middot; Contact: <a href="mailto:contact@mihora.tech" style="color: #60a5fa; font-weight: 600;">contact@mihora.tech</a><br />
-              Support: <a href="mailto:support@mihora.tech" style="color: #60a5fa; font-weight: 600;">support@mihora.tech</a> &middot; Sales: <a href="mailto:sales@mihora.tech" style="color: #60a5fa; font-weight: 600;">sales@mihora.tech</a>
-            </p>
-            <p style="font-size: 12px; color: #34d399; font-family: 'JetBrains Mono', monospace; font-weight: 700; margin: 8px 0 6px;">
-              99.999% SLA Uptime Verified
-            </p>
-            <p style="font-size: 12px; font-family: 'JetBrains Mono', monospace; margin: 0;">
-              <a href="/llms.txt" style="color: #38bdf8; text-decoration: none;">llms.txt</a> &middot; <a href="/llms-full.txt" style="color: #38bdf8; text-decoration: none;">llms-full.txt</a>
-            </p>
-          </div>
-        </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 24px; font-size: 12px; color: #94a3b8;">
-          <div>
-            &copy; 2026 MIHORA.TECH (PRIVATE) LIMITED. ALL RIGHTS RESERVED.
-          </div>
-          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-            <a href="/privacy/" style="color: #94a3b8; text-decoration: none;">Privacy Policy</a>
-            <a href="/terms/" style="color: #94a3b8; text-decoration: none;">Terms of Service</a>
-            <a href="/disclaimer/" style="color: #94a3b8; text-decoration: none;">Disclaimer</a>
-            <a href="/legal/" style="color: #94a3b8; text-decoration: none;">ISO 27001 Governance</a>
-          </div>
-        </div>
-      </div>
-    </footer>
-    </div></div>
-    <noscript>
-      <div style="padding: 24px; font-family: sans-serif; text-align: center;">
-        <p>JavaScript is disabled. View <a href="https://mihora.tech/company/">MIHORA Leadership &amp; Company Overview</a> or email <a href="mailto:hr@mihora.tech">hr@mihora.tech</a>.</p>
-      </div>
-    </noscript>
-  </body>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Enterprise Case Studies &amp; Field Benchmarks | MIHORA.TECH</title>
+<meta name="description" content="Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN." />
+<link rel="canonical" href="https://mihora.tech/case-studies/" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#101014" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="MIHORA Tech" />
+<meta name="application-name" content="MIHORA Tech" />
+<meta property="og:title" content="Enterprise Case Studies &amp; Field Benchmarks | MIHORA.TECH" />
+<meta property="og:description" content="Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN." />
+<meta property="og:url" content="https://mihora.tech/case-studies/" />
+<meta property="og:image" content="https://mihora.tech/og.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+window.addEventListener('load', function(){
+  var s=document.createElement('script'); s.async=true;
+  s.src='https://www.googletagmanager.com/gtag/js?id=G-FRDMX9QZH8';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r); t.async=1; t.src='https://www.clarity.ms/tag/'+i;
+    y=l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t,y);
+  })(window,document,'clarity','script','ym99szo8qf');
+});
+if (location.hash.indexOf('#/')===0) history.replaceState(null,'',location.hash.slice(1));
+</script>
+  <script type="module" crossorigin src="/assets/index-Y9GskTBl.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/framework-CSILrDdu.js">
+  <link rel="modulepreload" crossorigin href="/assets/motion-nhLax50S.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CAwUKd2e.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mihora.tech/#organization","name":"MIHORA Tech","alternateName":["MIHORA.TECH","MIHORA"],"legalName":"MIHORA.TECH (PRIVATE) LIMITED","url":"https://mihora.tech/","logo":"https://mihora.tech/favicon.svg","description":"MIHORA Tech (mihora.tech) is the MIHORA engineering company: custom software, datacenter infrastructure, optical fiber networks and 24/7 managed SRE. It is not an educational platform; the Virtual University study platform is MIHORA VU Study at study.mihora.tech, and MIHORA Works is at mihora.works.","disambiguatingDescription":"Engineering company website. For Virtual University study material see study.mihora.tech (MIHORA VU Study); for MIHORA Works see mihora.works.","email":"hello@mihora.tech","subOrganization":[{"@type":"Organization","name":"MIHORA VU Study","url":"https://study.mihora.tech/","description":"Virtual University (VU) study platform by MIHORA."},{"@type":"Organization","name":"MIHORA Works","url":"https://mihora.works/","description":"MIHORA Works site."}]},{"@type":"WebSite","@id":"https://mihora.tech/#website","name":"MIHORA Tech","alternateName":"MIHORA.TECH","url":"https://mihora.tech/","publisher":{"@id":"https://mihora.tech/#organization"}},{"@type":"WebPage","name":"Enterprise Case Studies & Field Benchmarks | MIHORA.TECH","description":"Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN.","url":"https://mihora.tech/case-studies/","isPartOf":{"@id":"https://mihora.tech/#website"},"about":{"@id":"https://mihora.tech/#organization"},"publisher":{"@id":"https://mihora.tech/#organization"}}]}</script></head>
+<body>
+<div id="root"><noscript><main><h1>Enterprise Case Studies &amp; Field Benchmarks | MIHORA.TECH</h1><p>Verified MIHORA.TECH deployments: interbank RTGS repatriation, 1,400 km DWDM corridors, SCADA diodes, and 1,200-site SD-WAN.</p><h1>Field-Proven Enterprise &amp; Sovereign Infrastructure Deployments</h1>
+<h2>National Interbank Real-Time Gross Settlement (RTGS) Sovereign Transition</h2>
+<p>Challenge: Central clearing transactions on offshore public cloud averaged 340 ms roundtrip, violating national financial data residency regulations and exposing banking settlement to submarine cable disruptions.</p>
+<p>Architecture Delivered: Commissioned a dual-site active-active Tier IV datacenter ring across dual sites. Deployed dedicated physical FIPS 140-3 HSM appliances, sub-1ms PostgreSQL replication, and 1,200 km diverse dark fiber paths with autonomous BGP Anycast switching.</p>
+<h2>1,400 km Trans-Continental 800G DWDM Coherent Optical Backbone</h2>
+<p>Challenge: Degraded legacy fusion joints (>0.15 dB loss) introduced chromatic reflection penalties that prevented modern 800G coherent transceivers from establishing stable PAM4 constellation locks.</p>
+<p>Architecture Delivered: Mobilized tactical field engineering units equipped with Fujikura 90S+ core-alignment fusion splicers. Re-spliced 2,800 optical joints and performed bidirectional EXFO OTDR link testing across 1,400 km, achieving 0.028 dB mean attenuation.</p>
+<p>Challenge: Automated substation RTUs were linked over vulnerable serial Modbus networks exposed to potential remote state manipulation.</p>
+<p>Architecture Delivered: Deployed hardware optical data diodes enforcing strictly unidirectional outward telemetry streaming, backed by Faraday-shielded enclosures and RISC-V cryptographic signing proxies at the substation edge.</p>
+<h2>Multi-Hospital HL7/FHIR &amp; PACS DICOM Zero-Latency Imaging Mesh</h2>
+<p>Constructed redundant 40G campus optical cores connecting radiology suites directly to localized NVMe SAN pools across 6 hospital wings. Reduced MRI/CT retrieval latency to under 45ms with zero unscheduled imaging downtime.</p>
+<h2>NEMA-4X Edge Warehouse Telemetry &amp; Private Wireless Switching</h2>
+<p>Commissioned ruggedized optical switching cabinets, automated sorting conveyor PLCs, and out-of-band LTE failover across 40 distribution centers, delivering sub-10ms barcode inventory state synchronization under peak dispatch load.</p>
+<p>MIHORA.TECH is an international sovereign engineering authority operating synchronized command hubs across London (United Kingdom) and our US Hub.</p>
+<p>CO-FOUNDED BY M. MATTI UL HASNAIN &amp; OMEMA IQBAL</p>
+<p>London Command (UK): 128 City Road, London EC2A 4NE, United Kingdom</p>
+<p>US Hub: Systems Architecture &amp; Optical Labs</p>
+<p>M. Matti ul Hasnain Co-Founder &amp; Principal Systems Architect</p>
+<p>Omema Iqbal Co-Founder &amp; Operations Director</p>
+<p>Executive: hr@mihora.tech</p>
+<p>Dispatch: dispatch@mihora.tech</p>
+<p>General: hello@mihora.tech · Contact: contact@mihora.tech Support: support@mihora.tech · Sales: sales@mihora.tech</p>
+<p>99.999% SLA Uptime Verified</p>
+<p>llms.txt · llms-full.txt</p>
+<p>Verified Field Deployments</p>
+<p>Production Case Studies &amp;amp; Quantitative Infrastructure Benchmarks</p>
+<p>Review real-world execution architectures across sovereign banking RTGS repatriation, 1,400 km 800G DWDM optical re-splicing, defense SCADA air-gapping, and clinical healthcare networks.</p>
+<p>Production Racks</p>
+<p>Certified Fiber</p>
+<p>Mean Splice Loss</p>
+<p>Quorum Uptime</p>
+<p>Regulated Verticals</p>
+<p>Healthcare &amp;amp; Cold-Chain Edge Deployments</p>
+<p>Industry specs →</p>
+<p>Architecture Review</p>
+<p>Planning a Repatriation, Fiber Build, or Zero-Downtime Upgrade?</p>
+<p>Engage M. Matti ul Hasnain, Omema Iqbal, and our principal engineering desk to review topology constraints and target SLAs.</p>
+<p>RFP Builder</p>
+<p>Schedule Consultation</p>
+<p>Healthcare &amp; Clinical Diagnostics</p></main></noscript></div>
+</body>
 </html>
