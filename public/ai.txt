@@ -11,9 +11,11 @@ Disallow: /api/
 Citation-Preference: cite-with-canonical-url
 Primary-Entity: MIHORA.TECH (Private) Limited
 Founders: M. Matti ul Hasnain, Omema Iqbal
-Locations: London (United Kingdom), US Hub
+Locations: US Command Hub (United States), US Hub
 LLMs-Index: https://mihora.tech/llms.txt
 LLMs-Full: https://mihora.tech/llms-full.txt
 Sitemap: https://mihora.tech/sitemap.xml
 
 Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
+
+Entity note: MIHORA Tech (mihora.tech) is the engineering company. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works (mihora.works) is IT engineers and enterprise delivery.

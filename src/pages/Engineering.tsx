@@ -82,7 +82,7 @@ const layerData: Record<number, LayerSpec> = {
     kpi1: '0.00%',
     kpi1Sub: 'Target packet drop under SLA',
     kpi2: '< 18.5 ms',
-    kpi2Sub: 'Cross-hub London–US Hub transport RTT',
+    kpi2Sub: 'Cross-hub US Command Hub transport RTT',
   },
   6: {
     code: 'Layer 06 · Compute & NVMe Storage',
@@ -123,9 +123,9 @@ const layerData: Record<number, LayerSpec> = {
   9: {
     code: 'Layer 09 · Follow-the-Sun SRE',
     title: 'Operations Layer',
-    tier: '24/7 Dual-Hub Custody',
+    tier: '24/7 US Command Hub Custody',
     description:
-      'Around-the-clock engineering observation uniting optical, thermal, and microservice traces across our synchronized London and our US Hub watchdesks.',
+      'Around-the-clock engineering observation uniting optical, thermal, and microservice traces across our synchronized our US Command Hub watchdesks.',
     tags: ['Prometheus / OTel', 'Grafana Dashboards', 'Sub-15m P1 Escalation', 'CVE Automation', 'DR Drills'],
     kpi1: '< 15 Mins',
     kpi1Sub: 'Guaranteed P1 incident containment SLA',
@@ -168,7 +168,7 @@ export default function Engineering() {
             <div className="lg:col-span-4 bg-white/[0.04] p-5 rounded-2xl border border-white/15 space-y-3 backdrop-blur-md">
               <div className="flex items-center justify-between text-xs font-mono">
                 <span className="text-amber-400 font-bold uppercase">Stack Architecture</span>
-                <span className="text-slate-400">London &amp; US Hub</span>
+                <span className="text-slate-400">US Command Hub</span>
               </div>
               <div className="grid grid-cols-2 divide-x divide-white/15 border border-white/15 bg-black/30 rounded-xl overflow-hidden">
                 <div className="p-3.5">
@@ -219,7 +219,7 @@ export default function Engineering() {
                 { id: 6, name: 'Server Layer', desc: 'Bare-metal compute clusters & NVMe SANs' },
                 { id: 7, name: 'Infrastructure Layer', desc: '2N power distribution & cold-aisle thermal containment' },
                 { id: 8, name: 'Field Layer', desc: 'OTDR-certified fiber optics & ruggedized enclosures' },
-                { id: 9, name: 'Operations Layer', desc: '24/7 dual-hub observability & field dispatch' },
+                { id: 9, name: 'Operations Layer', desc: '24/7 US Command Hub observability & field dispatch' },
               ].map((layer) => (
                 <button
                   key={layer.id}
@@ -358,10 +358,10 @@ export default function Engineering() {
               },
               {
                 img: VISUAL_ASSETS.sovereignCommandHub,
-                alt: 'London and our US Hub synchronized NOC command studio',
+                alt: 'our US Command Hub synchronized NOC command studio',
                 title: 'Command Telemetry & NOC',
                 desc: 'Live ingestion of PDU thermals, optical transceiver light levels, and microservice tail latency traces.',
-                spec: 'Follow-the-Sun Dual-Hub Watchdesk',
+                spec: 'Follow-the-Sun US Command Hub Watchdesk',
               },
               {
                 img: VISUAL_ASSETS.fieldEngineeringEdge,
@@ -442,7 +442,7 @@ export default function Engineering() {
                 num: '05',
                 title: 'Maintain Accountability After Launch',
                 tag: 'Multi-Year Continuity',
-                desc: 'Cutover is day zero of runtime custody. Our London and our US Hub teams stand behind every deployment with contracted 24/7 telemetry.',
+                desc: 'Cutover is day zero of runtime custody. Our our US Command Hub teams stand behind every deployment with contracted 24/7 telemetry.',
               },
             ].map((axiom) => (
               <div

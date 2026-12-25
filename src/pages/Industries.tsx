@@ -99,7 +99,7 @@ const INDUSTRY_SECTORS = [
     compliance: 'NDAA Surveillance · Property PMS Bridges',
     desc: 'Property-wide high-availability networking, keyless access integration, isolated guest captive portals, and centralized operations monitoring.',
     highlights: [
-      'Unified multi-property uptime visibility from dual hubs',
+      'Unified multi-property uptime visibility from US Command Hubs',
       '4-hour regional break-fix field maintenance coverage',
     ],
     servicePath: '/services/managed-sre',

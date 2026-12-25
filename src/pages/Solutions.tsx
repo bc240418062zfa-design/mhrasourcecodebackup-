@@ -170,14 +170,14 @@ const pillarDetails: Record<string, PillarDetail> = {
     id: 'technical',
     num: '05',
     name: 'Technical Operations',
-    scope: '24/7 Managed NOC & Dual-Hub SRE',
+    scope: '24/7 Managed NOC & US Command Hub SRE',
     turnaround: 'Continuous SLA',
     telemetry: 'Synthetic Probing & P99 Tail Tracking',
     sla: '99.999% SRE SLA',
     overview:
-      'Follow-the-sun Site Reliability Engineering operating seamlessly across London and our US Hub watchdesks.',
+      'Follow-the-sun Site Reliability Engineering operating seamlessly across our US Command Hub watchdesks.',
     deliverables: [
-      'Embedded Tier-3 SRE rotation covering UK and North America timezones',
+      'Embedded Tier-3 SRE rotation covering US and North America timezones',
       'Sub-15-minute P1 incident containment guarantees',
       'Zero-downtime CVE firmware and kernel patching',
       'Monthly reliability error-budget and capacity reviews'
@@ -291,7 +291,7 @@ Contact: hr@mihora.tech`;
               <div className="relative aspect-[16/9] rounded-xl overflow-hidden border border-white/15">
                 <img
                   src={VISUAL_ASSETS.sovereignCommandHub}
-                  alt="MIHORA.TECH Dual-Hub Architecture Operations Console"
+                  alt="MIHORA.TECH US Command Hub Architecture Operations Console"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
@@ -316,7 +316,7 @@ Contact: hr@mihora.tech`;
                 </div>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Combined hardware &amp; software accountability spanning London (UK) and our US Hub command hubs.
+                Combined hardware &amp; software accountability spanning our US Command Hub.
               </p>
             </div>
           </div>

@@ -106,7 +106,7 @@ export default function Tools() {
     const hyperscaleFiveYear = (hyperscaleMonthlyCompute + hyperscaleMonthlyEgress) * 60;
 
     const sovereignCapexSetup = rackCount * 68000;
-    const sovereignMonthlyOp = rackCount * 2900; // colocation + power + dual-hub SRE allocation
+    const sovereignMonthlyOp = rackCount * 2900; // colocation + power + US Command Hub SRE allocation
     const sovereignFiveYear = sovereignCapexSetup + sovereignMonthlyOp * 60;
     const deltaSaved = hyperscaleFiveYear - sovereignFiveYear;
 
@@ -475,7 +475,7 @@ export default function Tools() {
                   </div>
 
                   <p className="text-xs text-on-surface-variant leading-relaxed">
-                    Directional 60-month baseline comparing dedicated 42U hardware + colocation + dual-hub
+                    Directional 60-month baseline comparing dedicated 42U hardware + colocation + US Command Hub
                     SRE against high-egress multi-tenant hyperscale workloads billed per TB transferred.
                   </p>
                 </>

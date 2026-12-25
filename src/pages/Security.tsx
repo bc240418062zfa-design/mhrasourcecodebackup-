@@ -49,12 +49,12 @@ const CONTROL_LAYERS = [
   {
     id: 'governance',
     code: 'SEC-03 · Compliance & Continuous Audit',
-    title: 'ISO 27001, SOC 2 Type II & UK-GDPR Verification',
+    title: 'ISO 27001, SOC 2 Type II & GDPR Verification',
     controls: [
-      'Strict regional data residency pinning for UK-GDPR, EU-GDPR, and sovereign banking mandates',
+      'Strict regional data residency pinning for GDPR, EU-GDPR, and sovereign banking mandates',
       'Zero-egress private LLM inference nodes preventing proprietary data exposure to external APIs',
       'Automated CIS Level 2 continuous posture verification across host OS and Kubernetes nodes',
-      'Cryptographically signed incident timelines and full audit trails across London & US Hub NOCs',
+      'Cryptographically signed incident timelines and full audit trails across US Command Hub NOCs',
     ],
   },
 ];
@@ -76,7 +76,7 @@ const SCHEMA_SECURITY = {
       name: 'What compliance frameworks govern MIHORA.TECH infrastructure?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'MIHORA.TECH designs architectures aligned with ISO/IEC 27001 information security controls, SOC 2 Type II trust criteria, CIS Level 2 OS hardening, and strict UK-GDPR / EU-GDPR data residency requirements.',
+        text: 'MIHORA.TECH designs architectures aligned with ISO/IEC 27001 information security controls, SOC 2 Type II trust criteria, CIS Level 2 OS hardening, and strict GDPR / EU-GDPR data residency requirements.',
       },
     },
   ],
@@ -117,7 +117,7 @@ export default function Security() {
                 Security engineered into every layer: physical cabinet access controls, measured kernel
                 attestation, client-owned cryptographic keys, and air-gapped operational containment
                 governed under <strong className="text-on-surface">ISO 27001</strong> and{' '}
-                <strong className="text-on-surface">UK-GDPR</strong> boundaries.
+                <strong className="text-on-surface">GDPR</strong> boundaries.
               </p>
             </Reveal>
 
@@ -261,10 +261,10 @@ export default function Security() {
               <SpotlightSurface className="surface-card rounded-2xl p-6 h-full space-y-3">
                 <Eye size={20} className="text-primary" />
                 <h3 className="font-headline text-lg font-bold text-on-surface">
-                  24/7 Dual-Hub SOC
+                  24/7 US Command Hub SOC
                 </h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Continuous intrusion correlation across London and our US Hub watchdesks with rapid
+                  Continuous intrusion correlation across our US Command Hub watchdesks with rapid
                   packet quarantine capabilities.
                 </p>
               </SpotlightSurface>

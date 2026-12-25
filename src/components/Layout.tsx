@@ -29,7 +29,7 @@ const SEARCH_CATALOG: SearchItem[] = [
   { title: 'Automation & Applied Intelligence', category: 'Services', path: '/services/automation-intelligence/', description: 'Deterministic Kafka/Temporal orchestration, Modbus SCADA bridges, and private inference' },
   { title: 'Physical Datacenter Infrastructure', category: 'Services', path: '/services/physical-infrastructure/', description: 'Tier III/IV server racks, OS2 fiber splicing (<=0.03 dB), EVPN-VXLAN, and 2N ATS power' },
   { title: 'Tactical Field Engineering Rigs', category: 'Services', path: '/services/field-engineering/', description: '4-hour emergency SLA dispatch, EXFO OTDR & Fluke DSX-8000 certification, and NEMA CCTV' },
-  { title: 'Managed Technology & 24/7 SRE', category: 'Services', path: '/services/managed-sre/', description: 'Follow-the-sun London & US Hub NOC/SOC oversight with 99.999% uptime orchestration' },
+  { title: 'Managed Technology & 24/7 SRE', category: 'Services', path: '/services/managed-sre/', description: 'Follow-the-sun US Command Hub NOC/SOC oversight with 99.999% uptime orchestration' },
   { title: 'How It Works — 5-Phase Methodology', category: 'Methodology', path: '/how-it-works/', description: 'Discovery, 9-layer blueprinting, hardware/software fabrication, zero-downtime cutover, and 24/7 SRE' },
   { title: 'Enterprise Case Studies & Benchmarks', category: 'Case Studies', path: '/case-studies/', description: 'National interbank RTGS repatriation, 1,400 km DWDM corridor, and substation SCADA air-gaps' },
   { title: 'Engineering Knowledge Hub & Standards', category: 'Resources', path: '/resources/', description: 'Optical splice budgets (TIA-568-D), Uptime Tier downtime math, whitepapers, and tools' },
@@ -38,20 +38,20 @@ const SEARCH_CATALOG: SearchItem[] = [
   { title: '9-Layer Sovereign Architecture Stack', category: 'Engineering', path: '/engineering/#architecture', description: 'Silicon substrates to cloud telemetry full-span technical model' },
   { title: 'Subsea Cable & Terrestrial Fiber Explorer', category: 'Engineering', path: '/engineering/#subsea-cable-explorer', description: 'Interactive global maritime optical cables, PEACE, SMW5, and terrestrial dark fiber rings' },
   { title: 'Industries & Regulated Sectors', category: 'Industries', path: '/industries/', description: 'Financial Settlement, Healthcare Diagnostics, Energy SCADA, Logistics, Telecom, and Enterprise' },
-  { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London (UK) and our US Hub' },
+  { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across our US Command Hub' },
   { title: 'Technical Documentation Codex', category: 'Docs', path: '/docs/', description: 'Authoritative engineering codex covering cabling tolerances, kernel tuning, and hub quorum' },
   { title: 'Engineering Papers & Live Research', category: 'Insights', path: '/insights/', description: 'Empirical systems research, whitepapers, and grounded industry intelligence' },
   { title: 'Verified Entity FAQs', category: 'FAQ', path: '/faq/', description: 'Direct answers on MIHORA.TECH governance, founders, global hubs, and service SLAs' },
-  { title: 'Infrastructure Status & Telemetry', category: 'Status', path: '/status/', description: 'Live 99.999% operational record, PUE metrics, and dual-hub corridor latency' },
-  { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in UK & US Hub' },
-  { title: 'Contact & Direct Dispatch', category: 'Contact', path: '/contact/', description: 'Engage London or US Hub architecture teams or initiate urgent field dispatch' },
+  { title: 'Infrastructure Status & Telemetry', category: 'Status', path: '/status/', description: 'Live 99.999% operational record, PUE metrics, and US Command Hub corridor latency' },
+  { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in US Command Hub' },
+  { title: 'Contact & Direct Dispatch', category: 'Contact', path: '/contact/', description: 'Engage US Command Hub or US Hub architecture teams or initiate urgent field dispatch' },
   { title: 'Our Story & Founding Thesis', category: 'Company', path: '/our-story/', description: 'Origin story of M. Matti ul Hasnain & Omema Iqbal uniting glass optics and cloud architecture' },
-  { title: 'Zero-Trust Security & Compliance Center', category: 'Security', path: '/security/', description: 'FIPS 140-3 HSM key custody, optical SCADA diodes, ISO 27001 & UK-GDPR governance' },
+  { title: 'Zero-Trust Security & Compliance Center', category: 'Security', path: '/security/', description: 'FIPS 140-3 HSM key custody, optical SCADA diodes, ISO 27001 & GDPR governance' },
   { title: 'SLA, Optical Fiber & TCO Calculators', category: 'Tools', path: '/tools/', description: 'Interactive downtime budget, TIA-568-D link attenuation, and 5-year TCO estimators' },
   { title: 'Engineering & Optical Glossary', category: 'Resources', path: '/glossary/', description: 'Searchable definitions covering OTDR, OS2 fiber, EVPN-VXLAN, and sovereign custody' },
   { title: 'Sovereign vs. Hyperscale Cloud Comparison', category: 'Compare', path: '/compare/', description: 'Decision matrix evaluating custody, bandwidth egress, and reliability models' },
   { title: 'Press Kit & Verified Factsheet', category: 'Company', path: '/press/', description: 'Official brand assets, executive biographies, and copyable BibTeX citations' },
-  { title: 'Privacy Policy & GDPR Governance', category: 'Legal', path: '/privacy/', description: 'Zero-leakage telemetry rules, UK-GDPR compliance, and jurisdictional data sovereignty' },
+  { title: 'Privacy Policy & GDPR Governance', category: 'Legal', path: '/privacy/', description: 'Zero-leakage telemetry rules, GDPR compliance, and jurisdictional data sovereignty' },
   { title: 'Terms of Service & IP Custody', category: 'Legal', path: '/terms/', description: 'Standard terms governing platform use, SLA accountability, and full source ownership' },
   { title: 'Technical Disclaimer & Legal Portal', category: 'Legal', path: '/disclaimer/', description: 'Engineering specification scope, ISO 27001 controls, and disclosure protocols' },
 ];
@@ -88,7 +88,7 @@ const NAV_GROUPS: NavGroup[] = [
       { label: '02 · Automation & Intelligence', desc: 'Event orchestration, SCADA bridges & private AI', path: '/services/automation-intelligence/' },
       { label: '03 · Physical Infrastructure', desc: 'Tier III/IV server racks, OS2 fiber & 2N power', path: '/services/physical-infrastructure/' },
       { label: '04 · Tactical Field Engineering', desc: '4-hour emergency SLA, OTDR splicing & Fluke certification', path: '/services/field-engineering/' },
-      { label: '05 · 24/7 Managed SRE', desc: 'Follow-the-sun London & US Hub NOC/SOC telemetry', path: '/services/managed-sre/' },
+      { label: '05 · 24/7 Managed SRE', desc: 'Follow-the-sun US Command Hub NOC/SOC telemetry', path: '/services/managed-sre/' },
     ],
     featured: {
       kicker: 'Full-Stack Accountability',
@@ -141,15 +141,15 @@ const NAV_GROUPS: NavGroup[] = [
     label: 'Company',
     primaryPath: '/company/',
     items: [
-      { label: 'Company & Founders', desc: 'M. Matti ul Hasnain & Omema Iqbal · Dual-Hub Leadership', path: '/company/' },
-      { label: 'Our Story & Founding Thesis', desc: 'How London & US Hub became one unified spine', path: '/our-story/', badge: 'Story' },
+      { label: 'Company & Founders', desc: 'M. Matti ul Hasnain & Omema Iqbal · US Command Hub Leadership', path: '/company/' },
+      { label: 'Our Story & Founding Thesis', desc: 'How US Command Hub became one unified spine', path: '/our-story/', badge: 'Story' },
       { label: 'Strategic Partnerships', desc: 'Carrier peering, sovereign colocation & hardware OEMs', path: '/partnerships/' },
       { label: 'Press Kit & Citations', desc: 'Official vector marks, entity bio & technical references', path: '/press/' },
-      { label: 'Engineering Careers', desc: 'Open technical positions & UK / US Hub relocation', path: '/careers/' },
+      { label: 'Engineering Careers', desc: 'Open technical positions & US Command Hub relocation', path: '/careers/' },
     ],
     featured: {
       kicker: 'Executive Governance',
-      title: 'London (UK) & US Hub',
+      title: 'US Command Hub & US Hub',
       detail: 'Synchronized follow-the-sun command hubs uniting systems architecture under unified engineering custody.',
       ctaLabel: 'Meet the Founders',
       ctaPath: '/company/#leadership',
@@ -195,9 +195,9 @@ const MOBILE_NAV_LINKS = [
   { label: 'Our Story', path: '/our-story/', icon: Building, desc: 'Founding doctrine & synchronized hubs' },
   { label: 'Strategic Partnerships', path: '/partnerships/', icon: Handshake, desc: 'Carrier peering & colocation alliances' },
   { label: 'Press Kit & Citations', path: '/press/', icon: FileText, desc: 'Media boilerplate, marks & BibTeX references' },
-  { label: 'Infrastructure Status', path: '/status/', icon: Activity, desc: 'Live 99.999% SLA & dual-hub telemetry' },
+  { label: 'Infrastructure Status', path: '/status/', icon: Activity, desc: 'Live 99.999% SLA & US Command Hub telemetry' },
   { label: 'Verified Entity FAQ', path: '/faq/', icon: HelpCircle, desc: 'Direct answers & corporate governance' },
-  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Engineering roles across UK & US Hub' },
+  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Engineering roles across US Command Hub' },
 ];
 
 export default function Layout() {
@@ -211,7 +211,7 @@ export default function Layout() {
   const [searchQuery, setSearchQuery] = useState('');
   const [aiResponse, setAiResponse] = useState<AIResponse | null>(null);
   const [isAiProcessing, setIsAiProcessing] = useState(false);
-  const [timeLondon, setTimeLondon] = useState('');
+  const [timeUSEast, setTimeUSEast] = useState('');
   const [timeSystems, setTimeSystems] = useState('');
 
   const navContainerRef = useRef<HTMLDivElement>(null);
@@ -220,8 +220,8 @@ export default function Layout() {
   useEffect(() => {
     const updateClocks = () => {
       const now = new Date();
-      setTimeLondon(now.toLocaleTimeString('en-GB', { timeZone: 'Europe/London', hour12: false }));
-      setTimeSystems(now.toLocaleTimeString('en-GB', { timeZone: 'Etc/GMT+5', hour12: false }));
+      setTimeUSEast(now.toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour12: false }));
+      setTimeSystems(now.toLocaleTimeString('en-US', { timeZone: 'Etc/GMT+5', hour12: false }));
     };
     updateClocks();
     const timer = setInterval(updateClocks, 1000);
@@ -640,8 +640,8 @@ export default function Layout() {
 
             <div className="grid grid-cols-2 gap-2 px-2 py-2 bg-surface-container-low rounded-lg border border-outline/20 font-mono text-[11px]">
               <div>
-                <span className="text-on-surface-variant">London (UTC+0): </span>
-                <span className="font-bold text-on-surface">{timeLondon || '00:00:00'}</span>
+                <span className="text-on-surface-variant">US Command Hub: </span>
+                <span className="font-bold text-on-surface">{timeUSEast || '00:00:00'}</span>
               </div>
               <div>
                 <span className="text-on-surface-variant">US Hub (UTC-5): </span>
@@ -940,15 +940,15 @@ export default function Layout() {
                 Sovereign Digital Systems &amp; Physical Infrastructure
               </p>
               <p className="text-sm text-slate-400 leading-relaxed">
-                Operating synchronized engineering command hubs in London (UK) and our US Hub with global physical field and 24/7 SRE delivery.
+                MIHORA Tech is the engineering company at mihora.tech, operating from our US Command Hub with global physical field and 24/7 SRE delivery.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/10 text-xs font-mono bg-white/[0.03] border border-white/10">
               <div className="px-4 py-3">
-                <span className="text-slate-400">London (UK): </span>
-                <span className="font-bold text-white tabular-nums">{timeLondon || '00:00:00'}</span>
-                <span className="text-slate-500 ml-1">UTC+0</span>
+                <span className="text-slate-400">US Command Hub: </span>
+                <span className="font-bold text-white tabular-nums">{timeUSEast || '00:00:00'}</span>
+                <span className="text-slate-500 ml-1">US Eastern Time</span>
               </div>
               <div className="px-4 py-3">
                 <span className="text-slate-400">US Hub: </span>
@@ -1027,8 +1027,8 @@ export default function Layout() {
               </div>
               <div className="space-y-2.5 text-sm text-slate-400">
                 <div>
-                  <div className="font-semibold text-white text-xs">London, United Kingdom</div>
-                  <div className="text-xs">128 City Road, EC2A 2NX</div>
+                  <div className="font-semibold text-white text-xs">United States</div>
+                  <div className="text-xs">US Command Hub</div>
                 </div>
                 <div>
                   <div className="font-semibold text-white text-xs">United States (US Hub)</div>
@@ -1057,6 +1057,12 @@ export default function Layout() {
             </div>
           </div>
 
+          <div className="pt-8 border-t border-white/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-400">
+            <span className="text-slate-500">MIHORA entities:</span>
+            <a href="https://mihora.tech/" className="hover:text-white transition-colors">MIHORA Tech — engineering company</a>
+            <a href="https://study.mihora.tech/" className="hover:text-white transition-colors">MIHORA VU Study — Virtual University study platform</a>
+            <a href="https://mihora.works/" className="hover:text-white transition-colors">MIHORA Works — IT engineers and enterprise delivery</a>
+          </div>
           <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
             <div className="flex flex-col md:flex-row items-center gap-2 md:gap-5 text-center md:text-left">
               <span>© {new Date().getFullYear()} MIHORA.TECH (PRIVATE) LIMITED. All rights reserved.</span>

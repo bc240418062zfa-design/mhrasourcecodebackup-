@@ -22,7 +22,7 @@ const ALLIANCE_TRACKS = [
       'Direct cross-connect provisioning, BGP Anycast wavelength diversity, and dark fiber backhaul partnerships linking subsea cable landing stations to metropolitan PoPs.',
     points: [
       '400G/800G DWDM wavelength transit coordination',
-      'Co-engineered redundant ring failover across UK & North America',
+      'Co-engineered redundant ring failover across North America',
       'Joint bidirectional EXFO OTDR splice maintenance agreements',
     ],
   },
@@ -55,7 +55,7 @@ const ALLIANCE_TRACKS = [
       'White-label or co-branded physical infrastructure and distributed software engineering delivery for global consultancies requiring verified execution capability.',
     points: [
       'Clear non-compete governance overseen by Executive Operations',
-      'Shared UK (London) and US Hub follow-the-sun shifts',
+      'Shared US (US Command Hub) and US Hub follow-the-sun shifts',
       'Strict NDA containment and full client source ownership handoffs',
     ],
   },
@@ -90,7 +90,7 @@ export default function Partnerships() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                  Directed by Co-Founders M. Matti ul Hasnain and Omema Iqbal, MIHORA.TECH builds direct technical alliances with optical carriers, sovereign colocation operators, OEM manufacturers, and enterprise transformation consultancies across London, Europe, the Middle East, and North America.
+                  Directed by Co-Founders M. Matti ul Hasnain and Omema Iqbal, MIHORA.TECH builds direct technical alliances with optical carriers, sovereign colocation operators, OEM manufacturers, and enterprise transformation consultancies from our US Command Hub, Europe, the Middle East, and North America.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
@@ -184,7 +184,7 @@ export default function Partnerships() {
           </Reveal>
           <Reveal delay={0.08}>
             <p className="text-base text-slate-300 max-w-2xl mx-auto">
-              Connect directly with our London and US Hub partner operations teams at{' '}
+              Connect directly with our US Command Hub partner operations teams at{' '}
               <a href="mailto:hr@mihora.tech" className="text-amber-400 font-semibold hover:underline">
                 hr@mihora.tech
               </a>{' '}

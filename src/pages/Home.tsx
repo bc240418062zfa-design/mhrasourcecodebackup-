@@ -57,20 +57,20 @@ const nodeData: Record<string, NodeInfo> = {
     lat: 'US Hub',
     lon: 'UTC-5',
     ping: 18.2,
-    hops: ['UK-LON-01 (Subsea + Terrestrial)', 'FRA-DE-02 (Optical IXP)', 'DXB-UAE-01 (Gulf Transit)', 'US-01 (Command Hub)'],
+    hops: ['US-EAST-01 (Subsea + Terrestrial)', 'FRA-DE-02 (Optical IXP)', 'DXB-UAE-01 (Gulf Transit)', 'US-01 (Command Hub)'],
     role: 'Core Architecture & Telemetry',
     cx: 590,
     cy: 235,
   },
-  LON: {
-    code: 'Dual Core Hub · UK-LON-01',
-    title: 'London Engineering Hub',
-    desc: 'EMEA operations headquarters at 128 City Road, European enterprise delivery, UK-GDPR / ISO compliance governance, and IXP peering.',
+  USE: {
+    code: 'Dual Core Hub · US-EAST-01',
+    title: 'US Engineering Hub',
+    desc: 'US operations headquarters at the US Command Hub, international enterprise delivery, GDPR / ISO compliance governance, and IXP peering.',
     lat: '51.5074° N',
     lon: '0.1278° W',
     ping: 17.8,
-    hops: ['US-01 (Trans-Continental Fiber)', 'MRS-FR-01 (Marseille Gateway)', 'LDN-UK-01 (City Road Core)'],
-    role: 'EMEA Headquarters & Strategy',
+    hops: ['US-01 (Trans-Continental Fiber)', 'MRS-FR-01 (Marseille Gateway)', 'US-EAST-01 (Command Core)'],
+    role: 'US Command Headquarters & Strategy',
     cx: 465,
     cy: 155,
   },
@@ -105,7 +105,7 @@ const nodeData: Record<string, NodeInfo> = {
     lat: '40.7128° N',
     lon: '74.0060° W',
     ping: 68.2,
-    hops: ['UK-LON-01 (Transatlantic Path)', 'NYC-US-EAST (Terminal)'],
+    hops: ['US-EAST-01 (Transatlantic Path)', 'NYC-US-EAST (Terminal)'],
     role: 'North America Transit',
     cx: 235,
     cy: 185,
@@ -125,23 +125,23 @@ const nodeData: Record<string, NodeInfo> = {
 };
 
 const MESH_ARCS = [
-  { id: 'lon-isb', d: 'M 465 155 Q 535 165 590 235', primary: true },
+  { id: 'use-isb', d: 'M 465 155 Q 535 165 590 235', primary: true },
   { id: 'isb-dxb', d: 'M 590 235 Q 565 270 530 278', primary: false },
   { id: 'isb-sin', d: 'M 590 235 Q 675 245 735 318', primary: true },
-  { id: 'lon-nyc', d: 'M 465 155 Q 350 118 235 185', primary: true },
+  { id: 'use-nyc', d: 'M 465 155 Q 350 118 235 185', primary: true },
   { id: 'sin-tyo', d: 'M 735 318 Q 795 270 825 195', primary: false },
-  { id: 'dxb-lon', d: 'M 530 278 Q 475 230 465 155', primary: false },
+  { id: 'dxb-use', d: 'M 530 278 Q 475 230 465 155', primary: false },
 ];
 
 const MARQUEE_SPECS = [
   { label: 'Core Quorum Availability', metric: '99.999% SLA' },
   { label: 'OS2 Fusion Splice Mean', metric: '≤ 0.03 dB' },
-  { label: 'London — US Hub Watchdesk', metric: '24/7/365' },
+  { label: 'US Command Hub Watchdesk', metric: '24/7/365' },
   { label: 'Field Emergency Dispatch', metric: '4h Regional SLA' },
   { label: 'Certified Optical Span', metric: '250,000+ m' },
   { label: 'Datacenter Design PUE', metric: '1.14 Ratio' },
   { label: 'Cryptographic Custody', metric: '100% Client IP' },
-  { label: 'Security Alignment', metric: 'ISO 27001 / UK-GDPR' },
+  { label: 'Security Alignment', metric: 'ISO 27001 / GDPR' },
 ];
 
 const SCROLL_STAGES = [
@@ -184,12 +184,12 @@ const SCROLL_STAGES = [
   {
     id: 'stage-04',
     num: '04',
-    kicker: 'Layer 8–9 · Dual-Hub Continuous Custody',
-    title: 'Follow-the-Sun Watchdesks in London (UTC+0) & US Hub (UTC-5)',
+    kicker: 'Layer 8–9 · US Command Hub Continuous Custody',
+    title: 'Follow-the-Sun Watchdesks at our US Command Hub & US Hub (UTC-5)',
     body: 'High-concurrency Go/TypeScript consensus systems monitored continuously across two synchronized daytime hubs—delivering sub-15-minute P1 containment and zero overnight handoff blindspots.',
-    spec: 'London City Road + US Hub Synchrony',
-    image: VISUAL_ASSETS.londonCommandStudio,
-    alt: 'London systems engineering watchdesk overseeing distributed telemetry',
+    spec: 'US Command Hub + US Hub Synchrony',
+    image: VISUAL_ASSETS.commandStudio,
+    alt: 'US Command Hub systems engineering watchdesk overseeing distributed telemetry',
     link: '/services/managed-sre',
     linkLabel: '24/7 Managed SRE Spec',
   },
@@ -264,9 +264,9 @@ const serviceTabs = [
     slug: 'managed-sre',
     tag: 'Division 05 · Managed SRE',
     shortTitle: '24/7 Managed SRE',
-    sub: 'Dual-Hub Continuous Oversight',
+    sub: 'US Command Hub Continuous Oversight',
     headline: 'Managed Technology & 24/7 SRE',
-    body: 'Around-the-clock systems monitoring across our synchronized London (UTC+0) and US Hub (UTC-5) watchdesks, tracking optical attenuation, server thermals, and microservice tail latency.',
+    body: 'Around-the-clock systems monitoring across our synchronized US Command Hub (UTC-5) watchdesks, tracking optical attenuation, server thermals, and microservice tail latency.',
     points: [
       { k: 'Watchdesk Custody', v: '24/7/365 Network & Security Operations oversight' },
       { k: 'Zero-Downtime Ops', v: 'CVE firmware & kernel patching with canary verification' },
@@ -300,8 +300,8 @@ export default function Home() {
     setActiveScrollStage((prev) => (prev === idx ? prev : idx));
   });
 
-  const [activeHubView, setActiveHubView] = useState<'LON' | 'SYS'>('LON');
-  const corridorRtt = activeHubView === 'LON' ? '17.8' : '18.2';
+  const [activeHubView, setActiveHubView] = useState<'USE' | 'SYS'>('USE');
+  const corridorRtt = activeHubView === 'USE' ? '17.8' : '18.2';
 
   const [isTracing, setIsTracing] = useState(false);
   const [traceStep, setTraceStep] = useState(0);
@@ -337,7 +337,7 @@ export default function Home() {
 
   const getConfigDetails = () => {
     let latency = '< 18.5 ms Cross-Hub';
-    let uptime = '99.999% Dual-Hub Quorum';
+    let uptime = '99.999% US Command Hub Quorum';
     let stack = 'TypeScript · React 19 · Go 1.23 · PostgreSQL · WireGuard Mesh';
     let turnaround = 'Continuous SRE & Sprint Alignment';
 
@@ -356,7 +356,7 @@ export default function Home() {
     }
 
     if (configRegion === 'uk') {
-      uptime = '99.999% (London Command Corridor)';
+      uptime = '99.999% (US Command Corridor)';
     } else if (configRegion === 'pak') {
       uptime = '99.999% (US Hub Core Hub)';
     } else if (configRegion === 'gcc') {
@@ -391,7 +391,7 @@ export default function Home() {
               <Reveal delay={0.12}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
                   Operating synchronized command hubs in{' '}
-                  <strong className="text-white font-semibold">London (United Kingdom)</strong> and{' '}
+                  <strong className="text-white font-semibold">US Command Hub (United States)</strong> and{' '}
                   <strong className="text-white font-semibold">US Hub</strong>. One accountable team architecting custom software, OTDR-verified optical fiber networks, bare-metal datacenters, and 24/7 operational custody.
                 </p>
               </Reveal>
@@ -441,7 +441,7 @@ export default function Home() {
                         <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/92 via-[#080d18]/25 to-transparent" />
                         <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 font-mono text-[11px]">
                           <span data-gsap-float className="text-amber-400 font-semibold uppercase tracking-wider">
-                            UK-LON-01 &harr; US-01
+                            US-EAST-01 &harr; US-01
                           </span>
                           <span className="text-slate-200 font-semibold tabular-nums">
                             18.2 ms Optical Backbone
@@ -495,7 +495,7 @@ export default function Home() {
                 <button
                   type="button"
                   onClick={() => {
-                    setActiveHubView(activeHubView === 'LON' ? 'SYS' : 'LON');
+                    setActiveHubView(activeHubView === 'USE' ? 'SYS' : 'USE');
                     playUiChime('switch');
                   }}
                   className="text-amber-400 font-bold hover:underline cursor-pointer"
@@ -513,7 +513,7 @@ export default function Home() {
                     transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
                     className="block"
                   >
-                    {activeHubView === 'LON' ? 'UK-LON-01 · London' : 'US-01 · US Hub'}
+                    {activeHubView === 'USE' ? 'US-EAST-01 · US Command Hub' : 'US-01 · US Hub'}
                   </motion.span>
                 </AnimatePresence>
               </div>
@@ -529,7 +529,7 @@ export default function Home() {
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
                 <AnimatedCounter target={99.999} decimals={3} suffix="%" />
               </div>
-              <div className="font-mono text-xs text-emerald-400">Synchronized Dual-Hub SRE</div>
+              <div className="font-mono text-xs text-emerald-400">Synchronized US Command Hub SRE</div>
             </Link>
 
             <Link data-gsap-stat to="/case-studies/" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
@@ -889,7 +889,7 @@ export default function Home() {
                   <path d="M 95 105 L 220 95 L 295 135 L 265 180 L 238 205 L 195 238 L 165 232 L 132 195 L 105 152 Z" />
                   {/* South America */}
                   <path d="M 218 258 L 285 268 L 315 322 L 282 405 L 246 425 L 228 360 L 210 295 Z" />
-                  {/* UK & Western/Northern Europe */}
+                  {/* US & Western/Northern Europe */}
                   <path d="M 438 110 L 502 92 L 548 115 L 540 165 L 495 182 L 452 178 L 442 152 Z" />
                   {/* Africa */}
                   <path d="M 442 205 L 522 208 L 545 255 L 528 340 L 490 385 L 456 325 L 428 265 Z" />
@@ -939,7 +939,7 @@ export default function Home() {
                 {/* Interactive Optical Nodes */}
                 {Object.entries(nodeData).map(([id, node]) => {
                   const isSelected = activeNodeId === id;
-                  const isDualCore = id === 'LON' || id === 'HQ';
+                  const isDualCore = id === 'USE' || id === 'HQ';
                   return (
                     <g
                       key={id}
@@ -976,13 +976,13 @@ export default function Home() {
                       />
                       <circle cx={node.cx} cy={node.cy} r={isDualCore ? 3.5 : 2.5} fill="#ffffff" />
 
-                      {id === 'LON' && (
+                      {id === 'USE' && (
                         <>
                           <text fill="#f8fafc" fontFamily="JetBrains Mono" fontSize="11.5" fontWeight="700" x="352" y="132">
-                            UK HUB: LONDON
+                            US HUB: COMMAND
                           </text>
                           <text fill="#94a3b8" fontFamily="JetBrains Mono" fontSize="9" x="352" y="144">
-                            51.5074° N, 0.1278° W
+                            United States
                           </text>
                         </>
                       )}
@@ -1070,7 +1070,7 @@ export default function Home() {
                 </h2>
               </MaskTextReveal>
               <p className="text-base text-on-surface-variant leading-relaxed">
-                Uniting low-level physical infrastructure craft and distributed cloud architecture under synchronized governance between London and our US Hub.
+                Uniting low-level physical infrastructure craft and distributed cloud architecture under synchronized governance between our US Command Hub.
               </p>
             </div>
 
@@ -1135,7 +1135,7 @@ export default function Home() {
                           M. Matti ul Hasnain
                         </h3>
                         <div className="font-mono text-xs text-on-surface-variant mt-0.5">
-                          Systems &amp; Optical Architecture · UK &amp; US Hubs
+                          Systems &amp; Optical Architecture · US Command Hubs
                         </div>
                       </div>
                     </div>
@@ -1165,14 +1165,14 @@ export default function Home() {
               <SpotlightSurface data-gsap-card className="surface-card rounded-2xl overflow-hidden h-full flex flex-col justify-between">
                 <div className="h-36 w-full overflow-hidden relative border-b border-outline/15">
                   <img
-                    src={VISUAL_ASSETS.londonCommandStudio}
-                    alt="MIHORA London EMEA headquarters on City Road"
+                    src={VISUAL_ASSETS.commandStudio}
+                    alt="MIHORA US Command Hub global headquarters on US Command Hub"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                     <div className="absolute bottom-3 left-6 font-mono text-[11px] uppercase tracking-widest text-amber-400 font-bold">
-                      UK-LON-01 · EMEA Executive Governance
+                      US-EAST-01 · US Executive Governance
                     </div>
                   </div>
                 </div>
@@ -1195,7 +1195,7 @@ export default function Home() {
                           Omema Iqbal
                         </h3>
                         <div className="font-mono text-xs text-on-surface-variant mt-0.5">
-                          Enterprise Strategy &amp; Dual-Hub Governance
+                          Enterprise Strategy &amp; US Command Hub Governance
                         </div>
                       </div>
                     </div>
@@ -1205,17 +1205,17 @@ export default function Home() {
                         &ldquo;
                       </span>
                       <span className="italic">
-                        Resilient engineering is only as reliable as the operational governance behind it. Our dual-hub model guarantees deterministic SLA execution across jurisdictions.&rdquo;
+                        Resilient engineering is only as reliable as the operational governance behind it. Our US Command Hub model guarantees deterministic SLA execution across jurisdictions.&rdquo;
                       </span>
                     </blockquote>
 
                     <p className="text-sm text-on-surface-variant leading-relaxed">
-                      Directs international delivery orchestration across London and our US Hub command hubs, ISO 27001 / UK-GDPR regulatory alignment, strategic carrier partnerships, and 24/7 watchdesk staffing.
+                      Directs international delivery orchestration across our US Command Hub, ISO 27001 / GDPR regulatory alignment, strategic carrier partnerships, and 24/7 watchdesk staffing.
                     </p>
                   </div>
 
                   <div className="pt-4 border-t border-outline/15 font-mono text-xs text-on-surface-variant">
-                    Dual-Hub Governance · ISO 27001 Alignment · Enterprise Alliances · 24/7 Delivery
+                    US Command Hub Governance · ISO 27001 Alignment · Enterprise Alliances · 24/7 Delivery
                   </div>
                 </div>
               </SpotlightSurface>
@@ -1345,8 +1345,8 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
-                    <span>Dual-Hub Custody</span>
-                    <span className="text-white font-semibold">London + US Hub</span>
+                    <span>US Command Hub Custody</span>
+                    <span className="text-white font-semibold">US Command Hub</span>
                   </div>
                 </div>
               </motion.div>
@@ -1415,8 +1415,8 @@ export default function Home() {
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   {[
-                    { id: 'global', label: 'Dual-Hub Global' },
-                    { id: 'uk', label: 'United Kingdom' },
+                    { id: 'global', label: 'US Command Hub Global' },
+                    { id: 'uk', label: 'United States' },
                     { id: 'pak', label: 'US Hub Core' },
                     { id: 'gcc', label: 'Middle East' },
                   ].map((item) => (
@@ -1781,7 +1781,7 @@ export default function Home() {
                   </tr>
                   <tr>
                     <td className="py-3.5 px-5 font-semibold text-on-surface">24/7 Operations &amp; Field SLA</td>
-                    <td className="py-3.5 px-5 text-amber-500 font-mono font-bold">London + US Hub (99.999%)</td>
+                    <td className="py-3.5 px-5 text-amber-500 font-mono font-bold">US Command Hub (99.999%)</td>
                     <td className="py-3.5 px-5 text-on-surface-variant">No physical premises dispatch</td>
                     <td className="py-3.5 px-5 text-on-surface-variant">Business-hours ticket queues</td>
                   </tr>
@@ -1800,7 +1800,7 @@ export default function Home() {
                 Who founded MIHORA.TECH?
               </h3>
               <p className="text-sm text-on-surface-variant leading-relaxed">
-                MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), operating hubs in London and our US Hub.
+                MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), operating hubs in our US Command Hub.
               </p>
             </div>
 
@@ -1842,7 +1842,7 @@ export default function Home() {
               Tell Us What You&apos;re Building
             </h2>
             <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-              Digital systems, Tier III/IV datacenter builds, private automation pipelines, or 24/7 managed SRE across London, US Hub, and international corridors.
+              Digital systems, Tier III/IV datacenter builds, private automation pipelines, or 24/7 managed SRE across US Command Hub, and international corridors.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
               <MagneticWrapper>

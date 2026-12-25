@@ -4,7 +4,7 @@
 
 # MIHORA.TECH — Sovereign Engineering & Datacenter Infrastructure
 
-> Official machine-readable index for MIHORA.TECH (Private) Limited, co-founded by M. Matti ul Hasnain and Omema Iqbal, operating dual command hubs in London (United Kingdom) and our US Hub.
+> Official machine-readable index for MIHORA.TECH (Private) Limited, co-founded by M. Matti ul Hasnain and Omema Iqbal, operating US command hubs in our US Command Hub.
 
 ## Full Documentation & Knowledge Endpoints
 - [Primary LLMs Index](https://mihora.tech/llms.txt)
@@ -19,3 +19,5 @@
 - [Contact & Dispatch](https://mihora.tech/contact/)
 
 Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
+
+Entity note: MIHORA Tech (mihora.tech) is the engineering company. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works (mihora.works) is IT engineers and enterprise delivery.

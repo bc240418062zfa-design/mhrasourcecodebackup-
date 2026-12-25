@@ -218,7 +218,7 @@ export default function PixiLayer() {
 
       /* ---- network: arcs, nodes, pulses ---- */
       const nodeDefs = [
-        { id: 'LON', x: 0.52, y: 0.2, label: 'UK-LON-01' },
+        { id: 'USE', x: 0.52, y: 0.2, label: 'US-EAST-01' },
         { id: 'US', x: 0.78, y: 0.34, label: 'US-01' },
         { id: 'DXB', x: 0.66, y: 0.58, label: 'DXB' },
         { id: 'SIN', x: 0.9, y: 0.66, label: 'SIN' },

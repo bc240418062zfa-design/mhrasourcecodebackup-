@@ -40,7 +40,7 @@ export default function Company() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Operating synchronized command hubs in London (United Kingdom) and our US Hub, MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
+                  MIHORA Tech is the engineering company at mihora.tech, operating from our US Command Hub. It is distinct from MIHORA VU Study at study.mihora.tech and MIHORA Works at mihora.works. MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
                 </p>
               </Reveal>
 
@@ -66,7 +66,7 @@ export default function Company() {
                 <div className="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                   <img
                     src={VISUAL_ASSETS.sovereignCommandHub}
-                    alt="MIHORA.TECH engineering operations studio across London and our US Hub"
+                    alt="MIHORA.TECH engineering operations studio across our US Command Hub"
                     className="w-full aspect-[4/3] object-cover"
                   />
                 </div>
@@ -135,7 +135,7 @@ export default function Company() {
                       />
                       <div className="text-right font-mono text-xs">
                         <div className="text-primary font-bold uppercase tracking-wider">Co-Founder · Principal Architect</div>
-                        <div className="text-on-surface-variant mt-1">UK &amp; US Hub Engineering Labs</div>
+                        <div className="text-on-surface-variant mt-1">US Command Hub Engineering Labs</div>
                       </div>
                     </div>
                     <div>
@@ -147,7 +147,7 @@ export default function Company() {
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the UK, EMEA, and US Hub.
+                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the US, global, and US Hub.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
@@ -186,11 +186,11 @@ export default function Company() {
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">Omema Iqbal</strong> directs MIHORA.TECH&apos;s dual-hub operational governance, multi-jurisdiction SLA alignment, strategic partner coordination, and cross-border engineering workforce logistics.
+                      <strong className="text-on-surface">Omema Iqbal</strong> directs MIHORA.TECH&apos;s US Command Hub operational governance, multi-jurisdiction SLA alignment, strategic partner coordination, and cross-border engineering workforce logistics.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
-                    <span>Global Operations · Dual-Hub Governance · Client Delivery</span>
+                    <span>Global Operations · US Command Hub Governance · Client Delivery</span>
                     <Link to="/partnerships/" onClick={() => playUiChime('click')} className="text-primary font-semibold hover:underline shrink-0 ml-2">
                       Alliances →
                     </Link>
@@ -277,7 +277,7 @@ export default function Company() {
         </div>
       </section>
 
-      {/* Dual-Hub Operating Model */}
+      {/* US Command Hub Operating Model */}
       <section id="global-operating-model" className="w-full bg-surface py-16 lg:py-24 px-4 sm:px-6 lg:px-8 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Reveal>
@@ -289,7 +289,7 @@ export default function Company() {
                 Global Operating Model
               </h2>
               <p className="text-base text-on-surface-variant">
-                Two primary command centers in London and our US Hub coordinate engineering design, continuous monitoring, and global field dispatch.
+                Our US Command Hub coordinates engineering design, continuous monitoring, and global field dispatch.
               </p>
             </div>
           </Reveal>
@@ -298,12 +298,12 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <div className="flex items-center justify-between font-mono text-xs text-primary font-bold uppercase">
-                  <span>UK · EMEA Headquarters</span>
+                  <span>US · Command Headquarters</span>
                   <MapPin size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">London Hub (UTC+0)</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">US Command Hub</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  128 City Road, London EC2A 2NX. Strategic architecture alignment, UK-GDPR compliance governance, and European enterprise delivery.
+                  the US Command Hub. Strategic architecture alignment, GDPR compliance governance, and international enterprise delivery.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -329,7 +329,7 @@ export default function Company() {
                 </div>
                 <h3 className="font-headline text-xl text-on-surface font-bold">Worldwide Dispatch</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  BICSI-trained optical splicing engineers and datacenter technicians deploying across EMEA, APAC, and international enterprise sites.
+                  BICSI-trained optical splicing engineers and datacenter technicians deploying across APAC, and international enterprise sites.
                 </p>
               </SpotlightSurface>
             </StaggerItem>

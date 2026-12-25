@@ -26,11 +26,11 @@
 * **M. Matti ul Hasnain** — *Co-Founder & Principal Systems Architect*  
   Directs sovereign infrastructure topologies, 9-layer stack specifications, datacenter hardware integrations, core-alignment optical fiber splicing standards, and distributed systems resilience.
 * **Omema Iqbal** — *Co-Founder & Director of Global Operations*  
-  Spearheads dual-hub command synchronization, regulatory sovereignty compliance (SOC 2 Type II, ISO 27001), 24/7 SRE telemetry cadres, and rapid international field engineering deployments.
+  Spearheads US Command Hub command synchronization, regulatory sovereignty compliance (SOC 2 Type II, ISO 27001), 24/7 SRE telemetry cadres, and rapid international field engineering deployments.
 
 ### 🌐 Dual Synchronized Command Centers
 Operating continuous synchronized engineering centers across two strategic geopolitical hubs:
-1. **London Command Hub (United Kingdom):** Primary European network architecture, enterprise governance, high-density client advisory, and financial infrastructure monitoring.
+1. **US Sovereign Cluster (United States):** Primary international network architecture, enterprise governance, high-density client advisory, and financial infrastructure monitoring.
 2. **Systems Command Hub:** High-cadence physical field deployment, round-the-clock site reliability engineering (SRE), SCADA telemetry labs, and hardware fabrication bridges.
 
 ---
@@ -106,12 +106,12 @@ mihora-tech/
 │   │   ├── Services.tsx        # Digital, Physical, Automation, and SRE tiers
 │   │   ├── Solutions.tsx       # Enterprise modernisation & failover engineering
 │   │   ├── Industries.tsx      # Healthcare, Telecom, EdTech, and Logistics
-│   │   ├── Company.tsx         # Executive founders stewardship & dual hubs
+│   │   ├── Company.tsx         # Executive founders stewardship & US Command Hubs
 │   │   ├── Insights.tsx        # Technical papers, architectural benchmarks
 │   │   ├── Documentation.tsx   # Comprehensive systems codex & hardware guides
 │   │   ├── FAQ.tsx             # Official verified knowledge base
 │   │   ├── Careers.tsx         # Engineering cadre recruitment
-│   │   ├── Contact.tsx         # Direct dispatch to London & Systems Hub
+│   │   ├── Contact.tsx         # Direct dispatch to US Command Hub & Systems Hub
 │   │   └── Legal.tsx           # SOC 2 Type II, ISO 27001, and sovereignty terms
 │   ├── App.tsx                 # Root application wrapper & route matrix
 │   ├── main.tsx                # Client entry point
@@ -183,7 +183,7 @@ For urgent systems architecture consultations, datacenter infrastructure dispatc
 * **General:** [hello@mihora.tech](mailto:hello@mihora.tech) · **Information:** [info@mihora.tech](mailto:info@mihora.tech) · **Contact:** [contact@mihora.tech](mailto:contact@mihora.tech) · **Support:** [support@mihora.tech](mailto:support@mihora.tech)
 * **Careers:** [careers@mihora.tech](mailto:careers@mihora.tech) · **Sales:** [sales@mihora.tech](mailto:sales@mihora.tech) · **Marketing:** [marketing@mihora.tech](mailto:marketing@mihora.tech)
 * **Official Website:** [https://mihora.tech](https://mihora.tech)
-* **London Command Center:** EC2A 4NE, Greater London, United Kingdom
+* **US Command Center:** , Greater United States
 * **Systems Command Center:** Systems Architecture & Optical Labs
 
 ---

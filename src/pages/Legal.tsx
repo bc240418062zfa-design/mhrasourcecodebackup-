@@ -56,7 +56,7 @@ export default function Legal() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="text-base sm:text-lg text-on-surface-variant max-w-2xl leading-relaxed">
-              Corporate governance, GDPR/UK-GDPR alignment, intellectual property custody terms, and architectural specification disclosures for MIHORA.TECH (Private) Limited.
+              Corporate governance, GDPR/GDPR alignment, intellectual property custody terms, and architectural specification disclosures for MIHORA.TECH (Private) Limited.
             </p>
           </Reveal>
 
@@ -100,7 +100,7 @@ export default function Legal() {
                   At MIHORA.TECH (Private) Limited, data sovereignty is treated as an architectural boundary. Personal and enterprise inquiry records submitted through our contact or procurement portals are processed solely for technical scoping, dispatch coordination, and contracted SLA fulfillment.
                 </p>
                 <p>
-                  We operate in strict conformance with UK-GDPR, EU-GDPR, and applicable regional data protection regulations across our London and US Hub hubs. Production telemetry streams processed on behalf of managed clients remain strictly sandboxed within contracted jurisdictional boundaries.
+                  We operate in strict conformance with GDPR, EU-GDPR, and applicable regional data protection regulations across our US Command Hub. Production telemetry streams processed on behalf of managed clients remain strictly sandboxed within contracted jurisdictional boundaries.
                 </p>
                 <p>
                   Requests for data access, correction, or erasure may be directed to{' '}
@@ -184,7 +184,7 @@ export default function Legal() {
 
           <div className="pt-8 border-t border-outline/20 flex items-center justify-between">
             <span className="text-xs font-mono text-on-surface-variant">
-              MIHORA.TECH (PRIVATE) LIMITED · GOVERNED ACROSS UK &amp; US
+              MIHORA.TECH (PRIVATE) LIMITED · GOVERNED ACROSS US
             </span>
             <Link
               to="/contact/"

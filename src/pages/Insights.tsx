@@ -35,7 +35,7 @@ const articles: Record<string, InsightArticle> = {
     title: 'Physical Layer Determinism in Distributed Micro-Datacenters',
     summary:
       'An exhaustive architectural evaluation of how thermal harmonic variances and structured optical cable bending radii degrade packet jitter in real-world high-frequency trading and algorithmic routing systems.',
-    author: 'MIHORA Sovereign R&D Labs (London Hub)',
+    author: 'MIHORA Sovereign R&D Labs (US Command Hub)',
     date: 'OCTOBER 2025',
     classification: 'SOVEREIGN ARCHIVE · PUBLIC',
     metrics: [
@@ -55,7 +55,7 @@ const articles: Record<string, InsightArticle> = {
       },
       {
         heading: '3. Empirical Oscilloscope & Optical Loss Telemetry',
-        body: 'Continuous OTDR laser backscatter probes monitored 250,000 meters of installed fiber across dual synchronizing hubs. Enforcing ANSI/TIA-568-D structural specifications eliminated 99.4% of intermittent interface micro-drops.',
+        body: 'Continuous OTDR laser backscatter probes monitored 250,000 meters of installed fiber across US Command Hub operations. Enforcing ANSI/TIA-568-D structural specifications eliminated 99.4% of intermittent interface micro-drops.',
       },
     ],
     schematic: `+-------------------------------------------------------------+
@@ -362,7 +362,7 @@ Summary: ${article.summary}`;
             </Reveal>
             <Reveal delay={0.1}>
               <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
-                Deep-dive architectural specifications, post-mortems, and industrial case studies from our sovereign labs in London and our US Hub. Select any paper below to inspect full research findings.
+                Deep-dive architectural specifications, post-mortems, and industrial case studies from our sovereign labs in our US Command Hub. Select any paper below to inspect full research findings.
               </p>
             </Reveal>
           </div>
@@ -403,7 +403,7 @@ Summary: ${article.summary}`;
                 </div>
 
                 <div className="pt-5 border-t border-outline/15 flex items-center justify-between gap-4 font-mono text-xs">
-                <span className="text-on-surface-variant font-semibold">MIHORA R&amp;D Labs · London Hub</span>
+                <span className="text-on-surface-variant font-semibold">MIHORA R&amp;D Labs · US Command Hub</span>
                 <button
                   type="button"
                   onClick={(e) => {
