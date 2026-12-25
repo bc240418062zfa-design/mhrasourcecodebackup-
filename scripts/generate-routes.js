@@ -55,6 +55,58 @@ function buildHeader() {
     </header>`;
 }
 
+// Every indexable route (home + 30) with descriptive anchors, so no page
+// depends on JavaScript for internal linking. Keep in sync with sitemap.xml.
+const siteLinks = [
+  { href: '/', label: 'MIHORA Tech home — sovereign engineering' },
+  { href: '/services/', label: 'Engineering services overview' },
+  { href: '/services/digital-engineering/', label: 'Digital systems engineering' },
+  { href: '/services/automation-intelligence/', label: 'Automation and applied intelligence' },
+  { href: '/services/physical-infrastructure/', label: 'Physical datacenter infrastructure' },
+  { href: '/services/field-engineering/', label: 'Field engineering and optical certification' },
+  { href: '/services/managed-sre/', label: '24/7 managed SRE' },
+  { href: '/solutions/', label: 'Enterprise solutions' },
+  { href: '/engineering/', label: '9-layer engineering stack' },
+  { href: '/how-it-works/', label: 'How MIHORA delivery works' },
+  { href: '/case-studies/', label: 'Case studies and field benchmarks' },
+  { href: '/insights/', label: 'Technical insights and whitepapers' },
+  { href: '/resources/', label: 'Knowledge hub and resources' },
+  { href: '/industries/', label: 'Industries served' },
+  { href: '/docs/', label: 'Technical documentation codex' },
+  { href: '/tools/', label: 'SLA and optical calculators' },
+  { href: '/glossary/', label: 'Engineering glossary' },
+  { href: '/compare/', label: 'Sovereign vs cloud comparison' },
+  { href: '/company/', label: 'Company and founders' },
+  { href: '/our-story/', label: 'Our founding story' },
+  { href: '/security/', label: 'Zero-trust security center' },
+  { href: '/partnerships/', label: 'Strategic partnerships' },
+  { href: '/careers/', label: 'Engineering careers' },
+  { href: '/press/', label: 'Press kit and citations' },
+  { href: '/faq/', label: 'Verified entity FAQ' },
+  { href: '/contact/', label: 'Contact MIHORA Tech' },
+  { href: '/status/', label: 'System status' },
+  { href: '/legal/', label: 'Legal and ISO 27001 governance' },
+  { href: '/privacy/', label: 'Privacy policy' },
+  { href: '/terms/', label: 'Terms of service' },
+  { href: '/disclaimer/', label: 'Disclaimer' }
+];
+
+function buildSiteMapNav() {
+  const items = siteLinks
+    .map(
+      (link) =>
+        `<li style="margin: 0 0 8px;"><a href="${link.href}" style="color: #94a3b8; text-decoration: none; font-size: 13px;">${link.label}</a></li>`
+    )
+    .join('');
+  return `
+        <nav aria-label="Site map" style="padding: 32px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+          <h4 style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 16px;">Explore MIHORA Tech</h4>
+          <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 32px;">
+            ${items}
+          </ul>
+        </nav>`;
+}
+
 function buildFooter() {
   return `
     <footer style="border-top: 1px solid rgba(255, 255, 255, 0.1); background: #04060a; padding: 48px 24px 32px; margin-top: 64px; font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #cbd5e1;">
@@ -111,6 +163,7 @@ function buildFooter() {
             </p>
           </div>
         </div>
+        ${buildSiteMapNav()}
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 24px; font-size: 12px; color: #94a3b8;">
           <div>
             &copy; 2026 MIHORA.TECH (PRIVATE) LIMITED. ALL RIGHTS RESERVED.
@@ -1314,6 +1367,19 @@ routes.forEach((route) => {
   fs.writeFileSync(targetFilePath, pageHtml, 'utf8');
   console.log(`[generate-routes] Generated static entry: ${route.path}/index.html`);
 });
+
+// Home prerender shell gets the same full site-map nav inside its footer.
+{
+  let homeHtml = fs.readFileSync(indexHtmlPath, 'utf8');
+  if (!homeHtml.includes('aria-label="Site map"')) {
+    homeHtml = homeHtml.replace(
+      '</footer>',
+      `<div style="max-width: 1200px; margin: 0 auto;">${buildSiteMapNav()}</div></footer>`
+    );
+    fs.writeFileSync(indexHtmlPath, homeHtml, 'utf8');
+    console.log('[generate-routes] Injected site-map nav into home prerender footer.');
+  }
+}
 
 const distNoJekyll = path.join(distDir, '.nojekyll');
 if (!fs.existsSync(distNoJekyll)) {
