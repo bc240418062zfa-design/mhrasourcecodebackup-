@@ -19,8 +19,8 @@ const KNOWLEDGE_BASE: Array<{
         'MIHORA.TECH was co-founded by M. Matti ul Hasnain (Co-Founder & Principal Systems Architect) and Omema Iqbal (Co-Founder & Operations Director) to deliver sovereign full-stack engineering, physical datacenter infrastructure, and 24/7 global telemetry operations.',
       architecturePoints: [
         'M. Matti ul Hasnain leads systems architecture, distributed backend design, and physical datacenter infrastructure.',
-        'Omema Iqbal directs international operations, dual-hub governance, and enterprise delivery execution.',
-        'Synchronized engineering command hubs operate continuously in London (UK) and our US Hub.'
+        'Omema Iqbal directs international operations, US Command Hub governance, and enterprise delivery execution.',
+        'Synchronized engineering command hubs operate continuously in our US Command Hub.'
       ],
       recommendedAction: {
         label: 'View Company & Founders Profile',
@@ -84,11 +84,11 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['how', 'process', 'methodology', 'phases', 'workflow', 'deploy', 'deliver'],
     response: {
       summary:
-        'MIHORA executes engagements through a 5-phase sovereign engineering methodology: Telemetry Discovery, Nine-Layer Blueprinting, Hardware & Software Fabrication, Zero-Downtime Cutover, and 24/7 Dual-Hub SRE.',
+        'MIHORA executes engagements through a 5-phase sovereign engineering methodology: Telemetry Discovery, Nine-Layer Blueprinting, Hardware & Software Fabrication, Zero-Downtime Cutover, and 24/7 US Command Hub SRE.',
       architecturePoints: [
         'Complete architectural bill of materials (BOM) and threat modeling prior to hardware procurement.',
         'Parallel shadow environment validation and Fluke/OTDR certification before live traffic cutover.',
-        'Seamless handover into follow-the-sun London & US Hub operational custody.'
+        'Seamless handover into follow-the-sun US Command Hub operational custody.'
       ],
       recommendedAction: {
         label: 'View 5-Phase Delivery Methodology',
@@ -152,7 +152,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['sre', 'managed', '24/7', 'monitoring', 'telemetry', 'noc', 'uptime', 'maintenance', 'status'],
     response: {
       summary:
-        '24/7 Managed Technology & SRE operates out of synchronized watchdesks in London (UTC+0) and US Hub (UTC-5), delivering sub-15-minute P1 containment and 99.999% uptime orchestration.',
+        '24/7 Managed Technology & SRE operates out of synchronized watchdesks at our US Command Hub and US Hub (UTC-5), delivering sub-15-minute P1 containment and 99.999% uptime orchestration.',
       architecturePoints: [
         'Unified Prometheus/OpenTelemetry observability across Layer 1 optical sensors through Layer 9 APIs.',
         'Zero-downtime CVE firmware patching with pre-patch snapshots and canary verification.',
@@ -169,7 +169,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['partner', 'partnership', 'peering', 'colocation', 'alliance', 'oem', 'carrier'],
     response: {
       summary:
-        'MIHORA.TECH collaborates with Tier-1 optical carriers, Internet Exchange Points (IXPs), sovereign colocation operators, and industrial hardware OEMs across UK, EMEA, and North America.',
+        'MIHORA.TECH collaborates with Tier-1 optical carriers, Internet Exchange Points (IXPs), sovereign colocation operators, and industrial hardware OEMs across North America and global corridors.',
       architecturePoints: [
         'BGP peering, dark fiber cross-connect provisioning, and submarine cable terrestrial backhaul.',
         'Joint enterprise delivery alliances for multi-jurisdiction infrastructure turnkeys.',
@@ -203,7 +203,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['faq', 'question', 'questions', 'what is mihora', 'about mihora', 'info', 'help'],
     response: {
       summary:
-        'MIHORA.TECH (Private) Limited is a sovereign systems engineering and physical infrastructure company founded by M. Matti ul Hasnain and Omema Iqbal, headquartered across London (UK) and our US Hub.',
+        'MIHORA.TECH (Private) Limited is a sovereign systems engineering and physical infrastructure company founded by M. Matti ul Hasnain and Omema Iqbal, headquartered across our US Command Hub.',
       architecturePoints: [
         'Founded by M. Matti ul Hasnain (Principal Systems Architect) & Omema Iqbal (Operations Director).',
         'Dual command centers providing 24/7 follow-the-sun SRE and physical field dispatch.',
@@ -220,7 +220,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['security', 'zero trust', 'hsm', 'iso', 'gdpr', 'diode', 'encryption', 'compliance'],
     response: {
       summary:
-        'MIHORA Security enforces zero-trust isolation across every layer: biometric cabinet access, FIPS 140-3 client-owned HSM key custody, TPM 2.0 measured boot, unidirectional optical SCADA diodes, and ISO 27001 / UK-GDPR residency governance.',
+        'MIHORA Security enforces zero-trust isolation across every layer: biometric cabinet access, FIPS 140-3 client-owned HSM key custody, TPM 2.0 measured boot, unidirectional optical SCADA diodes, and ISO 27001 / GDPR residency governance.',
       architecturePoints: [
         '100% client cryptographic custody of root TLS, Git repos, and Terraform infrastructure state.',
         'Unidirectional optical diodes isolate critical telemetry zones from inbound IP attacks.',
@@ -266,7 +266,7 @@ export function queryAIEngine(prompt: string): AIResponse {
     architecturePoints: [
       'Full 9-Layer stack accountability spanning physical optics through distributed cloud APIs.',
       'Reproducible Infrastructure-as-Code, Fluke/OTDR hardware certification, and source custody.',
-      'Dual-hub operational oversight from London (UK) and our US Hub.'
+      'Dual-hub operational oversight from our US Command Hub.'
     ],
     recommendedAction: {
       label: 'Schedule Architecture Consultation',

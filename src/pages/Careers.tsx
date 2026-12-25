@@ -15,10 +15,10 @@ import {
 } from '../components/MotionPrimitives';
 
 const OPEN_CADRES = [
-  { role: 'Sr. Distributed Systems Engineer', loc: 'UK / Remote', div: 'Digital Engineering' },
-  { role: 'Lead Field Technician (Cabling & Racks)', loc: 'EMEA / On-Site', div: 'Physical Optics' },
+  { role: 'Sr. Distributed Systems Engineer', loc: 'US / Remote', div: 'Digital Engineering' },
+  { role: 'Lead Field Technician (Cabling & Racks)', loc: 'global / On-Site', div: 'Physical Optics' },
   { role: 'Automation Architect (Python / K8s)', loc: 'Global', div: 'Automation & AI' },
-  { role: 'NOC Telemetry Specialist', loc: 'UK / US Hubs', div: '24/7 SRE Operations' },
+  { role: 'NOC Telemetry Specialist', loc: 'US Command Hubs', div: '24/7 SRE Operations' },
 ];
 
 export default function Careers() {
@@ -60,7 +60,7 @@ export default function Careers() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Briefcase size={14} />
-                  <span>Engineering Recruitment · UK &amp; US Hub</span>
+                  <span>Engineering Recruitment · US Command Hub</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
@@ -105,7 +105,7 @@ export default function Careers() {
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/85 via-transparent to-transparent" />
                   <span className="absolute bottom-2.5 left-4 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                    London City Road &middot; US Hub
+                    US Command Hub &middot; US Hub
                   </span>
                 </div>
               </div>
@@ -259,7 +259,7 @@ export default function Careers() {
                 Global Relocation &amp; Deployment Support
               </h2>
               <p className="text-sm sm:text-base text-on-surface-variant">
-                We recruit experienced engineering talent globally and sponsor relocation across our United Kingdom and US Hub dual hubs or active client operational zones.
+                We recruit experienced engineering talent globally and sponsor relocation across our US Command Hub US Command Hubs or active client operational zones.
               </p>
             </div>
           </Reveal>

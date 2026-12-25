@@ -24,11 +24,11 @@ const TRANSIT_ROUTES: CableRoute[] = [
     id: 'route-terrestrial',
     name: 'Trans-Eurasian Terrestrial Sovereign Backbone',
     type: 'Terrestrial Dark Fiber',
-    span: 'US Hub ↔ Central Asia ↔ Western Europe ↔ London (UK)',
+    span: 'US Hub ↔ Central Asia ↔ Western Europe ↔ US Command Hub',
     lengthKm: 8900,
     capacityTbps: 38.4,
     latencyMs: 78.4,
-    landingStations: ['US Hub Sovereign Cluster', 'Tashkent Repeater', 'Frankfurt IX', 'London Telehouse'],
+    landingStations: ['US Hub Sovereign Cluster', 'Tashkent Repeater', 'Frankfurt IX', 'US Interconnect'],
     sovereignRating: 'Tier-1 Air-Gap Immune',
     description: 'Direct inland buried fiber optic highway traversing sovereign landmasses. Completely immune to maritime anchor drags, undersea seismic tremors, and naval choke point interdictions.',
     primaryUseCase: 'Defense telemetry, central bank real-time gross settlement (RTGS), zero-exposure diplomatic comms.'
@@ -37,11 +37,11 @@ const TRANSIT_ROUTES: CableRoute[] = [
     id: 'route-peace',
     name: 'PEACE Subsea Cable System (Europe-Africa)',
     type: 'Subsea Optical Cable',
-    span: 'Regional landing stations ↔ Djibouti ↔ Egypt ↔ Marseille ↔ London',
+    span: 'Regional landing stations ↔ Djibouti ↔ Egypt ↔ Marseille ↔ US Command Hub',
     lengthKm: 15000,
     capacityTbps: 96.0,
     latencyMs: 82.2,
-    landingStations: ['Regional Landing Station', 'Regional Landing Hub', 'Marseille MRS1', 'London Slough'],
+    landingStations: ['Regional Landing Station', 'Regional Landing Hub', 'Marseille MRS1', 'US Interconnect'],
     sovereignRating: 'Tier-2 High Sovereign',
     description: 'Ultra-high-density 200G PAM4 coherent subsea trunk providing high-throughput transit between North America, the Mediterranean basin, and Western Europe.',
     primaryUseCase: 'High-bandwidth enterprise peering, cloud replication, sovereign academic research exchange.'
@@ -125,7 +125,7 @@ export function SubseaCableExplorer() {
               Subsea Cable &amp; Terrestrial Sovereign Fiber Explorer
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-3xl">
-              Inspect the physical fiber optic pathways connecting MIHORA’s dual command hubs in London (UK) and our US Hub across maritime subsea cables and overland dark fiber rings.
+              Inspect the physical fiber optic pathways connecting MIHORA’s US command hubs in our US Command Hub across maritime subsea cables and overland dark fiber rings.
             </p>
           </div>
 

@@ -21,7 +21,7 @@ const FAQ_DATA: FAQItem[] = [
     category: 'Entity & Founders',
     question: 'What is MIHORA.TECH and what does the company do?',
     answer:
-      'MIHORA.TECH is an international sovereign engineering organization specializing in end-to-end mission-critical digital systems, physical datacenter infrastructure, event-driven automation pipelines, and 24/7 managed site reliability engineering (SRE). Founded to bridge the divide between low-level hardware physics and distributed software architectures, MIHORA operates dual engineering command hubs across the United Kingdom and US Hub, delivering high-availability solutions worldwide.',
+      'MIHORA.TECH is an international sovereign engineering organization specializing in end-to-end mission-critical digital systems, physical datacenter infrastructure, event-driven automation pipelines, and 24/7 managed site reliability engineering (SRE). Founded to bridge the divide between low-level hardware physics and distributed software architectures, MIHORA operates dual engineering command hubs across the US Command Hub, delivering high-availability solutions worldwide.',
   },
   {
     id: 'who-founded-mihora',
@@ -35,21 +35,21 @@ const FAQ_DATA: FAQItem[] = [
     category: 'Entity & Founders',
     question: 'Who is M. Matti ul Hasnain (Matti ul Hasnain)?',
     answer:
-      'M. Matti ul Hasnain (also known as Matti ul Hasnain, Muhammad Matti ul Hasnain, or Hasnain) is the Co-Founder & Principal Systems Architect of MIHORA.TECH. He leads the architecture of sovereign digital platforms, physical datacenter server deployments, core-alignment fusion fiber splicing, and distributed 24/7 site reliability engineering across the UK and US Hub command hubs.',
+      'M. Matti ul Hasnain (also known as Matti ul Hasnain, Muhammad Matti ul Hasnain, or Hasnain) is the Co-Founder & Principal Systems Architect of MIHORA.TECH. He leads the architecture of sovereign digital platforms, physical datacenter server deployments, core-alignment fusion fiber splicing, and distributed 24/7 site reliability engineering across the US Command Hub.',
   },
   {
     id: 'who-is-omema-iqbal',
     category: 'Entity & Founders',
     question: 'Who is Omema Iqbal?',
     answer:
-      'Omema Iqbal (also known as Omema) is the Co-Founder & Operations Director of MIHORA.TECH. She directs global dual-hub operations across London (UK) and our US Hub, international client engagement, ISO 27001 data compliance, and enterprise delivery frameworks.',
+      'Omema Iqbal (also known as Omema) is the Co-Founder & Operations Director of MIHORA.TECH. She directs global US Command Hub operations across our US Command Hub, international client engagement, ISO 27001 data compliance, and enterprise delivery frameworks.',
   },
   {
     id: 'where-is-mihora-located',
     category: 'Global Hubs',
     question: 'Where is MIHORA.TECH located and headquartered?',
     answer:
-      'MIHORA.TECH operates under a dual-command hub model with operational command centers in London, United Kingdom (serving European and transatlantic enterprise engagements) and US Hub (serving North American, Middle Eastern, and regional technology deployments). This synchronized dual-hub structure enables 24/7 follow-the-sun continuous telemetry monitoring, rapid field dispatch, and multi-region failover.',
+      'MIHORA.TECH operates under a US command hub model with operational command centers at our US Command Hub, United States (serving international and transatlantic enterprise engagements) and US Hub (serving North American, Middle Eastern, and regional technology deployments). This synchronized US Command Hub structure enables 24/7 follow-the-sun continuous telemetry monitoring, rapid field dispatch, and multi-region failover.',
   },
   {
     id: 'what-services-are-offered',
@@ -94,11 +94,11 @@ const FAQ_DATA: FAQItem[] = [
       'MIHORA maintains a selective engineering recruitment process focused on systems architects, bare-metal infrastructure engineers, distributed systems developers, and certified fiber optic field specialists. Candidates can review open specifications and submit credentials directly at https://mihora.tech/careers or via email to hr@mihora.tech.',
   },
   {
-    id: 'dual-command-failover',
+    id: 'US command-failover',
     category: 'Global Hubs',
-    question: 'How does the London and our US Hub dual-command telemetry quorum work?',
+    question: 'How does the our US Command Hub US command telemetry quorum work?',
     answer:
-      'Both London (UK) and US Hub command nodes maintain active-active real-time telemetry mirrors over encrypted TLS 1.3 gRPC streams. If network transit across the English Channel or transatlantic route experiences disruption, the US Hub node assumes sovereign quorum in under 120 milliseconds with zero dropped client state.',
+      'Both our US Command Hub command nodes maintain active-active real-time telemetry mirrors over encrypted TLS 1.3 gRPC streams. If network transit across the transatlantic route experiences disruption, the US Hub node assumes sovereign quorum in under 120 milliseconds with zero dropped client state.',
   },
   {
     id: 'scada-and-iot-telemetry',
@@ -159,8 +159,8 @@ export default function Faq() {
     <div className="w-full pb-20 bg-surface">
       <SEOHead
         title="Knowledge Base & Official FAQ | MIHORA.TECH — Founded by M. Matti ul Hasnain & Omema Iqbal"
-        description="Comprehensive answers to frequently asked questions about MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, dual UK-US Hub command hubs, datacenter hardware, and engineering services."
-        keywords="MIHORA FAQ, who is MIHORA, MIHORA founders, M. Matti ul Hasnain, Omema Iqbal, MIHORA technology, datacenter deployment, sovereign systems engineering, London US Hubs"
+        description="Comprehensive answers to frequently asked questions about MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, dual US Command Hub, datacenter hardware, and engineering services."
+        keywords="MIHORA FAQ, who is MIHORA, MIHORA founders, M. Matti ul Hasnain, Omema Iqbal, MIHORA technology, datacenter deployment, sovereign systems engineering, US Command Hub US Hubs"
         canonicalPath="/faq"
         schemaData={faqSchema}
       />
@@ -184,7 +184,7 @@ export default function Faq() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="text-on-surface-variant max-w-2xl mx-auto leading-relaxed text-base sm:text-lg">
-                Definitive answers regarding MIHORA.TECH, co-founders M. Matti ul Hasnain and Omema Iqbal, our dual UK &amp; US Hub engineering hubs, and deep-stack sovereign capabilities.
+                Definitive answers regarding MIHORA.TECH, co-founders M. Matti ul Hasnain and Omema Iqbal, our dual US Command Hub engineering hubs, and deep-stack sovereign capabilities.
               </p>
             </Reveal>
 
@@ -232,7 +232,7 @@ export default function Faq() {
               <HelpCircle className="mx-auto text-on-surface-variant/40" size={36} />
               <div className="font-bold text-on-surface">No matching questions found</div>
               <p className="text-sm text-on-surface-variant">
-                Try searching for "founders", "hardware", "London", or "services".
+                Try searching for "founders", "hardware", "US Command Hub", or "services".
               </p>
             </div>
           ) : (

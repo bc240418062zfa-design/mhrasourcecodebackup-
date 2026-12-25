@@ -27,13 +27,13 @@ const DOC_CHAPTERS: Chapter[] = [
     summary:
       'Executive architecture codex defining the sovereign engineering principles established by co-founders M. Matti ul Hasnain and Omema Iqbal.',
     content: [
-      'MIHORA.TECH is an international sovereign systems engineering organization established by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). The firm operates dual command nodes across London (United Kingdom) and our US Hub with global physical and digital deployment capabilities.',
+      'MIHORA.TECH is an international sovereign systems engineering organization established by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). The firm operates US command nodes across our US Command Hub with global physical and digital deployment capabilities.',
       'Unlike conventional software development shops or outsourcers, MIHORA engineers across the complete vertical spectrum—from silicon, optical transceivers, structured server racks, and SCADA automation to distributed microservices, low-latency APIs, and 24/7 autonomous SRE telemetry.',
       'Every system engineered by MIHORA adheres to the Sovereign Computing Axiom: zero unvetted dependencies, verifiable hardware topologies, mathematical SLA guarantees, and strict jurisdictional data sovereignty.',
     ],
     specs: [
       { label: 'Global Founders', value: 'M. Matti ul Hasnain & Omema Iqbal' },
-      { label: 'Command Nodes', value: 'London (UK) & US Hub' },
+      { label: 'Command Nodes', value: 'US Command Hub & US Hub' },
       { label: 'Primary Focus', value: 'Physical Datacenter & Digital Systems Engineering' },
       { label: 'Production SLA', value: '99.999% High-Availability Quorum' },
     ],
@@ -43,7 +43,7 @@ const DOC_CHAPTERS: Chapter[] = [
       code: `{
   "system": "MIHORA.TECH",
   "commandNodes": [
-    { "id": "LON-01", "region": "UK", "timezone": "UTC+0", "status": "ACTIVE_PRIMARY" },
+    { "id": "US-EAST-01", "region": "US", "timezone": "US Eastern Time", "status": "ACTIVE_PRIMARY" },
     { "id": "US-01", "region": "US", "timezone": "UTC-5", "status": "ACTIVE_REDUNDANT" }
   ],
   "latencyTarget": "<25ms inter-hub quorum",
@@ -102,14 +102,14 @@ const DOC_CHAPTERS: Chapter[] = [
     },
   },
   {
-    id: 'dual-command-telemetry',
-    title: 'Dual Command Hub Synchronous Telemetry',
+    id: 'US command-telemetry',
+    title: 'US Command Hub Synchronous Telemetry',
     category: 'Operations',
     readTime: '4 min',
     summary:
-      'Detailed mechanics of the London (UK) and our US Hub command telemetry loop and follow-the-sun SRE operations.',
+      'Detailed mechanics of the our US Command Hub command telemetry loop and follow-the-sun SRE operations.',
     content: [
-      'MIHORA.TECH maintains continuous operational resilience via two synchronized command hubs located in London (United Kingdom) and our US Hub.',
+      'MIHORA.TECH maintains continuous operational resilience via a US Command Hub located in our US Command Hub.',
       'The hubs operate on an asynchronous dual-write quorum model. Telemetry heartbeats from customer infrastructures are collected simultaneously at both nodes via encrypted UDP/gRPC streaming.',
       'If either node experiences regional internet exchange disruption, the alternate node assumes primary active dispatch within 120 milliseconds with zero dropped state.',
     ],
@@ -188,7 +188,7 @@ export default function Docs() {
     <div className="w-full pb-20 bg-surface">
       <SEOHead
         title="Technical Documentation & Systems Architecture Codex | MIHORA.TECH"
-        description="Official technical documentation, 9-layer engineering specifications, fiber splicing standards, SCADA bridges, and dual-hub telemetry protocols of MIHORA.TECH."
+        description="Official technical documentation, 9-layer engineering specifications, fiber splicing standards, SCADA bridges, and US Command Hub telemetry protocols of MIHORA.TECH."
         keywords="MIHORA documentation, systems architecture codex, 9-layer stack, datacenter standards, fiber optic splicing, SRE telemetry, M. Matti ul Hasnain, Omema Iqbal"
         canonicalPath="/docs"
       />
@@ -210,7 +210,7 @@ export default function Docs() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="text-on-surface-variant max-w-3xl leading-relaxed text-base sm:text-lg">
-              Authoritative technical documentation covering physical datacenter build-outs, fiber optics standards, synchronous dual-hub telemetry between London and our US Hub, and sovereign distributed architectures.
+              Authoritative technical documentation covering physical datacenter build-outs, fiber optics standards, synchronous US Command Hub telemetry between our US Command Hub, and sovereign distributed architectures.
             </p>
           </Reveal>
           <div className="flex flex-wrap items-center gap-3 pt-1 text-xs font-mono text-on-surface-variant">
@@ -218,7 +218,7 @@ export default function Docs() {
               Founders: M. Matti ul Hasnain &amp; Omema Iqbal
             </span>
             <span className="px-2.5 py-1 bg-surface-container rounded-md border border-outline/25">
-              Hub Nodes: LON (UK) &amp; SYS
+              Hub Nodes: LON (US) &amp; SYS
             </span>
             <span className="px-2.5 py-1 bg-primary/10 text-primary font-semibold rounded-md border border-primary/25">
               Production Verified

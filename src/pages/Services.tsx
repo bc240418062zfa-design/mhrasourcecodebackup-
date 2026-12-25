@@ -228,7 +228,7 @@ const serviceNodes: ServiceNode[] = [
     icon: HardHat, tags: ['24/7 Shift Rotation'],
     latency: '< 15 Min On-Site Action', redundancy: 'Overlapping Shift Handover', sla: '100% Staffed Presence',
     capacity: 'Full Facility Stewardship',
-    deliverables: ['Embedded L2/L3 site engineers daily', 'Scheduled thermal & optical inspection logs', 'Direct voice bridge to London & US Hub NOC', 'Managed vendor escort & rack access control']
+    deliverables: ['Embedded L2/L3 site engineers daily', 'Scheduled thermal & optical inspection logs', 'Direct voice bridge to US Command Hub NOC', 'Managed vendor escort & rack access control']
   },
 
   // MANAGED
@@ -236,7 +236,7 @@ const serviceNodes: ServiceNode[] = [
     id: '5.1', division: 'managed', intents: ['SUPPORT'], name: 'Managed L2/L3 IT Operations',
     desc: 'Direct-to-engineer Tier-2/3 triage, identity governance, and automated remediation without call-center scripts.',
     icon: Headset, tags: ['MTTR < 14 Minutes'],
-    latency: '< 60s First Response', redundancy: 'Follow-the-Sun Dual Hub', sla: '99.9% FCR Target',
+    latency: '< 60s First Response', redundancy: 'Follow-the-Sun US Command Hub', sla: '99.9% FCR Target',
     capacity: 'Enterprise Fleet Scale',
     deliverables: ['Direct Slack/Teams/Phone engineering channels', 'Automated identity onboarding/revocation', 'Managed hardware procurement & courier sync', 'Monthly executive SLA scorecard reviews']
   },
@@ -265,10 +265,10 @@ const serviceNodes: ServiceNode[] = [
     deliverables: ['Zero-downtime scheduled patch orchestration', 'CVSS 3.1 exposure scoring & containment', 'Switch/server EOL firmware alerts', 'ISO 27001 / SOC 2 evidence bundles']
   },
   {
-    id: '5.5', division: 'managed', intents: ['SUPPORT', 'OPTIMIZE'], name: '24/7 Dual-Hub SRE',
-    desc: 'Continuous Site Reliability Engineering rotating smoothly between London (UK) and our US Hub.',
+    id: '5.5', division: 'managed', intents: ['SUPPORT', 'OPTIMIZE'], name: '24/7 US Command Hub SRE',
+    desc: 'Continuous Site Reliability Engineering rotating smoothly between our US Command Hub.',
     icon: Users, tags: ['LON + SYS Watchdesk'],
-    latency: '< 15 Min P1 Containment', redundancy: 'Dual-Hub Synchronized Ops', sla: '99.999% Objective',
+    latency: '< 15 Min P1 Containment', redundancy: 'US Command Hub Synchronized Ops', sla: '99.999% Objective',
     capacity: 'Mission-Critical Scale',
     deliverables: ['Embedded SREs managing production reliability', 'Blameless incident post-mortems within 24h', 'Error budget & canary release enforcement', 'Automated runbooks eliminating manual toil']
   }
@@ -355,7 +355,7 @@ Source: https://mihora.tech/services`;
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">Operating Hubs</span>
-                  <span className="font-bold text-white">London + US Hub</span>
+                  <span className="font-bold text-white">US Command Hub</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">Service Objective</span>

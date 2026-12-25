@@ -14,24 +14,24 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/': {
     label: 'Home',
     title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across London and our US Hub. Custom software platforms, OTDR-verified optical fiber, and 24/7 SRE.',
-    keywords: 'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, London US Hub',
+    description: 'MIHORA Tech is the engineering company at mihora.tech, co-founded by M. Matti ul Hasnain & Omema Iqbal. Custom software, datacenter infrastructure, optical fiber, and 24/7 SRE from our US Command Hub. VU study material is at study.mihora.tech.',
+    keywords: 'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, US Command Hub',
   },
   '/company': {
     label: 'Company & Founders',
     title: 'Company & Founders | M. Matti ul Hasnain & Omema Iqbal',
-    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director) in London and our US Hub.',
-    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA leadership, MIHORA.TECH, London US Hub',
+    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director) in our US Command Hub.',
+    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA leadership, MIHORA.TECH, US Command Hub',
   },
   '/our-story': {
     label: 'Our Story',
-    title: 'Our Story | Founding Thesis & Dual-Hub Continuity | MIHORA',
+    title: 'Our Story | Founding Thesis & US Command Hub Continuity | MIHORA',
     description: 'Why M. Matti ul Hasnain and Omema Iqbal founded MIHORA.TECH to unify software platforms, physical datacenter optics, and 24/7 SRE custody.',
   },
   '/security': {
     label: 'Security & Trust Center',
     title: 'Zero-Trust Security, HSM Custody & ISO 27001 | MIHORA.TECH',
-    description: 'Client-owned FIPS 140-3 HSM key custody, optical SCADA data diodes, TPM 2.0 attestation, ISO 27001 controls, and UK-GDPR governance.',
+    description: 'Client-owned FIPS 140-3 HSM key custody, optical SCADA data diodes, TPM 2.0 attestation, ISO 27001 controls, and GDPR governance.',
   },
   '/tools': {
     label: 'Engineering Calculators',
@@ -86,7 +86,7 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/services/managed-sre': {
     label: '24/7 Managed SRE',
     title: '24/7 Managed SRE & Follow-the-Sun Telemetry | MIHORA.TECH',
-    description: 'Continuous NOC/SOC observability rotating across London and US Hub with <15m P1 containment and 99.999% uptime SLAs.',
+    description: 'Continuous NOC/SOC observability rotating across our US Command Hub with <15m P1 containment and 99.999% uptime SLAs.',
   },
   '/solutions': {
     label: 'Enterprise Solutions',
@@ -125,38 +125,38 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   },
   '/careers': {
     label: 'Careers',
-    title: 'Engineering Careers & UK / US Hub Relocation | MIHORA.TECH',
+    title: 'Engineering Careers & US Command Hub Relocation | MIHORA.TECH',
     description: 'Join MIHORA.TECH as a distributed systems engineer, field fiber specialist, automation architect, or 24/7 SRE operator.',
   },
   '/contact': {
     label: 'Contact & Dispatch',
-    title: 'Contact & Architectural Dispatch | London & US Hub',
-    description: 'Schedule an architectural consultation or initiate urgent dispatch directly with MIHORA.TECH hubs in London and our US Hub.',
+    title: 'Contact & Architectural Dispatch | US Command Hub',
+    description: 'Schedule an architectural consultation or initiate urgent dispatch directly with MIHORA.TECH hubs in our US Command Hub.',
   },
   '/docs': {
     label: 'Technical Docs',
     title: 'Systems Architecture Codex & Technical Docs | MIHORA.TECH',
-    description: 'Official MIHORA.TECH engineering documentation: 9-Layer Sovereign Stack, optical splice tolerances, and dual-hub quorum schemas.',
+    description: 'Official MIHORA.TECH engineering documentation: 9-Layer Sovereign Stack, optical splice tolerances, and US Command Hub quorum schemas.',
   },
   '/faq': {
     label: 'Verified Entity FAQ',
     title: 'Verified Entity FAQ & Knowledge Base | MIHORA.TECH',
-    description: 'Direct answers on MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, London & US Hub, physical infrastructure, and SLAs.',
+    description: 'Direct answers on MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, US Command Hub, physical infrastructure, and SLAs.',
   },
   '/status': {
     label: 'System Status',
     title: 'Live Infrastructure Status (99.999% SLA) | MIHORA.TECH',
-    description: 'Real-time operational telemetry, 90-day uptime records, London–US Hub corridor latency, and incident journal for MIHORA.TECH.',
+    description: 'Real-time operational telemetry, 90-day uptime records, US Command Hub corridor latency, and incident journal for MIHORA.TECH.',
   },
   '/legal': {
     label: 'Legal & Compliance',
     title: 'Legal Governance, Security & ISO Compliance | MIHORA.TECH',
-    description: 'Corporate governance, UK-GDPR / EU-GDPR sovereignty frameworks, ISO 27001 controls, privacy, and engineering terms.',
+    description: 'Corporate governance, GDPR / EU-GDPR sovereignty frameworks, ISO 27001 controls, privacy, and engineering terms.',
   },
   '/privacy': {
     label: 'Privacy Policy',
     title: 'Privacy Policy & Sovereign Data Custody | MIHORA.TECH',
-    description: 'MIHORA.TECH privacy policy detailing zero-leakage telemetry governance, UK/EU GDPR alignment, and client cryptographic custody.',
+    description: 'MIHORA.TECH privacy policy detailing zero-leakage telemetry governance, GDPR alignment, and client cryptographic custody.',
   },
   '/terms': {
     label: 'Terms of Service',
@@ -177,7 +177,7 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
   const config = ROUTE_SEO[normalizedPath] || {
     label: 'Engineering',
     title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Custom digital systems, physical datacenter infrastructure, and 24/7 telemetry across London and our US Hub.',
+    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Custom digital systems, physical datacenter infrastructure, and 24/7 telemetry across our US Command Hub.',
   };
 
   const finalTitle = title || config.title;
@@ -212,6 +212,7 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
     setMeta('meta[name="keywords"]', 'name', 'keywords', finalKeywords);
 
     setMeta('meta[property="og:type"]', 'property', 'og:type', ogType);
+    setMeta('meta[property="og:site_name"]', 'property', 'og:site_name', 'MIHORA Tech');
     setMeta('meta[property="og:title"]', 'property', 'og:title', finalTitle);
     setMeta('meta[property="og:description"]', 'property', 'og:description', finalDescription);
     setMeta('meta[property="og:url"]', 'property', 'og:url', finalCanonical);

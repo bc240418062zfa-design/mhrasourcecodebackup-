@@ -65,7 +65,7 @@ function buildFooter() {
               MIHORA<span style="color: #f59e0b;">.TECH</span>
             </div>
             <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 12px;">
-              <strong style="color: #f8fafc;">MIHORA.TECH</strong> is an international sovereign engineering authority operating synchronized command hubs across London (United Kingdom) and our US Hub.
+              <strong style="color: #f8fafc;">MIHORA.TECH</strong> is an international sovereign engineering authority operating synchronized command hubs across our US Command Hub.
             </p>
             <p style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #f59e0b; font-weight: 700; margin: 0;">
               CO-FOUNDED BY M. MATTI UL HASNAIN &amp; OMEMA IQBAL
@@ -74,7 +74,7 @@ function buildFooter() {
           <div>
             <h4 style="font-size: 12px; font-family: 'JetBrains Mono', monospace; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 12px;">Command Hubs</h4>
             <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0 0 8px;">
-              <strong style="color: #f8fafc;">London Command (UK):</strong> 128 City Road, London EC2A 4NE, United Kingdom
+              <strong style="color: #f8fafc;">US Command:</strong> the US Command Hub
             </p>
             <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0;">
               <strong style="color: #f8fafc;">US Hub:</strong> Systems Architecture & Optical Labs
@@ -191,13 +191,13 @@ const routes = [
     schemaType: 'AboutPage',
     breadcrumbName: 'Company & Founders',
     title: 'Company & Founders | M. Matti ul Hasnain & Omema Iqbal | MIHORA.TECH',
-    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Explore MIHORA.TECH governance across London (UK) & US Hub hubs.',
+    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Explore MIHORA.TECH governance from our US Command Hub.',
     keywords: 'M. Matti ul Hasnain, Omema Iqbal, Matti ul Hasnain, Omaima Hasnain, MIHORA founders, MIHORA leadership, MIHORA.TECH',
     renderContent: () =>
       wrapPage(
         'Corporate Profile &bull; Co-Founded by M. Matti ul Hasnain & Omema Iqbal',
         'Company &amp; Executive Leadership',
-        '<strong style="color:#ffffff;">MIHORA.TECH</strong> was co-founded by <strong style="color:#ffffff;">M. Matti ul Hasnain</strong> (Principal Systems Architect) and <strong style="color:#ffffff;">Omema Iqbal</strong> (Operations Director) to pioneer sovereign systems engineering, mission-critical datacenter infrastructure, and 24/7 global telemetry operations across synchronized hubs in London and our US Hub.',
+        '<strong style="color:#ffffff;">MIHORA.TECH</strong> was co-founded by <strong style="color:#ffffff;">M. Matti ul Hasnain</strong> (Principal Systems Architect) and <strong style="color:#ffffff;">Omema Iqbal</strong> (Operations Director) to pioneer sovereign systems engineering, mission-critical datacenter infrastructure, and 24/7 global telemetry operations across synchronized hubs in our US Command Hub.',
         `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 40px;">
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px;">
             <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
@@ -223,15 +223,15 @@ const routes = [
               </div>
             </div>
             <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 12px;">
-              <strong style="color:#ffffff;">Omema Iqbal</strong> directs dual-hub operational governance between London (UK) and our US Hub, ISO 27001 / UK-GDPR regulatory compliance, international enterprise delivery, and 24/7 watchdesk staffing.
+              <strong style="color:#ffffff;">Omema Iqbal</strong> directs US Command Hub operational governance between our US Command Hub, ISO 27001 / GDPR regulatory compliance, international enterprise delivery, and 24/7 watchdesk staffing.
             </p>
-            <div style="font-size: 12px; font-family: monospace; color: #f59e0b;">Focus: Dual-Hub Governance · ISO 27001 · Global SLA Delivery</div>
+            <div style="font-size: 12px; font-family: monospace; color: #f59e0b;">Focus: US Command Hub Governance · ISO 27001 · Global SLA Delivery</div>
           </div>
         </div>
         <div style="background: #080d1a; border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 24px; margin-top: 24px;">
-          <h3 style="font-size: 18px; color: #ffffff; margin: 0 0 12px; font-weight: 700;">Dual Command Hub Operations</h3>
+          <h3 style="font-size: 18px; color: #ffffff; margin: 0 0 12px; font-weight: 700;">US Command Hub Operations</h3>
           <p style="font-size: 14px; color: #94a3b8; line-height: 1.6; margin: 0;">
-            Operating synchronized command centers at 128 City Road, London EC2A 4NE (UK) and US Hub, MIHORA bridges European enterprise regulatory standards with North American fiber infrastructure execution.
+            Operating from the US Command Hub, MIHORA bridges international enterprise regulatory standards with North American fiber infrastructure execution.
           </p>
         </div>`
       )
@@ -241,7 +241,7 @@ const routes = [
     schemaType: 'FAQPage',
     breadcrumbName: 'Verified Entity FAQ',
     title: 'Verified Entity FAQ & Answers | MIHORA.TECH',
-    description: 'Official answers about MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, London–US Hub hubs, and optical/SLA commitments.',
+    description: 'Official answers about MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, US Command Hub, and optical/SLA commitments.',
     keywords: 'MIHORA FAQ, who founded MIHORA, M. Matti ul Hasnain, Omema Iqbal, Omaima Hasnain, MIHORA.TECH',
     extraSchema: {
       '@type': 'FAQPage',
@@ -252,7 +252,7 @@ const routes = [
           name: 'Who founded MIHORA.TECH and what is the entity structure?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). It operates synchronized command hubs in London (UK) and our US Hub.'
+            text: 'MIHORA.TECH (Private) Limited was co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). It operates synchronized command hubs in our US Command Hub.'
           }
         },
         {
@@ -276,7 +276,7 @@ const routes = [
           name: 'What SLA uptime does MIHORA.TECH guarantee for mission-critical systems?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'MIHORA.TECH guarantees 99.999% quorum uptime backed by follow-the-sun continuous site reliability engineering across its synchronized London (UTC+0) and US Hub (UTC-5) command desks.'
+            text: 'MIHORA.TECH guarantees 99.999% quorum uptime backed by follow-the-sun continuous site reliability engineering across its synchronized US Command Hub (UTC-5) command desks.'
           }
         },
         {
@@ -284,7 +284,7 @@ const routes = [
           name: 'Where are the MIHORA.TECH physical command centers located?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'MIHORA.TECH maintains dual command centers: London Command at 128 City Road, London EC2A 4NE, United Kingdom, and Systems Center at Systems Architecture & Optical Labs.'
+            text: 'MIHORA.TECH maintains US command centers: US Command at the US Command Hub, and Systems Center at Systems Architecture & Optical Labs.'
           }
         }
       ]
@@ -293,11 +293,11 @@ const routes = [
       wrapPage(
         'Verified Entity Knowledge Base &bull; Direct Answers',
         'Frequently Asked Questions (FAQ)',
-        'Definitive corporate answers regarding MIHORA.TECH, leadership by M. Matti ul Hasnain and Omema Iqbal, engineering capabilities, dual command hubs, and ISO 27001 compliance.',
+        'Definitive corporate answers regarding MIHORA.TECH, leadership by M. Matti ul Hasnain and Omema Iqbal, engineering capabilities, US command hubs, and ISO 27001 compliance.',
         `<div style="display: flex; flex-direction: column; gap: 18px;">
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px;">
             <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">What is MIHORA.TECH and who founded it?</h2>
-            <p style="font-size: 15px; color: #cbd5e1; margin: 0;">MIHORA.TECH was founded by M. Matti ul Hasnain (Co-Founder &amp; Principal Systems Architect) and Omema Iqbal (Co-Founder &amp; Operations Director). It engineers resilient software platforms, physical datacenter infrastructure, optical fiber trunks, automation pipelines, and 24/7 SRE from London (UK) and our US Hub.</p>
+            <p style="font-size: 15px; color: #cbd5e1; margin: 0;">MIHORA.TECH was founded by M. Matti ul Hasnain (Co-Founder &amp; Principal Systems Architect) and Omema Iqbal (Co-Founder &amp; Operations Director). It engineers resilient software platforms, physical datacenter infrastructure, optical fiber trunks, automation pipelines, and 24/7 SRE from our US Command Hub.</p>
           </div>
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px;">
             <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">Does MIHORA.TECH deploy physical server racks and fiber optics?</h2>
@@ -308,8 +308,8 @@ const routes = [
             <p style="font-size: 15px; color: #cbd5e1; margin: 0;">Yes. All software repositories, Terraform modules, network configs, and FIPS 140-3 HSM keys remain 100% under client custody. MIHORA never enforces vendor lock-in or proprietary egress tolls.</p>
           </div>
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px;">
-            <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">What is the dual-hub operational model?</h2>
-            <p style="font-size: 15px; color: #cbd5e1; margin: 0;">MIHORA synchronizes engineering command between London (UTC+0) and US Hub (UTC-5), enabling unbroken 24/7 follow-the-sun observability, dual-region active-active disaster recovery, and continuous site reliability operations without shift fatigue.</p>
+            <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">What is the US Command Hub operational model?</h2>
+            <p style="font-size: 15px; color: #cbd5e1; margin: 0;">MIHORA synchronizes engineering command between US Command Hub (UTC-5), enabling unbroken 24/7 follow-the-sun observability, dual-region active-active disaster recovery, and continuous site reliability operations without shift fatigue.</p>
           </div>
         </div>`
       )
@@ -375,7 +375,7 @@ const routes = [
               <span style="font-family: monospace; font-size: 12px; color: #38bdf8; font-weight: 700;">&le; 0.03 dB Mean Splice Loss</span>
             </div>
             <p style="font-size: 15px; color: #cbd5e1; line-height: 1.65; margin: 0 0 16px;">
-              4-hour emergency break-fix dispatch across the UK and US Hub corridors. Certified technicians equipped with Fujikura 90S+ core-alignment fusion splicers, EXFO FTB-1v2 OTDRs, and Fluke DSX-8000 testers.
+              4-hour emergency break-fix dispatch across the US Command Hub corridors. Certified technicians equipped with Fujikura 90S+ core-alignment fusion splicers, EXFO FTB-1v2 OTDRs, and Fluke DSX-8000 testers.
             </p>
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08);">
               <span style="font-size: 13px; color: #94a3b8;">Key Deliverable: Signed ANSI/TIA-568-D optical test certification dossiers</span>
@@ -389,7 +389,7 @@ const routes = [
               <span style="font-family: monospace; font-size: 12px; color: #34d399; font-weight: 700;">99.999% SLA Quorum</span>
             </div>
             <p style="font-size: 15px; color: #cbd5e1; line-height: 1.65; margin: 0 0 16px;">
-              Synchronized London (UTC+0) and US Hub (UTC-5) follow-the-sun NOC/SOC watchdesk operations. Continuous telemetry across silicon thermals, optical attenuation, and Kubernetes cluster health.
+              Synchronized US Command Hub (UTC-5) follow-the-sun NOC/SOC watchdesk operations. Continuous telemetry across silicon thermals, optical attenuation, and Kubernetes cluster health.
             </p>
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08);">
               <span style="font-size: 13px; color: #94a3b8;">Key Deliverable: &lt;15 min response time for P1 production incidents</span>
@@ -491,7 +491,7 @@ const routes = [
     schemaType: 'Service',
     breadcrumbName: 'Field Engineering',
     title: 'Tactical Field Engineering & 4h Dispatch | MIHORA.TECH',
-    description: 'Rapid field crews with Fujikura splicers, EXFO OTDRs, and Fluke DSX-8000 analyzers serving UK, EMEA, and North America corridors.',
+    description: 'Rapid field crews with Fujikura splicers, EXFO OTDRs, and Fluke DSX-8000 analyzers serving North America and global corridors corridors.',
     keywords: 'field engineering dispatch, OTDR fiber certification, Fluke DSX-8000 testing, multi-site IT rollout',
     renderContent: () =>
       wrapPage(
@@ -505,7 +505,7 @@ const routes = [
               <li><strong>Optical Fusion Splicing:</strong> Field crews equipped with Fujikura 90S+ core-alignment splicers guaranteeing mean loss &le; 0.03 dB.</li>
               <li><strong>Bidirectional OTDR Testing:</strong> Full-span backscatter analysis at 1310nm, 1550nm, and 1625nm with EXFO FTB-1v2 platforms.</li>
               <li><strong>Shielded Copper Certification:</strong> Cat6A channel and permanent link verification up to 500 MHz with calibrated Fluke DSX-8000 units.</li>
-              <li><strong>SLA Dispatch:</strong> Guaranteed 4-hour emergency physical arrival across Greater London (UK) and US Hub service area.</li>
+              <li><strong>SLA Dispatch:</strong> Guaranteed 4-hour emergency physical arrival across Greater our US Command Hub service area.</li>
             </ul>
           </div>
           <div style="display: flex; gap: 14px; flex-wrap: wrap;">
@@ -519,19 +519,19 @@ const routes = [
     path: 'services/managed-sre',
     schemaType: 'Service',
     breadcrumbName: 'Managed SRE',
-    title: '24/7 Managed SRE & Dual-Hub NOC Command | MIHORA.TECH',
-    description: 'Continuous follow-the-sun SRE across London (UTC+0) & US Hub (UTC-5) NOCs guaranteeing 99.999% availability and <15m P1 response.',
-    keywords: '24/7 managed SRE, site reliability engineering, dual NOC London US Hub, 99.999 SLA uptime',
+    title: '24/7 Managed SRE & US Command Hub NOC Command | MIHORA.TECH',
+    description: 'Continuous follow-the-sun SRE from our US Command Hub & US Hub (UTC-5) NOCs guaranteeing 99.999% availability and <15m P1 response.',
+    keywords: '24/7 managed SRE, site reliability engineering, dual NOC US Command Hub US Hub, 99.999 SLA uptime',
     renderContent: () =>
       wrapPage(
         'Division 05 &bull; Continuous Custody',
         'Managed Reliability &amp; 24/7 SRE',
-        'Unbroken follow-the-sun monitoring spanning silicon thermals, optical attenuation alarms, and Kubernetes container health across London and our US Hub operations desks.',
+        'Unbroken follow-the-sun monitoring spanning silicon thermals, optical attenuation alarms, and Kubernetes container health across our US Command Hub operations desks.',
         `<div style="display: flex; flex-direction: column; gap: 24px;">
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 24px;">
             <h2 style="font-size: 20px; color: #ffffff; font-weight: 700; margin: 0 0 12px;">SRE Operational Standards</h2>
             <ul style="font-size: 15px; color: #cbd5e1; line-height: 2; padding-left: 20px; margin: 0;">
-              <li><strong>Follow-the-Sun Rotation:</strong> Synchronized operations desks in London (UTC+0) and US Hub (UTC-5) eliminating overnight sleep fatigue.</li>
+              <li><strong>Follow-the-Sun Rotation:</strong> Synchronized operations desks at our US Command Hub and US Hub (UTC-5) eliminating overnight sleep fatigue.</li>
               <li><strong>Deep-Stack Observability:</strong> eBPF kernel event probes, optical laser power thresholds, PDU power draw, and BGP routing convergence telemetry.</li>
               <li><strong>P1 Incident Response:</strong> Guaranteed under-15-minute engineering engagement with senior architects holding direct console access.</li>
               <li><strong>Post-Mortem Discipline:</strong> Transparent blameless root-cause analysis (RCA) delivered within 48 hours of any operational anomaly.</li>
@@ -797,7 +797,7 @@ const routes = [
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 20px;">
             <span style="font-family: monospace; font-size: 11px; color: #34d399; font-weight: 700;">LAYER 09</span>
             <h3 style="font-size: 18px; color: #ffffff; margin: 4px 0 6px;">Continuous Operational Custody (24/7 SRE)</h3>
-            <p style="font-size: 14px; color: #cbd5e1; margin: 0;">Follow-the-sun London (UTC+0) &amp; US Hub (UTC-5) dual NOC command desks delivering verified 99.999% SLA quorum availability.</p>
+            <p style="font-size: 14px; color: #cbd5e1; margin: 0;">Follow-the-sun US Command Hub &amp; US Hub (UTC-5) dual NOC command desks delivering verified 99.999% SLA quorum availability.</p>
           </div>
         </div>`
       )
@@ -869,7 +869,7 @@ const routes = [
           </div>
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 20px;">
             <span style="font-family: monospace; font-size: 11px; color: #34d399; font-weight: 700;">PHASE 05</span>
-            <h3 style="font-size: 18px; color: #ffffff; margin: 4px 0 6px;">London &amp; US Hub 24/7 SRE Custody</h3>
+            <h3 style="font-size: 18px; color: #ffffff; margin: 4px 0 6px;">US Command Hub 24/7 SRE Custody</h3>
             <p style="font-size: 14px; color: #cbd5e1; margin: 0;">Continuous follow-the-sun monitoring, automated incident remediation, and guaranteed 99.999% SLA quorum availability.</p>
           </div>
         </div>`
@@ -907,7 +907,7 @@ const routes = [
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
                   <td style="padding: 10px 14px; font-weight: 600;">Quorum Uptime SLA</td>
                   <td style="padding: 10px 14px; color: #94a3b8;">99.95% (Standard Cloud)</td>
-                  <td style="padding: 10px 14px; color: #34d399; font-weight: 700;">99.999% Dual-Hub</td>
+                  <td style="padding: 10px 14px; color: #34d399; font-weight: 700;">99.999% US Command Hub</td>
                 </tr>
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
                   <td style="padding: 10px 14px; font-weight: 600;">Datacenter Design PUE</td>
@@ -1111,14 +1111,14 @@ const routes = [
     path: 'our-story',
     schemaType: 'AboutPage',
     breadcrumbName: 'Our Story',
-    title: 'Our Story | Founding Thesis & Dual-Hub Spine | MIHORA.TECH',
-    description: 'How M. Matti ul Hasnain & Omema Iqbal built MIHORA.TECH across London and our US Hub to unite glass fiber optics and distributed software.',
-    keywords: 'MIHORA story, M. Matti ul Hasnain, Omema Iqbal, Omaima Hasnain, London Systems engineering hubs',
+    title: 'Our Story | Founding Thesis & US Command Hub Spine | MIHORA.TECH',
+    description: 'How M. Matti ul Hasnain & Omema Iqbal built MIHORA.TECH across our US Command Hub to unite glass fiber optics and distributed software.',
+    keywords: 'MIHORA story, M. Matti ul Hasnain, Omema Iqbal, Omaima Hasnain, US Command Hub Systems engineering hubs',
     renderContent: () =>
       wrapPage(
         'Founding Thesis &bull; MIHORA.TECH',
         'Engineered Because Critical Infrastructure Deserves One Accountable Spine',
-        'Co-founded by M. Matti ul Hasnain and Omema Iqbal across London (UK) and our US Hub to eliminate the accountability gap between cloud software and optical hardware.'
+        'Co-founded by M. Matti ul Hasnain and Omema Iqbal across our US Command Hub to eliminate the accountability gap between cloud software and optical hardware.'
       )
   },
   {
@@ -1127,12 +1127,12 @@ const routes = [
     breadcrumbName: 'Security Center',
     title: 'Zero-Trust Security, HSM Custody & ISO 27001 | MIHORA.TECH',
     description: 'Client-owned FIPS 140-3 HSM key custody, optical SCADA data diodes, TPM 2.0 attested kernels, and ISO 27001 containment.',
-    keywords: 'MIHORA security, FIPS 140-3 HSM, optical SCADA diode, ISO 27001, UK-GDPR',
+    keywords: 'MIHORA security, FIPS 140-3 HSM, optical SCADA diode, ISO 27001, GDPR',
     renderContent: () =>
       wrapPage(
         'Sovereign Trust &amp; Security Center',
         'Zero-Trust Security Built From Silicon Cabinets to TLS Keys',
-        'Client-owned cryptographic root key custody, unidirectional optical SCADA bridges, TPM 2.0 attested Linux kernels, and ISO 27001 / UK-GDPR containment.'
+        'Client-owned cryptographic root key custody, unidirectional optical SCADA bridges, TPM 2.0 attested Linux kernels, and ISO 27001 / GDPR containment.'
       )
   },
   {
@@ -1140,13 +1140,13 @@ const routes = [
     schemaType: 'TechArticle',
     breadcrumbName: 'Documentation Codex',
     title: 'Technical Documentation & Architecture Codex | MIHORA.TECH',
-    description: '9-layer sovereign stack codex, core-alignment optical tolerances (<= 0.03 dB), and dual-hub SRE runbooks by MIHORA.TECH.',
+    description: '9-layer sovereign stack codex, core-alignment optical tolerances (<= 0.03 dB), and US Command Hub SRE runbooks by MIHORA.TECH.',
     keywords: 'MIHORA documentation, systems architecture codex, 9-layer stack, fiber optic splicing, SRE telemetry',
     renderContent: () =>
       wrapPage(
         'Architectural Codex &bull; Verified System Specifications',
         'Systems Architecture Codex &amp; Documentation',
-        'Exhaustive architectural specifications governing the 9-layer sovereign stack, datacenter hardware tolerances, TIA-568-D fiber testing, and dual-hub quorum protocols.'
+        'Exhaustive architectural specifications governing the 9-layer sovereign stack, datacenter hardware tolerances, TIA-568-D fiber testing, and US Command Hub quorum protocols.'
       )
   },
   {
@@ -1154,11 +1154,11 @@ const routes = [
     schemaType: 'WebPage',
     breadcrumbName: 'Careers',
     title: 'Engineering Careers & Architecture Roles | MIHORA.TECH',
-    description: 'Join the MIHORA.TECH engineering cadre in London and our US Hub. Open roles in distributed Go systems, SRE, and optical field engineering.',
+    description: 'Join the MIHORA.TECH engineering cadre in our US Command Hub. Open roles in distributed Go systems, SRE, and optical field engineering.',
     keywords: 'engineering jobs, datacenter careers, systems architect, site reliability jobs, MIHORA careers',
     renderContent: () =>
       wrapPage(
-        'Engineering Recruitment &bull; UK & US Hub',
+        'Engineering Recruitment &bull; US Command Hub',
         'Join the Engineering Cadre',
         'We recruit experienced systems architects, hardware specialists, and site reliability engineers dedicated to sovereign, resilient technology infrastructure worldwide.',
         `<p style="font-size: 15px; color: #cbd5e1;">Submit engineering credentials directly to: <a href="mailto:careers@mihora.tech" style="color: #60a5fa; font-weight: 700;">careers@mihora.tech</a> (HR: <a href="mailto:hr@mihora.tech" style="color: #60a5fa; font-weight: 700;">hr@mihora.tech</a>)</p>`
@@ -1168,19 +1168,19 @@ const routes = [
     path: 'contact',
     schemaType: 'ContactPage',
     breadcrumbName: 'Contact',
-    title: 'Contact & London / US Hub Command Hubs | MIHORA.TECH',
-    description: 'Reach MIHORA.TECH executive leadership and principal architects at 128 City Road London & US Hub, or initiate dispatch.',
-    keywords: 'contact MIHORA, MIHORA office London, MIHORA office US Hub, emergency datacenter dispatch',
+    title: 'Contact & US Command Hub | MIHORA.TECH',
+    description: 'Reach MIHORA.TECH executive leadership and principal architects at the US Command Hub US Command Hub, or initiate dispatch.',
+    keywords: 'contact MIHORA, MIHORA office US Command Hub, MIHORA office US Hub, emergency datacenter dispatch',
     renderContent: () =>
       wrapPage(
-        'Dual-Hub Architectural Dispatch',
+        'US Command Hub Architectural Dispatch',
         'Command Hubs &amp; Direct Dispatch',
-        'Direct communication channels with MIHORA executive stewardship and engineering leadership across London (UK) and our US Hub.',
+        'Direct communication channels with MIHORA executive stewardship and engineering leadership across our US Command Hub.',
         `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px;">
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px;">
-            <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">London Command Center (UK)</h2>
-            <p style="font-size: 14px; color: #cbd5e1; margin: 0 0 8px;">128 City Road, London EC2A 4NE, United Kingdom</p>
-            <p style="font-size: 13px; color: #94a3b8; font-family: monospace;">EMEA Headquarters &bull; ISO Compliance &bull; UTC+0</p>
+            <h2 style="font-size: 18px; font-weight: 800; color: #60a5fa; margin: 0 0 8px;">US Command Center</h2>
+            <p style="font-size: 14px; color: #cbd5e1; margin: 0 0 8px;">the US Command Hub</p>
+            <p style="font-size: 13px; color: #94a3b8; font-family: monospace;">US Command Headquarters &bull; ISO Compliance &bull; US Eastern Time</p>
           </div>
           <div style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px;">
             <h2 style="font-size: 18px; font-weight: 800; color: #f59e0b; margin: 0 0 8px;">Systems Center</h2>
@@ -1201,7 +1201,7 @@ const routes = [
       wrapPage(
         'Continuous Observability &bull; 99.999% SLA',
         'Infrastructure Telemetry &amp; System Status',
-        'Continuous real-time observability across the UK (London) and US Hub command clusters. Verified 99.999% SLA uptime.'
+        'Continuous real-time observability across the US (US Command Hub) and US Hub command clusters. Verified 99.999% SLA uptime.'
       )
   },
   {
@@ -1223,13 +1223,13 @@ const routes = [
     schemaType: 'WebPage',
     breadcrumbName: 'Privacy Policy',
     title: 'Privacy Policy & Zero-Knowledge Data Custody | MIHORA.TECH',
-    description: 'How MIHORA.TECH collects, scopes, and protects data under UK GDPR, EU GDPR, and strict client HSM encryption custody.',
-    keywords: 'MIHORA privacy policy, UK GDPR compliance, client data custody',
+    description: 'How MIHORA.TECH collects, scopes, and protects data under GDPR, EU GDPR, and strict client HSM encryption custody.',
+    keywords: 'MIHORA privacy policy, GDPR compliance, client data custody',
     renderContent: () =>
       wrapPage(
         'Data Protection &bull; Zero-Knowledge Privacy',
         'Privacy Policy &amp; Client Data Custody',
-        'MIHORA.TECH operates under strict data minimization, UK/EU GDPR compliance, and cryptographic client key custody across all service deployments.'
+        'MIHORA.TECH operates under strict data minimization, GDPR compliance, and cryptographic client key custody across all service deployments.'
       )
   },
   {
@@ -1271,7 +1271,7 @@ const routes = [
       wrapPage(
         'Press, Media &amp; Directory Reference',
         'Verified Entity Factsheet, Brand Assets &amp; Reference Citations',
-        'Official corporate profile, vector marks, verified London and our US Hub office records, and citable BibTeX technical monographs.'
+        'Official corporate profile, vector marks, verified our US Command Hub office records, and citable BibTeX technical monographs.'
       )
   }
 ];

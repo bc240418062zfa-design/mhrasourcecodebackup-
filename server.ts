@@ -12,13 +12,13 @@ app.use(express.json());
 const FALLBACK_DISPATCHES = [
   {
     id: 'dispatch-01',
-    title: 'European Sovereign Cloud Interconnect Framework & Hardware Trust Mandates',
-    source: 'European Cyber Sovereignty Advisory & ENISA',
+    title: 'international Sovereign Cloud Interconnect Framework & Hardware Trust Mandates',
+    source: 'international Cyber Sovereignty Advisory & ENISA',
     category: 'SOVEREIGN COMPUTE',
     publishedDate: 'September 2026',
     summary: 'New architectural standards mandate hardware-rooted cryptographic verification and physical data residency for public sector and defense cloud workloads across EU member states.',
     keyFinding: 'Zero foreign cloud provider dependencies for Level 3 sovereign telemetry',
-    relevance: 'Directly validates MIHORA’s dual-hub air-gapped sovereign architectural paradigm.',
+    relevance: 'Directly validates MIHORA’s US Command Hub air-gapped sovereign architectural paradigm.',
     url: 'https://www.enisa.europa.eu/topics/cloud-security'
   },
   {
@@ -61,8 +61,8 @@ const FALLBACK_DISPATCHES = [
     category: 'DATACENTER & FIBER',
     publishedDate: 'August 2026',
     summary: 'Field data confirms dual-homed diverse terrestrial routing over disparate geographic fault lines mitigates 99.8% of subsea cable cut transit interruptions between Europe and Central Asia.',
-    keyFinding: 'Sub-85ms roundtrip latency achieved between London and our US Hub corridors',
-    relevance: 'Confirms the strategic geographic thesis behind MIHORA’s London–US Hub dual command hubs.',
+    keyFinding: 'Sub-85ms roundtrip latency achieved between our US Command Hub corridors',
+    relevance: 'Confirms the strategic geographic thesis behind MIHORA’s US Command Hub US command hubs.',
     url: 'https://subtelforum.com'
   }
 ];
@@ -91,7 +91,7 @@ app.get('/api/insights/news', async (req, res) => {
         message: 'Serving verified sovereign engineering intelligence cache. To enable real-time live Google Search queries, ensure GEMINI_API_KEY is configured in Settings.',
         dispatches: FALLBACK_DISPATCHES,
         groundingSources: [
-          { title: 'European Union Agency for Cybersecurity (ENISA)', uri: 'https://www.enisa.europa.eu' },
+          { title: 'international Union Agency for Cybersecurity (ENISA)', uri: 'https://www.enisa.europa.eu' },
           { title: 'Open Compute Project (OCP)', uri: 'https://www.opencompute.org' },
           { title: 'IEEE Photonics Society', uri: 'https://www.photonicssociety.org' }
         ]
@@ -187,7 +187,7 @@ Output ONLY a valid JSON array of objects.`;
       errorNotice: err.message,
       dispatches: FALLBACK_DISPATCHES,
       groundingSources: [
-        { title: 'European Cyber Sovereignty Advisory', uri: 'https://www.enisa.europa.eu' },
+        { title: 'international Cyber Sovereignty Advisory', uri: 'https://www.enisa.europa.eu' },
         { title: 'DatacenterDynamics', uri: 'https://www.datacenterdynamics.com' }
       ]
     });

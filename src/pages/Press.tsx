@@ -10,7 +10,7 @@ const OFFICIAL_CITATIONS = [
   {
     id: 'entity-bio',
     title: 'Standard Corporate Boilerplate (For Directories & Press)',
-    text: 'MIHORA.TECH (MIHORA.TECH (PRIVATE) LIMITED) is an international sovereign systems engineering and physical datacenter infrastructure firm co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). Operating synchronized command hubs in London (128 City Road, EC2A 4NE) and our US Hub, MIHORA delivers full-lifecycle Go/TypeScript software platforms, OS2 optical fiber construction, industrial SCADA automation, and 24/7 SRE operations.',
+    text: 'MIHORA.TECH (MIHORA.TECH (PRIVATE) LIMITED) is an international sovereign systems engineering and physical datacenter infrastructure firm co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). Operating synchronized command hubs at our US Command Hub (the US Command Hub, ) and our US Hub, MIHORA delivers full-lifecycle Go/TypeScript software platforms, OS2 optical fiber construction, industrial SCADA automation, and 24/7 SRE operations.',
   },
   {
     id: 'optical-bibtex',
@@ -65,8 +65,8 @@ export default function Press() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-outline/25 shadow-lg">
                 <img
-                  src={VISUAL_ASSETS.londonCommandStudio}
-                  alt="MIHORA.TECH London City Road Engineering Headquarters"
+                  src={VISUAL_ASSETS.commandStudio}
+                  alt="MIHORA.TECH US Command Hub Engineering Headquarters"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
@@ -95,7 +95,7 @@ export default function Press() {
                   { k: 'Canonical Domain', v: 'https://mihora.tech' },
                   { k: 'Co-Founder & Principal Architect', v: 'M. Matti ul Hasnain' },
                   { k: 'Co-Founder & Operations Director', v: 'Omema Iqbal' },
-                  { k: 'London Hub (UK)', v: '128 City Road, London EC2A 4NE' },
+                  { k: 'US Command Hub', v: 'United States' },
                   { k: 'US Hub', v: 'Systems Architecture & Optical Labs' },
                   { k: 'Press & Executive Contact', v: 'hr@mihora.tech' },
                 ].map((row) => (

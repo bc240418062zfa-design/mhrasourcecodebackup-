@@ -52,7 +52,7 @@ const TIER_DOWNTIME_TABLE = [
   {
     tier: 'MIHORA Sovereign Quorum / 99.999%',
     annualDowntime: '<= 5 minutes 15 seconds',
-    powerPath: '2(N+1) Dual-Hub + Active BGP/Optical',
+    powerPath: '2(N+1) US Command Hub + Active BGP/Optical',
     suitability: 'Interbank RTGS, national grids & 24/7 SaaS',
   },
 ];
@@ -80,7 +80,7 @@ export default function Resources() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in London and our US Hub—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
+                  Direct engineering references published by MIHORA.TECH R&amp;D Labs in our US Command Hub—spanning TIA-568 optical budgets, SLA downtime mathematics, whitepapers, and interactive sizing tools.
                 </p>
               </Reveal>
             </div>

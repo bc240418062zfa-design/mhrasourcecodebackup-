@@ -39,7 +39,7 @@ export default function ServiceDetail() {
       provider: {
         '@id': 'https://mihora.tech/#organization',
       },
-      areaServed: ['United Kingdom', 'Europe', 'Middle East', 'Global'],
+      areaServed: ['United States', 'Europe', 'Middle East', 'Global'],
       serviceType: service.shortTitle,
       url: `https://mihora.tech/services/${service.slug}/`,
     },

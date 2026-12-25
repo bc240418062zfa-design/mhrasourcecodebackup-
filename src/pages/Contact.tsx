@@ -73,7 +73,7 @@ export default function Contact() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Shield size={14} />
-                  <span>Dual-Hub Architectural Dispatch</span>
+                  <span>US Command Hub Architectural Dispatch</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
@@ -83,7 +83,7 @@ export default function Contact() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our dual-hub London &amp; US Hub engineering leads for mission-critical systems deployment.
+                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our US Command Hub US Command Hub engineering leads for mission-critical systems deployment.
                 </p>
               </Reveal>
             </div>
@@ -114,14 +114,14 @@ export default function Contact() {
               <SpotlightSurface className="surface-card rounded-2xl overflow-hidden">
                 <div className="relative h-28 w-full overflow-hidden border-b border-outline/15">
                   <img
-                    src={VISUAL_ASSETS.londonCommandStudio}
-                    alt="MIHORA.TECH London City Road EMEA headquarters"
+                    src={VISUAL_ASSETS.commandStudio}
+                    alt="MIHORA.TECH US Command Hub global headquarters"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                     <span className="absolute bottom-2 left-5 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                      UK-LON-01 &middot; EMEA Headquarters
+                      US-EAST-01 &middot; US Command Headquarters
                     </span>
                   </div>
                 </div>
@@ -129,16 +129,16 @@ export default function Contact() {
                   <MapPin className="text-primary mt-0.5 shrink-0" size={22} />
                   <div className="space-y-1">
                     <div className="font-mono text-[11px] text-primary uppercase tracking-wider font-semibold">
-                      EMEA Headquarters · UTC+0
+                      US Command Headquarters · US Eastern Time
                     </div>
                     <h2 className="font-headline text-base text-on-surface font-bold">
-                      United Kingdom Hub (London)
+                      United States Command Hub
                     </h2>
                     <p className="text-sm text-on-surface-variant">
-                      128 City Road, London EC2A 4NE — Strategic Delivery, Enterprise Architecture &amp; EMEA Operations
+                      the US Command Hub — Strategic Delivery, Enterprise Architecture &amp; global Operations
                     </p>
                     <p className="font-mono text-[11px] text-on-surface-variant pt-0.5 tabular-nums">
-                      51.5074° N · 0.1278° W
+                      United States
                     </p>
                   </div>
                 </div>
@@ -182,7 +182,7 @@ export default function Contact() {
                 <div className="space-y-1">
                   <h2 className="font-headline text-base text-on-surface font-bold">Global Field Deployments</h2>
                   <p className="text-sm text-on-surface-variant">
-                    Active field engineering teams operating across the UK, EMEA, APAC, and North America.
+                    Active field engineering teams operating across the APAC, North America, and global corridors.
                   </p>
                 </div>
               </SpotlightSurface>
