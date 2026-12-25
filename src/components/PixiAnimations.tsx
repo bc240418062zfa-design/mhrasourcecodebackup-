@@ -4,8 +4,8 @@ import { useLocation } from 'react-router-dom';
 /**
  * Wave 4 — PixiJS layer (additive on Motion Wave 1 + GSAP Wave 2 + Anime Wave 3).
  *
- * A decorative telemetry canvas mounted inside the home hero only
- * ([data-gsap-hero]), behind the z-10 content, pointer-events: none, so it can
+ * A decorative telemetry canvas mounted inside the home hero and every
+ * dark (obsidian) page hero, behind the z-10 content, pointer-events: none, so it can
  * never block text or CTAs. Markup/content is untouched: with no JS, no WebGL,
  * or prefers-reduced-motion, a static CSS gradient fallback stays visible.
  *
@@ -55,7 +55,10 @@ export default function PixiLayer() {
     let retryTimer = 0;
 
     const start = async () => {
-      const hero = document.querySelector<HTMLElement>('[data-gsap-hero]');
+      const main = document.getElementById('main-content');
+      const hero = document.querySelector<HTMLElement>('[data-gsap-hero]')
+        || main?.querySelector<HTMLElement>('section.obsidian-band');
+      const isHomeHero = !!hero?.hasAttribute('data-gsap-hero');
       if (!hero || disposed) return;
       if (hero.querySelector('[data-pixi-layer]')) return;
 
@@ -69,6 +72,16 @@ export default function PixiLayer() {
         'background:radial-gradient(720px 420px at 82% 18%, rgba(245,158,11,.14), transparent 62%),' +
           'radial-gradient(640px 460px at 12% 82%, rgba(37,99,235,.16), transparent 64%)',
       ].join(';');
+      if (!isHomeHero) {
+        hero.style.position = 'relative';
+        hero.style.overflow = 'hidden';
+        Array.from(hero.children).forEach((c) => {
+          const el = c as HTMLElement;
+          if (!el.style.position) el.style.position = 'relative';
+          el.style.zIndex = '2';
+        });
+      }
+      hero.dataset.pixiHero = isHomeHero ? 'home' : 'page';
       hero.prepend(host);
 
       const probe = document.createElement('canvas');
@@ -237,7 +250,7 @@ export default function PixiLayer() {
       });
       const labels = nodeDefs.map((d) => {
         const t = new Text({ text: d.label, style: labelStyle });
-        t.alpha = 0.5;
+        t.alpha = isHomeHero ? 0.5 : 0.2;
         hudLayer.addChild(t);
         return t;
       });
@@ -262,7 +275,7 @@ export default function PixiLayer() {
       app.stage.addChild(mask);
 
       /* ---- particles ---- */
-      const particleCount = mobile() ? 36 : 72;
+      const particleCount = isHomeHero ? (mobile() ? 36 : 72) : (mobile() ? 20 : 40);
       const particles = new ParticleContainer({
         texture: dotTexture,
         dynamicProperties: { position: true, rotation: true, color: true },
@@ -310,7 +323,7 @@ export default function PixiLayer() {
           fontSize: 8.5, letterSpacing: 1.6, fill: 0xbfdbfe,
         }),
       });
-      hudText.alpha = 0.8;
+      hudText.alpha = isHomeHero ? 0.8 : 0.35;
       hudLayer.addChild(hudText);
       hudLayer.filters = [new NoiseFilter({ noise: 0.05, seed: 7 })];
       hudLayer.filterArea = new Rectangle(0, 0, W(), 64);
@@ -452,7 +465,7 @@ export default function PixiLayer() {
           if (p.x < -12) p.x = W() + 12;
           if (p.x > W() + 12) p.x = -12;
         }
-        hudText.alpha = 0.55 + Math.abs(Math.sin(elapsed * 1.1)) * 0.35;
+        hudText.alpha = (isHomeHero ? 0.55 : 0.25) + Math.abs(Math.sin(elapsed * 1.1)) * (isHomeHero ? 0.35 : 0.15);
 
         fpsFrames++;
         const nowMs = performance.now();
@@ -475,7 +488,18 @@ export default function PixiLayer() {
       };
     };
 
-    retryTimer = window.setTimeout(() => { void start(); }, 60);
+    // Lazy routes may mount the hero after this effect runs: retry briefly.
+    let attempts = 0;
+    const tryStart = () => {
+      if (disposed) return;
+      const main = document.getElementById('main-content');
+      const hasHero = document.querySelector('[data-gsap-hero]')
+        || main?.querySelector('section.obsidian-band');
+      if (hasHero || attempts >= 20) { void start(); return; }
+      attempts += 1;
+      retryTimer = window.setTimeout(tryStart, 150);
+    };
+    retryTimer = window.setTimeout(tryStart, 60);
     return () => {
       disposed = true;
       window.clearTimeout(retryTimer);

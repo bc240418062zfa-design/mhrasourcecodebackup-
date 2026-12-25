@@ -194,6 +194,61 @@ export default function GsapLayer() {
               }
             }
 
+
+            /* ---------- All-pages hero + lists (non-home routes) ---------- */
+            const pageHero = !hero
+              ? (q('section')[0] as HTMLElement | undefined)
+              : undefined;
+            if (pageHero) {
+              pageHero.dataset.gsapPageHero = 'true';
+              const tl = gsap.timeline({ defaults: { ease: 'mihora-out' } });
+              const crumbs = pageHero.querySelector('nav');
+              if (crumbs) tl.from(crumbs, { y: -14, autoAlpha: 0, duration: 0.55, clearProps: 'all' }, 0);
+              const h1 = pageHero.querySelector('h1');
+              if (h1 && h1.children.length === 0) {
+                const split = new SplitText(h1, { type: 'words', wordsClass: 'gsap-word', aria: 'auto' });
+                splits.push(split);
+                tl.from(split.words, {
+                  yPercent: 60, rotate: 1.2, autoAlpha: 0,
+                  transformOrigin: '0% 100%', duration: 0.55,
+                  stagger: { amount: 0.25, from: 'start' }, ease: 'power4.out',
+                  clearProps: 'all',
+                }, 0.05);
+              } else if (h1) {
+                tl.from(h1, { y: 26, autoAlpha: 0, duration: 0.6, clearProps: 'all' }, 0.05);
+              }
+              const lead = pageHero.querySelector('p');
+              if (lead) tl.from(lead, { y: 18, autoAlpha: 0, duration: 0.55, clearProps: 'all' }, 0.2);
+              const heroCtas = gsap.utils.toArray<HTMLElement>(pageHero.querySelectorAll('a, button')).slice(0, 6);
+              if (heroCtas.length) tl.from(heroCtas, {
+                y: 18, autoAlpha: 0, scale: 0.97, duration: 0.6,
+                stagger: { each: 0.07, from: 'start' }, ease: 'power3.out', clearProps: 'all',
+              }, 0.42);
+              const heroMedia = pageHero.querySelector('img')?.parentElement;
+              if (heroMedia) tl.fromTo(heroMedia,
+                { clipPath: 'inset(0 0 100% 0 round 16px)', scale: 1.03 },
+                { clipPath: 'inset(0 0 0% 0 round 16px)', scale: 1, duration: 1, ease: 'expo.out', clearProps: 'clipPath,transform' },
+                0.2);
+              // Scrubbed hero content drift + background mesh on every dark hero
+              gsap.to(pageHero, {
+                '--gsap-mesh-x': '70%', '--gsap-mesh-y': '20%', ease: 'none',
+                scrollTrigger: { trigger: pageHero, start: 'top top', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true },
+              });
+              gsap.delayedCall(1.5, () => gsap.set(pageHero.querySelectorAll('h1,p,a,button,nav'), { clearProps: 'opacity,visibility,transform,filter' }));
+            }
+            // List items everywhere: batch stagger, safety clear
+            const listItems = gsap.utils.toArray<HTMLElement>(q('section li')).filter((li) => !li.closest('nav'));
+            if (listItems.length) {
+              const below = listItems.filter((li) => li.getBoundingClientRect().top >= window.innerHeight * 0.94);
+              gsap.set(below, { x: -16, autoAlpha: 0.2 });
+              ScrollTrigger.batch(below, {
+                start: 'top 94%', once: true,
+                onEnter: (b) => gsap.to(b, { x: 0, autoAlpha: 1, duration: 0.6, stagger: { amount: 0.35, from: 'start' }, ease: 'power3.out', clearProps: 'all', overwrite: true }),
+                onEnterBack: (b) => gsap.to(b, { x: 0, autoAlpha: 1, duration: 0.5, clearProps: 'all', overwrite: true }),
+              });
+              gsap.delayedCall(3.4, () => gsap.set(listItems, { clearProps: 'opacity,visibility,transform' }));
+            }
+
             /* ---------- Section headings: SplitText words on scroll ---------- */
             gsap.utils.toArray<HTMLElement>(q('section h2')).forEach((h2) => {
               if (h2.closest('[data-gsap-hero]')) return;
@@ -228,7 +283,7 @@ export default function GsapLayer() {
 
             /* ---------- Batch reveal for cards / rows ---------- */
             const cards = gsap.utils.toArray<HTMLElement>(
-              q('[data-gsap-card], section article'),
+              q('[data-gsap-card], section article, section .luxury-bezel'),
             );
             if (cards.length) {
               const belowFold = cards.filter(

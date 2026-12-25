@@ -187,6 +187,64 @@ export default function AnimeLayer() {
         }
       });
 
+
+      /* ---- 5b. All-pages: forms, details, code, quotes, tabs ---- */
+      const fields = Array.from(main.querySelectorAll<HTMLElement>('section input, section select, section textarea'));
+      if (fields.length) {
+        const anim = animate(fields, {
+          y: [16, 0], opacity: [0, 1], delay: stagger(55, { from: 'first' }),
+          duration: 560, ease: 'outQuint', autoplay: false,
+          onComplete: () => fields.forEach((f) => { f.style.opacity = '1'; }),
+        });
+        const obs = onScroll({ target: fields[0], enter: 'bottom-=40 top', onEnter: () => anim.play() });
+        cleanups.push(() => { obs.revert(); anim.revert(); });
+        fields.forEach((f) => {
+          const onFocus = () => animate(f, { scale: [1, 1.012], duration: 320, ease: spring({ stiffness: 260, damping: 20 }) });
+          const onBlur = () => animate(f, { scale: 1, duration: 260, ease: 'outCubic' });
+          f.addEventListener('focus', onFocus); f.addEventListener('blur', onBlur);
+          cleanups.push(() => { f.removeEventListener('focus', onFocus); f.removeEventListener('blur', onBlur); });
+        });
+      }
+      const labels = Array.from(main.querySelectorAll<HTMLElement>('section label'));
+      if (labels.length) {
+        const anim = animate(labels, {
+          x: [-12, 0], opacity: [0, 1], delay: stagger(45, { from: 'first' }),
+          duration: 500, ease: 'outCubic', autoplay: false,
+          onComplete: () => labels.forEach((l) => { l.style.opacity = '1'; }),
+        });
+        const obs = onScroll({ target: labels[0], enter: 'bottom-=40 top', onEnter: () => anim.play() });
+        cleanups.push(() => { obs.revert(); anim.revert(); });
+      }
+      main.querySelectorAll('section details').forEach((d) => {
+        const summary = d.querySelector('summary');
+        if (!summary) return;
+        const onToggle = () => {
+          if ((d as HTMLDetailsElement).open) {
+            const body = Array.from(d.children).filter((c) => c !== summary);
+            if (body.length) animate(body, { y: [-8, 0], opacity: [0, 1], duration: 420, ease: 'outQuint' });
+            animate(summary, { x: [0, 4, 0], duration: 380, ease: 'outBack' });
+          }
+        };
+        d.addEventListener('toggle', onToggle);
+        cleanups.push(() => d.removeEventListener('toggle', onToggle));
+      });
+      const codeBlocks = Array.from(main.querySelectorAll<HTMLElement>('section pre, section blockquote'));
+      codeBlocks.slice(0, 12).forEach((el) => {
+        const anim = animate(el, {
+          clipPath: ['inset(0 100% 0 0)', 'inset(0 0% 0 0)'], opacity: [0.35, 1],
+          duration: 850, ease: 'inOutQuart', autoplay: false,
+          onComplete: () => { el.style.clipPath = ''; el.style.opacity = '1'; },
+        });
+        const obs = onScroll({ target: el, enter: 'bottom-=60 top', onEnter: () => anim.play() });
+        cleanups.push(() => { obs.revert(); anim.revert(); });
+      });
+      const tabs = Array.from(main.querySelectorAll<HTMLElement>('section [role="tab"], section [aria-pressed]'));
+      tabs.forEach((t) => {
+        const onClick = () => animate(t, { scale: [0.96, 1.03, 1], duration: 420, ease: 'outBack' });
+        t.addEventListener('click', onClick);
+        cleanups.push(() => t.removeEventListener('click', onClick));
+      });
+
       /* ---- 6. Counter + timer + WAAPI + keyframes showcase (ornament) ---- */
       const counterEl = root.querySelector('[data-anime-counter]');
       if (counterEl) {
@@ -297,7 +355,14 @@ export default function AnimeLayer() {
       tl.stretch(tl.duration);
     };
 
-    const t = window.setTimeout(init, 350);
+    // Wait for lazy-route content so page targets exist before init.
+    let t = 0; let attempts = 0;
+    const tryInit = () => {
+      if (disposed) return;
+      if (main.querySelector('section h1') || attempts >= 20) { init(); return; }
+      attempts += 1; t = window.setTimeout(tryInit, 150);
+    };
+    t = window.setTimeout(tryInit, 350);
     return () => {
       disposed = true;
       window.clearTimeout(t);

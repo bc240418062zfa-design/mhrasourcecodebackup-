@@ -10,7 +10,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import clsx from 'clsx';
 import { BrandLogo } from './BrandLogo';
 import { SEOHead } from './SEOHead';
-import { ScrollProgressBar, Pressable } from './MotionPrimitives';
+import { ScrollProgressBar, Pressable, MotionPageLayer } from './MotionPrimitives';
 import GsapLayer from './GsapAnimations';
 import AnimeLayer from './AnimeAnimations';
 import PixiLayer from './PixiAnimations';
@@ -351,6 +351,7 @@ export default function Layout() {
     <div className="flex flex-col w-full min-h-screen bg-surface text-on-surface">
       <SEOHead />
       <ScrollProgressBar />
+      <MotionPageLayer />
       <GsapLayer />
       <AnimeLayer />
       <PixiLayer />
