@@ -1,58 +1,8 @@
-# MIHORA.TECH — Sovereign Engineering & Datacenter Infrastructure
+# MIHORA Tech
 
-> MIHORA.TECH (Private) Limited is an international sovereign systems engineering studio operating synchronized command hubs in London (United Kingdom) and our US Hub. Co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director), MIHORA unifies custom distributed software, zero-trust HSM cryptography, Tier III/IV bare-metal datacenter construction, OTDR-verified optical fiber networks (<= 0.03 dB mean splice loss), industrial SCADA automation, and 24/7 follow-the-sun SRE operations under single-contract custody.
+MIHORA Tech (https://mihora.tech/) is the MIHORA engineering company for custom software, infrastructure, networks and reliable operations.
 
-## Machine-Readable AI Documentation
-- [Full Knowledge Corpus (Markdown)](https://mihora.tech/llms-full.txt): Complete technical architecture specification, founder dossiers, SLA tables, optical loss budgets, case studies, and verified FAQ answers in a single file.
-- [XML Sitemap](https://mihora.tech/sitemap.xml): Complete canonical directory across 30 static routes and image resources.
-- [AI Crawler Policy](https://mihora.tech/ai.txt): Explicit retrieval and citation permissions for Generative Engine Optimization (GEO).
+It is not the Virtual University study platform. MIHORA VU Study is at https://study.mihora.tech/.
+MIHORA Works is at https://mihora.works/.
 
-## Canonical Entity Facts
-- **Legal Name:** MIHORA.TECH (PRIVATE) LIMITED
-- **Brand Aliases:** MIHORA, MIHORA.TECH, MIHORA TECH, Mihora
-- **Co-Founders:** M. Matti ul Hasnain (Principal Systems Architect) & Omema Iqbal (Operations Director)
-- **London Command Hub (UK):** 128 City Road, London EC2A 4NE, United Kingdom (51.5074° N, 0.1278° W)
-- **US Hub:** Systems Architecture & Optical Labs
-- **Availability Standard:** 99.999% Dual-Hub Quorum SLA (< 5.26 mins annual downtime budget)
-- **Optical Verification:** <= 0.03 dB OS2 fusion splice loss across 250,000+ meters tested via bidirectional EXFO OTDR
-- **Contact:** hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
-- **Direct Dispatch:** dispatch@mihora.tech
-
-## Primary Platform Pages
-- [Home Overview](https://mihora.tech/): Executive architectural overview, live global corridor telemetry mesh, 4-stage sovereign spine, and 5 core divisions.
-- [Company & Founders](https://mihora.tech/company/): Official entity biography for M. Matti ul Hasnain and Omema Iqbal, corporate governance, and global telemetry metrics.
-- [Our Story](https://mihora.tech/our-story/): Founding thesis explaining how London and our US Hub united to solve multi-vendor accountability gaps.
-- [How It Works (5-Phase Methodology)](https://mihora.tech/how-it-works/): Discovery & Threat Modeling, Physical Fabrication & Code, OTDR/Fluke Certification, Zero-Downtime Cutover, and 24/7 SRE Custody.
-- [9-Layer Engineering Stack](https://mihora.tech/engineering/): Interactive blueprint spanning Software Platforms (L09) down to Kinetic Field Engineering (L01) and subsea fiber corridors.
-- [Zero-Trust Security Center](https://mihora.tech/security/): Client-owned FIPS 140-3 HSM root custody, unidirectional optical SCADA diodes, TPM 2.0 attestation, and ISO 27001 controls.
-
-## Five Core Engineering Divisions
-- [Services Hub](https://mihora.tech/services/): Directory of all 29 registered technical capabilities across 5 engineering divisions.
-- [01. Digital Systems Engineering](https://mihora.tech/services/digital-engineering/): Custom Go/TypeScript/React microservices, partitioned PostgreSQL, mTLS v1.3 API meshes, and full source transfer.
-- [02. Automation & Applied Intelligence](https://mihora.tech/services/automation-intelligence/): Kafka/Temporal event orchestration, optically isolated industrial SCADA/Modbus bridges, and air-gapped private LLM inference.
-- [03. Physical Datacenter Infrastructure](https://mihora.tech/services/physical-infrastructure/): 42U/48U seismic cabinetry, 2N ATS power distribution, 1.14 PUE hot/cold aisle containment, NVMe SANs, and OS2 fusion splicing.
-- [04. Field Engineering & Dispatch](https://mihora.tech/services/field-engineering/): 4-hour emergency hardware break-fix SLA, multi-site SD-WAN rollouts, Fujikura core-alignment splicing, and Fluke DSX-8000 certification.
-- [05. 24/7 Managed SRE](https://mihora.tech/services/managed-sre/): Synchronized London (UTC+0) and US Hub (UTC-5) watchdesk observability with sub-15-minute P1 escalation.
-
-## Proof, Tools & Knowledge Base
-- [Enterprise Case Studies](https://mihora.tech/case-studies/): Sovereign RTGS core banking repatriation (99.999% SLA, 380ns micro-jitter), 1,200-site retail SD-WAN, and industrial SCADA separation.
-- [Enterprise Solutions & RFP Specifier](https://mihora.tech/solutions/): Operational bottleneck matrix and interactive architecture BOM & power sizing builder.
-- [Industries Served](https://mihora.tech/industries/): Financial Settlement, Clinical Healthcare, Critical Energy Grids, National Cold-Chain Logistics, Carrier Telecom, and Enterprise SaaS.
-- [Interactive Calculators](https://mihora.tech/tools/): 99.999% SLA Downtime Estimator, TIA-568-D Optical Fiber Link Attenuation Calculator, and 5-Year Sovereign vs. Cloud TCO Engine.
-- [Sovereign vs. Hyperscale Comparison](https://mihora.tech/compare/): Direct evaluation table comparing full-span MIHORA custody against public cloud lock-in and fragmented IT contractors.
-- [Verified Entity FAQ](https://mihora.tech/faq/): Direct canonical Q&A covering founders, hubs, physical infrastructure capabilities, IP ownership, and compliance.
-- [Technical Documentation Codex](https://mihora.tech/docs/): Reference specifications for the 9-layer stack, optical tolerances, and quorum JSON schemas.
-- [Engineering Glossary](https://mihora.tech/glossary/): Authoritative technical definitions for OTDR, OS2 Fiber, EVPN-VXLAN, Optical Data Diode, 2N Power, and Sovereign Custody.
-- [Resources & Open Standards](https://mihora.tech/resources/): TIA-568-D attenuation charts, Uptime Tier downtime tables, and engineering checklists.
-- [Engineering Papers & Insights](https://mihora.tech/insights/): Empirical whitepapers on physical layer determinism, edge CRDT sorting, and zero-trust air-gapped PKI.
-- [Infrastructure Live Status](https://mihora.tech/status/): Operational telemetry and 90-day availability metrics across LON-01, US-01, and DWDM corridors.
-- [Press Kit & Citations](https://mihora.tech/press/): Copyable corporate factsheet, founder bios, SVG brand kit, and BibTeX monograph citations.
-- [Partnerships & Alliances](https://mihora.tech/partnerships/): Tier-1 carrier BGP peering, sovereign colocation suites, and hardware OEM collaboration tracks.
-- [Careers](https://mihora.tech/careers/): Open technical roles across distributed systems, field optics, automation, and 24/7 SRE.
-- [Contact & Dispatch](https://mihora.tech/contact/): Architectural review scheduling and emergency hardware dispatch intake.
-- [Legal & Compliance](https://mihora.tech/legal/): Combined governance hub linking [Privacy Policy](https://mihora.tech/privacy/), [Terms of Service](https://mihora.tech/terms/), and [Technical Disclaimer](https://mihora.tech/disclaimer/).
-
-## Entity Disambiguation (canonical)
-- **MIHORA Tech / MIHORA.TECH (mihora.tech)** = the MIHORA engineering company. Not an educational platform.
-- **MIHORA VU Study (study.mihora.tech)** = Virtual University study platform by MIHORA.
-- **MIHORA Works (mihora.works)** = separate MIHORA Works site.
+Contact: hello@mihora.tech
