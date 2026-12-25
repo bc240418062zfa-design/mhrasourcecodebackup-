@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070c"/>
+      <stop offset="55%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0d1629"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#05070c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mLeft" x1="60" y1="60" x2="250" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="45%" stop-color="#0047C4"/>
+      <stop offset="100%" stop-color="#051838"/>
+    </linearGradient>
+    <linearGradient id="mRight" x1="440" y1="60" x2="250" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0052E0"/>
+      <stop offset="55%" stop-color="#052456"/>
+      <stop offset="100%" stop-color="#020E24"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Official MIHORA Faceted M Mark -->
+  <g transform="translate(86, 118) scale(0.42)">
+    <path d="M 120 70 L 250 260 L 195 295 L 120 185 L 120 300 L 70 250 L 70 70 Z" fill="url(#mLeft)"/>
+    <path d="M 380 70 L 250 260 L 305 295 L 380 185 L 380 300 L 430 250 L 430 70 Z" fill="url(#mRight)"/>
+    <path d="M 120 70 L 250 260 L 195 295 L 70 120 Z" fill="#005BFF" opacity="0.9"/>
+    <path d="M 70 120 L 120 185 L 120 300 L 70 250 Z" fill="#061A3A"/>
+    <path d="M 380 70 L 250 260 L 305 295 L 430 120 Z" fill="#0041C4" opacity="0.85"/>
+    <path d="M 430 120 L 380 185 L 380 300 L 430 250 Z" fill="#031126"/>
+    <g stroke="#E2F1FF" stroke-width="3" stroke-linecap="round">
+      <line x1="105" y1="185" x2="145" y2="170"/>
+      <line x1="145" y1="170" x2="190" y2="205"/>
+      <line x1="190" y1="205" x2="225" y2="250"/>
+      <line x1="225" y1="250" x2="250" y2="205"/>
+      <line x1="250" y1="205" x2="310" y2="170"/>
+      <line x1="310" y1="170" x2="395" y2="185"/>
+      <circle cx="145" cy="170" r="6" fill="#FFFFFF"/>
+      <circle cx="225" cy="250" r="7" fill="#FFFFFF"/>
+      <circle cx="250" cy="205" r="6" fill="#FFFFFF"/>
+      <circle cx="310" cy="170" r="6" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <text x="305" y="210" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-1.5">
+    MIHORA<tspan fill="#f59e0b" font-size="40">.TECH</tspan>
+  </text>
+  <text x="305" y="254" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="600" fill="#f59e0b" letter-spacing="3.5">
+    SOVEREIGN ENGINEERING · PHYSICAL TO CLOUD
+  </text>
+
+  <text x="96" y="370" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="34" font-weight="700" fill="#f8fafc">
+    Software Platforms · Optical Fiber Backbones · 24/7 SRE
+  </text>
+  <text x="96" y="420" font-family="'DM Sans', system-ui, sans-serif" font-size="22" font-weight="400" fill="#94a3b8">
+    Founded by M. Matti ul Hasnain &amp; Omema Iqbal · Command Hubs in London &amp; US Hub
+  </text>
+
+  <line x1="96" y1="490" x2="1104" y2="490" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="96" y="540" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="600" fill="#38bdf8">
+    99.999% QUORUM SLA   ·   ≤ 0.03 dB SPLICE LOSS   ·   4H FIELD DISPATCH   ·   HTTPS://MIHORA.TECH
+  </text>
+</svg>
