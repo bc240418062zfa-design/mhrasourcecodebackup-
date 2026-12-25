@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import {
   animate,
   motion,
@@ -508,4 +509,61 @@ export const Pressable: React.FC<PressableProps> = ({ children, className = '' }
       {children}
     </motion.span>
   );
+};
+
+
+/* All-pages Motion layer: spring hover/tap/focus on in-page controls and
+   divider draw-ins on every route. Scoped to #main-content, skips GSAP
+   magnetic primary CTAs; reduced-motion is a full no-op. */
+export const MotionPageLayer: React.FC = () => {
+  const { pathname } = useLocation();
+  const reduce = useReducedMotion();
+  useEffect(() => {
+    if (reduce) return;
+    const main = document.getElementById('main-content');
+    if (!main) return;
+    const cleanups: Array<() => void> = [];
+    let attempts = 0;
+    const run = () => {
+      if (!main.querySelector('section h1') && attempts < 20) {
+        attempts += 1; timer = window.setTimeout(run, 150); return;
+      }
+      const controls = Array.from(
+        main.querySelectorAll<HTMLElement>('section a, section button'),
+      ).filter((el) => !el.classList.contains('btn-primary-gradient')).slice(0, 160);
+      controls.forEach((el) => {
+        const enter = () => { animate(el, { y: -2, scale: 1.015 }, { type: 'spring', stiffness: 380, damping: 24 }); };
+        const leave = () => { animate(el, { y: 0, scale: 1 }, { type: 'spring', stiffness: 320, damping: 26 }); };
+        const down = () => { animate(el, { scale: 0.97 }, { duration: 0.12 }); };
+        const up = () => { animate(el, { scale: 1.015 }, { type: 'spring', stiffness: 420, damping: 18 }); };
+        el.addEventListener('pointerenter', enter);
+        el.addEventListener('pointerleave', leave);
+        el.addEventListener('pointerdown', down);
+        el.addEventListener('pointerup', up);
+        cleanups.push(() => {
+          el.removeEventListener('pointerenter', enter);
+          el.removeEventListener('pointerleave', leave);
+          el.removeEventListener('pointerdown', down);
+          el.removeEventListener('pointerup', up);
+          el.style.transform = '';
+        });
+      });
+      const dividers = Array.from(main.querySelectorAll<HTMLElement>('section hr'));
+      if (dividers.length && 'IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              animate(e.target as HTMLElement, { scaleX: [0, 1], opacity: [0.2, 1] }, { duration: 0.9, ease: [0.16, 1, 0.3, 1] });
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        dividers.forEach((d) => { d.style.transformOrigin = '0% 50%'; io.observe(d); });
+        cleanups.push(() => io.disconnect());
+      }
+    };
+    let timer = window.setTimeout(run, 140);
+    return () => { window.clearTimeout(timer); cleanups.forEach((fn) => fn()); };
+  }, [pathname, reduce]);
+  return null;
 };
