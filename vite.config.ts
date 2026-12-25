@@ -19,6 +19,9 @@ export default defineConfig(() => {
         output: {
           manualChunks(id) {
             if (id.includes('node_modules')) {
+              if (id.includes('pixi.js') || id.includes('@pixi')) {
+                return 'vendor-pixi';
+              }
               if (id.includes('react') || id.includes('react-dom') || id.includes('react-router-dom') || id.includes('motion')) {
                 return 'vendor-framework';
               }

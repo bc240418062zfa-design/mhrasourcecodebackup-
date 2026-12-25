@@ -13,6 +13,7 @@ import { SEOHead } from './SEOHead';
 import { ScrollProgressBar, Pressable } from './MotionPrimitives';
 import GsapLayer from './GsapAnimations';
 import AnimeLayer from './AnimeAnimations';
+import PixiLayer from './PixiAnimations';
 import { queryAIEngine, type AIResponse } from './AIEngine';
 import { FOOTER_CONTACT_EMAILS } from '../config/contact';
 
@@ -352,6 +353,7 @@ export default function Layout() {
       <ScrollProgressBar />
       <GsapLayer />
       <AnimeLayer />
+      <PixiLayer />
 
       {/* WCAG Accessibility Skip Link */}
       <a
