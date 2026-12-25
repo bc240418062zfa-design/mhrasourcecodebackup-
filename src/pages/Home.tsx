@@ -33,6 +33,7 @@ import {
   MagneticWrapper,
   InfiniteMarquee,
   Tilt3DFrame,
+  Pressable,
 } from '../components/MotionPrimitives';
 
 interface NodeInfo {
@@ -408,14 +409,16 @@ export default function Home() {
                     </Link>
                   </MagneticWrapper>
 
-                  <Link
-                    to="/engineering/"
-                    onClick={() => playUiChime('click')}
-                    className="inline-flex items-center gap-2 px-6 py-3.5 bg-white/[0.06] hover:bg-white/[0.12] border border-white/20 text-white font-semibold rounded-xl text-sm backdrop-blur-md transition-all cursor-pointer"
-                  >
-                    <span>Explore 9-Layer Stack</span>
-                    <ArrowUpRight size={15} className="text-amber-400" />
-                  </Link>
+                  <Pressable>
+                    <Link
+                      to="/engineering/"
+                      onClick={() => playUiChime('click')}
+                      className="inline-flex items-center gap-2 px-6 py-3.5 bg-white/[0.06] hover:bg-white/[0.12] border border-white/20 text-white font-semibold rounded-xl text-sm backdrop-blur-md transition-colors cursor-pointer"
+                    >
+                      <span>Explore 9-Layer Stack</span>
+                      <ArrowUpRight size={15} className="text-amber-400" />
+                    </Link>
+                  </Pressable>
                 </div>
               </Reveal>
             </div>
@@ -426,7 +429,10 @@ export default function Home() {
                 <Tilt3DFrame maxTilt={3.5}>
                   <div className="luxury-bezel rounded-2xl overflow-hidden bg-[#080d18]">
                     <div className="relative aspect-[16/10] w-full overflow-hidden">
-                      <img
+                      <motion.img
+                        initial={{ scale: 1.12 }}
+                        animate={{ scale: 1 }}
+                        transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
                         src={VISUAL_ASSETS.heroDatacenterHall}
                         alt="MIHORA.TECH sovereign enterprise server hall and optical fiber rack infrastructure"
                         className="w-full h-full object-cover brightness-110 contrast-105"
@@ -497,8 +503,19 @@ export default function Home() {
                   Switch Hub
                 </button>
               </div>
-              <div className="font-headline text-base sm:text-lg font-extrabold text-white">
-                {activeHubView === 'LON' ? 'UK-LON-01 · London' : 'US-01 · US Hub'}
+              <div className="font-headline text-base sm:text-lg font-extrabold text-white overflow-hidden">
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.span
+                    key={activeHubView}
+                    initial={{ y: 14, opacity: 0.3 }}
+                    animate={{ y: 0, opacity: 1 }}
+                    exit={{ y: -14, opacity: 0.3 }}
+                    transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+                    className="block"
+                  >
+                    {activeHubView === 'LON' ? 'UK-LON-01 · London' : 'US-01 · US Hub'}
+                  </motion.span>
+                </AnimatePresence>
               </div>
               <div className="font-mono text-xs text-slate-400">
                 Corridor RTT: <span className="text-white font-bold tabular-nums">{corridorRtt} ms</span>

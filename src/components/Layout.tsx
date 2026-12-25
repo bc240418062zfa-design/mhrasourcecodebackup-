@@ -10,7 +10,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import clsx from 'clsx';
 import { BrandLogo } from './BrandLogo';
 import { SEOHead } from './SEOHead';
-import { ScrollProgressBar } from './MotionPrimitives';
+import { ScrollProgressBar, Pressable } from './MotionPrimitives';
 import { queryAIEngine, type AIResponse } from './AIEngine';
 import { FOOTER_CONTACT_EMAILS } from '../config/contact';
 
@@ -358,9 +358,12 @@ export default function Layout() {
       </a>
 
       {/* Header + Desktop Mega Menu */}
-      <header
+      <motion.header
         ref={navContainerRef}
         onMouseLeave={handleNavLeave}
+        initial={{ y: -72 }}
+        animate={{ y: 0 }}
+        transition={{ type: 'spring', stiffness: 210, damping: 28 }}
         className="fixed top-0 left-0 w-full z-50 bg-surface/92 backdrop-blur-xl border-b border-outline/20 transition-colors"
       >
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -394,8 +397,11 @@ export default function Layout() {
                     onMouseEnter={() => handleNavEnter(group.id)}
                     className="relative"
                   >
-                    <button
+                    <motion.button
                       type="button"
+                      whileHover={{ y: -1 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{ type: 'spring', stiffness: 420, damping: 24 }}
                       onClick={() => setActiveMegaMenu(open ? null : group.id)}
                       aria-expanded={open}
                       data-active={active || open}
@@ -407,11 +413,21 @@ export default function Layout() {
                       )}
                     >
                       <span>{group.label}</span>
-                      <ChevronDown
-                        size={14}
-                        className={clsx('transition-transform duration-200', open && 'rotate-180')}
-                      />
-                    </button>
+                      <motion.span
+                        animate={{ rotate: open ? 180 : 0 }}
+                        transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+                        className="inline-flex"
+                      >
+                        <ChevronDown size={14} />
+                      </motion.span>
+                      {(active || open) && (
+                        <motion.span
+                          layoutId="nav-active-underline"
+                          transition={{ type: 'spring', stiffness: 480, damping: 34 }}
+                          className="absolute left-3.5 right-3.5 -bottom-0.5 h-0.5 rounded-full bg-primary"
+                        />
+                      )}
+                    </motion.button>
                   </div>
                 );
               })}
@@ -419,7 +435,10 @@ export default function Layout() {
 
             {/* Zone 3: Clean Utilities & Primary Conversion CTA */}
             <div className="flex items-center gap-2.5 shrink-0">
-              <button
+              <motion.button
+                whileHover={{ y: -1, scale: 1.03 }}
+                whileTap={{ scale: 0.95 }}
+                transition={{ type: 'spring', stiffness: 420, damping: 24 }}
                 onClick={() => setSearchOpen(true)}
                 className="flex items-center gap-2 px-3 py-1.5 bg-surface-container/75 hover:bg-surface-container border border-outline/25 hover:border-primary/40 text-on-surface-variant hover:text-on-surface rounded-lg transition-all cursor-pointer text-xs whitespace-nowrap"
                 type="button"
@@ -430,63 +449,75 @@ export default function Layout() {
                 <kbd className="hidden md:inline-block px-1.5 py-0.5 bg-surface-container-highest border border-outline/25 text-on-surface-variant rounded font-mono text-[10px]">
                   ⌘K
                 </kbd>
-              </button>
+              </motion.button>
 
               <div
                 role="group"
                 aria-label="Color theme switcher"
                 className="inline-flex items-center p-0.5 rounded-full bg-surface-container border border-outline/30 shrink-0"
               >
-                <button
+                <motion.button
+                  whileTap={{ scale: 0.93 }}
                   id="theme-toggle-light-btn"
                   type="button"
                   onClick={() => applyTheme('light')}
                   aria-pressed={theme === 'light'}
                   aria-label="Activate Light theme"
                   className={clsx(
-                    'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer whitespace-nowrap',
+                    'relative inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold transition-colors duration-200 cursor-pointer whitespace-nowrap',
                     theme === 'light'
                       ? 'bg-surface-container-lowest text-primary shadow-sm'
                       : 'text-on-surface-variant hover:text-on-surface'
                   )}
                 >
-                  <Sun size={13} className="shrink-0" />
-                  <span className="hidden xl:inline">Light</span>
-                </button>
-                <button
+                  {theme === 'light' && (
+                    <motion.span layoutId="theme-pill" transition={{ type: 'spring', stiffness: 500, damping: 36 }} className="absolute inset-0 rounded-full bg-surface-container-lowest shadow-sm" />
+                  )}
+                  <Sun size={13} className="shrink-0 relative z-10" />
+                  <span className="hidden xl:inline relative z-10">Light</span>
+                </motion.button>
+                <motion.button
+                  whileTap={{ scale: 0.93 }}
                   id="theme-toggle-header-btn"
                   type="button"
                   onClick={() => applyTheme('cyber')}
                   aria-pressed={theme === 'cyber'}
                   aria-label="Activate Dark Obsidian theme"
                   className={clsx(
-                    'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer whitespace-nowrap',
+                    'relative inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold transition-colors duration-200 cursor-pointer whitespace-nowrap',
                     theme === 'cyber'
                       ? 'bg-surface-container-lowest text-amber-400 shadow-sm'
                       : 'text-on-surface-variant hover:text-on-surface'
                   )}
                 >
-                  <Moon size={13} className="shrink-0" />
-                  <span className="hidden xl:inline">Dark</span>
-                </button>
+                  {theme === 'cyber' && (
+                    <motion.span layoutId="theme-pill" transition={{ type: 'spring', stiffness: 500, damping: 36 }} className="absolute inset-0 rounded-full bg-surface-container-lowest shadow-sm" />
+                  )}
+                  <Moon size={13} className="shrink-0 relative z-10" />
+                  <span className="hidden xl:inline relative z-10">Dark</span>
+                </motion.button>
               </div>
 
-              <Link
-                to="/contact/"
-                className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg btn-primary-gradient text-xs font-semibold transition-all active:scale-95 shrink-0 cursor-pointer whitespace-nowrap"
-              >
-                <span>Contact Us</span>
-                <ArrowRight size={13} />
-              </Link>
+              <span className="hidden sm:inline-flex shrink-0"><Pressable>
+                <Link
+                  to="/contact/"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg btn-primary-gradient text-xs font-semibold shrink-0 cursor-pointer whitespace-nowrap"
+                >
+                  <span>Contact Us</span>
+                  <ArrowRight size={13} />
+                </Link>
+              </Pressable></span>
 
-              <button
+              <motion.button
+                whileTap={{ scale: 0.9, rotate: mobileMenuOpen ? 90 : 0 }}
+                transition={{ type: 'spring', stiffness: 380, damping: 22 }}
                 onClick={() => setMobileMenuOpen((prev) => !prev)}
                 className="lg:hidden p-2 text-on-surface-variant hover:text-on-surface bg-surface-container/70 border border-outline/25 rounded-lg transition-colors cursor-pointer"
                 aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
                 type="button"
               >
                 {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
-              </button>
+              </motion.button>
             </div>
           </div>
         </div>
@@ -504,8 +535,21 @@ export default function Layout() {
               className="hidden lg:block absolute left-0 w-full bg-surface-container-low/98 backdrop-blur-2xl border-b border-outline/25 shadow-2xl"
             >
               <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 grid grid-cols-12 gap-8">
-                <div className="col-span-8 grid grid-cols-2 gap-3">
+                <motion.div
+                  initial="hidden"
+                  animate="visible"
+                  variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.045, delayChildren: 0.03 } } }}
+                  className="col-span-8 grid grid-cols-2 gap-3"
+                >
                   {activeGroup.items.map((item) => (
+                    <motion.div
+                      key={item.path}
+                      variants={{
+                        hidden: { opacity: 0.25, y: 10 },
+                        visible: { opacity: 1, y: 0, transition: { duration: 0.3, ease: [0.16, 1, 0.3, 1] } },
+                      }}
+                      whileHover={{ x: 3 }}
+                    >
                     <Link
                       key={item.path}
                       to={item.path}
@@ -530,8 +574,9 @@ export default function Layout() {
                         className="text-outline opacity-40 group-hover:opacity-100 group-hover:text-primary group-hover:translate-x-0.5 transition-all mt-1 shrink-0"
                       />
                     </Link>
+                    </motion.div>
                   ))}
-                </div>
+                </motion.div>
 
                 <div className="col-span-4 bg-surface-container/80 border border-outline/20 rounded-xl p-5 flex flex-col justify-between space-y-4">
                   <div className="space-y-2">
@@ -560,8 +605,17 @@ export default function Layout() {
         </AnimatePresence>
 
         {/* Mobile / Tablet Navigation Drawer */}
+        <AnimatePresence initial={false}>
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-outline/20 bg-surface/98 px-4 py-4 shadow-2xl backdrop-blur-2xl max-h-[85vh] overflow-y-auto space-y-3">
+          <motion.div
+            key="mobile-drawer"
+            initial={{ height: 0, opacity: 0.4 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0.4 }}
+            transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:hidden overflow-hidden border-t border-outline/20 bg-surface/98 shadow-2xl backdrop-blur-2xl"
+          >
+          <div className="px-4 py-4 max-h-[85vh] overflow-y-auto space-y-3">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
@@ -626,8 +680,10 @@ export default function Layout() {
               </Link>
             </div>
           </div>
+          </motion.div>
         )}
-      </header>
+        </AnimatePresence>
+      </motion.header>
 
       {/* Command Palette / Architecture Search Modal */}
       <AnimatePresence>
@@ -846,7 +902,14 @@ export default function Layout() {
       {/* Main Content Landmark (overflow-x-clip preserves position:sticky across all pages) */}
       <main id="main-content" className="w-full pt-16 bg-surface min-h-screen flex-1 overflow-x-clip">
         <div key={location.pathname} className="w-full">
-          <Outlet />
+          <motion.div
+            key={location.pathname}
+            initial={{ opacity: 0.35, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <Outlet />
+          </motion.div>
         </div>
       </main>
 

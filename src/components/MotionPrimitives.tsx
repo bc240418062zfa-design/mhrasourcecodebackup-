@@ -1,11 +1,16 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  animate,
   motion,
   useInView,
+  useMotionTemplate,
+  useMotionValue,
+  useMotionValueEvent,
   useReducedMotion,
   useScroll,
   useSpring,
   useTransform,
+  useVelocity,
 } from 'motion/react';
 
 /* 1. Global Hairline Scroll Progress Bar */
@@ -17,13 +22,15 @@ export const ScrollProgressBar: React.FC = () => {
     damping: 32,
     restDelta: 0.001,
   });
+  const velocity = useVelocity(scrollYProgress);
+  const scaleY = useTransform(velocity, [-1.5, 0, 1.5], [1.9, 1, 1.9]);
 
   if (shouldReduceMotion) return null;
 
   return (
     <motion.div
       aria-hidden="true"
-      style={{ scaleX, transformOrigin: '0% 50%' }}
+      style={{ scaleX, scaleY, transformOrigin: '0% 50%' }}
       className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-primary via-secondary to-emerald-500 z-[60] pointer-events-none"
     />
   );
@@ -49,10 +56,10 @@ export const MaskTextReveal: React.FC<MaskTextRevealProps> = ({
 
   return (
     <motion.div
-      initial={{ y: 12, opacity: 1 }}
-      animate={{ y: 0, opacity: 1 }}
+      initial={{ y: 18, opacity: 1, clipPath: 'inset(0 0 100% 0)', filter: 'blur(6px)' }}
+      animate={{ y: 0, opacity: 1, clipPath: 'inset(0 0 0% 0)', filter: 'blur(0px)' }}
       transition={{
-        duration: 0.48,
+        duration: 0.62,
         delay: Math.min(delay, 0.12),
         ease: [0.16, 1, 0.3, 1],
       }}
@@ -104,8 +111,8 @@ export const Reveal: React.FC<RevealProps> = ({
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0.2, scale: 0.99, ...offsets[direction] }}
-      animate={visible ? { opacity: 1, scale: 1, x: 0, y: 0 } : undefined}
+      initial={{ opacity: 0.2, scale: 0.99, filter: 'blur(5px)', ...offsets[direction] }}
+      animate={visible ? { opacity: 1, scale: 1, x: 0, y: 0, filter: 'blur(0px)' } : undefined}
       transition={{ duration: 0.45, delay: Math.min(delay, 0.2), ease: [0.16, 1, 0.3, 1] }}
       className={className}
     >
@@ -174,6 +181,8 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({ children, className = 
 
   return (
     <motion.div
+      whileHover={{ y: -5 }}
+      whileTap={{ scale: 0.99 }}
       variants={{
         hidden: { opacity: 0.2, y: 16, scale: 0.985 },
         visible: {
@@ -213,32 +222,22 @@ export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
   const shouldReduceMotion = useReducedMotion();
   const [displayValue, setDisplayValue] = useState<number>(target);
 
+  const count = useMotionValue(target);
+  useMotionValueEvent(count, 'change', (v) => setDisplayValue(v));
+
   useEffect(() => {
     if (!isInView || shouldReduceMotion) {
+      count.set(target);
       setDisplayValue(target);
       return;
     }
-
-    let start: number | null = null;
-    let rafId = 0;
-
-    const step = (timestamp: number) => {
-      if (start === null) start = timestamp;
-      const elapsed = timestamp - start;
-      const progress = Math.min(elapsed / durationMs, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setDisplayValue(target * eased);
-
-      if (progress < 1) {
-        rafId = requestAnimationFrame(step);
-      } else {
-        setDisplayValue(target);
-      }
-    };
-
-    rafId = requestAnimationFrame(step);
-    return () => cancelAnimationFrame(rafId);
-  }, [isInView, target, durationMs, shouldReduceMotion]);
+    count.set(0);
+    const controls = animate(count, target, {
+      duration: durationMs / 1000,
+      ease: [0.16, 1, 0.3, 1],
+    });
+    return () => controls.stop();
+  }, [isInView, target, durationMs, shouldReduceMotion, count]);
 
   const formatted =
     decimals > 0
@@ -306,37 +305,35 @@ export const SpotlightSurface: React.FC<SpotlightSurfaceProps> = ({
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const shouldReduceMotion = useReducedMotion();
-  const [coords, setCoords] = useState<{ x: number; y: number; active: boolean }>({
-    x: 0,
-    y: 0,
-    active: false,
-  });
+  const [active, setActive] = useState(false);
+  const mx = useMotionValue(0);
+  const my = useMotionValue(0);
+  const sx = useSpring(mx, { stiffness: 180, damping: 24 });
+  const sy = useSpring(my, { stiffness: 180, damping: 24 });
+  const glow = useMotionTemplate`radial-gradient(380px circle at ${sx}px ${sy}px, rgba(37, 99, 235, 0.13), transparent 70%)`;
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (shouldReduceMotion || !containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
-    setCoords({
-      x: e.clientX - rect.left,
-      y: e.clientY - rect.top,
-      active: true,
-    });
+    mx.set(e.clientX - rect.left);
+    my.set(e.clientY - rect.top);
+    setActive(true);
   };
 
   return (
     <div
       ref={containerRef}
       onMouseMove={handleMouseMove}
-      onMouseLeave={() => setCoords((prev) => ({ ...prev, active: false }))}
+      onMouseLeave={() => setActive(false)}
       className={`relative overflow-hidden ${className}`}
     >
       {!shouldReduceMotion && (
-        <div
+        <motion.div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 transition-opacity duration-300"
-          style={{
-            opacity: coords.active ? 1 : 0,
-            background: `radial-gradient(380px circle at ${coords.x}px ${coords.y}px, rgba(37, 99, 235, 0.11), transparent 70%)`,
-          }}
+          className="pointer-events-none absolute inset-0"
+          animate={{ opacity: active ? 1 : 0 }}
+          transition={{ duration: 0.3 }}
+          style={{ background: glow }}
         />
       )}
       <div className="relative z-10 h-full">{children}</div>
@@ -358,14 +355,16 @@ export const MagneticWrapper: React.FC<MagneticWrapperProps> = ({
 }) => {
   const ref = useRef<HTMLDivElement | null>(null);
   const shouldReduceMotion = useReducedMotion();
-  const [pos, setPos] = useState({ x: 0, y: 0 });
+  const mx = useMotionValue(0);
+  const my = useMotionValue(0);
+  const x = useSpring(mx, { stiffness: 260, damping: 20, mass: 0.4 });
+  const y = useSpring(my, { stiffness: 260, damping: 20, mass: 0.4 });
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (shouldReduceMotion || !ref.current) return;
     const rect = ref.current.getBoundingClientRect();
-    const dx = e.clientX - (rect.left + rect.width / 2);
-    const dy = e.clientY - (rect.top + rect.height / 2);
-    setPos({ x: dx * strength, y: dy * strength });
+    mx.set((e.clientX - (rect.left + rect.width / 2)) * strength);
+    my.set((e.clientY - (rect.top + rect.height / 2)) * strength);
   };
 
   if (shouldReduceMotion) {
@@ -376,9 +375,8 @@ export const MagneticWrapper: React.FC<MagneticWrapperProps> = ({
     <motion.div
       ref={ref}
       onMouseMove={handleMouseMove}
-      onMouseLeave={() => setPos({ x: 0, y: 0 })}
-      animate={{ x: pos.x, y: pos.y }}
-      transition={{ type: 'spring', stiffness: 260, damping: 20, mass: 0.4 }}
+      onMouseLeave={() => { mx.set(0); my.set(0); }}
+      style={{ x, y }}
       className={`inline-block ${className}`}
     >
       {children}
@@ -398,11 +396,23 @@ interface InfiniteMarqueeProps {
 }
 
 export const InfiniteMarquee: React.FC<InfiniteMarqueeProps> = ({ items, className = '' }) => {
+  const shouldReduceMotion = useReducedMotion();
+  const [paused, setPaused] = useState(false);
   return (
     <div
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
       className={`marquee-wrapper w-full overflow-hidden border-y border-outline/20 bg-surface-container-low/70 select-none ${className}`}
     >
-      <div className="animate-marquee-track py-3.5 flex items-center">
+      <motion.div
+        className="py-3.5 flex items-center w-max"
+        animate={shouldReduceMotion || paused ? { x: '0%' } : { x: ['0%', '-50%'] }}
+        transition={
+          shouldReduceMotion || paused
+            ? { duration: 0.4, ease: 'easeOut' }
+            : { duration: 42, ease: 'linear', repeat: Infinity }
+        }
+      >
         {[0, 1].map((dup) => (
           <div key={dup} className="flex items-center shrink-0">
             {items.map((item, idx) => (
@@ -422,7 +432,7 @@ export const InfiniteMarquee: React.FC<InfiniteMarqueeProps> = ({ items, classNa
             ))}
           </div>
         ))}
-      </div>
+      </motion.div>
     </div>
   );
 };
@@ -441,14 +451,18 @@ export const Tilt3DFrame: React.FC<Tilt3DFrameProps> = ({
 }) => {
   const ref = useRef<HTMLDivElement | null>(null);
   const shouldReduceMotion = useReducedMotion();
-  const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
+  const rxv = useMotionValue(0);
+  const ryv = useMotionValue(0);
+  const rotateX = useSpring(rxv, { stiffness: 220, damping: 24, mass: 0.6 });
+  const rotateY = useSpring(ryv, { stiffness: 220, damping: 24, mass: 0.6 });
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (shouldReduceMotion || !ref.current) return;
     const rect = ref.current.getBoundingClientRect();
     const px = (e.clientX - rect.left) / rect.width - 0.5;
     const py = (e.clientY - rect.top) / rect.height - 0.5;
-    setTilt({ rx: -py * maxTilt * 2, ry: px * maxTilt * 2 });
+    rxv.set(-py * maxTilt * 2);
+    ryv.set(px * maxTilt * 2);
   };
 
   if (shouldReduceMotion) {
@@ -460,9 +474,9 @@ export const Tilt3DFrame: React.FC<Tilt3DFrameProps> = ({
       <motion.div
         ref={ref}
         onMouseMove={handleMouseMove}
-        onMouseLeave={() => setTilt({ rx: 0, ry: 0 })}
-        animate={{ rotateX: tilt.rx, rotateY: tilt.ry }}
-        transition={{ type: 'spring', stiffness: 220, damping: 24, mass: 0.6 }}
+        onMouseLeave={() => { rxv.set(0); ryv.set(0); }}
+        whileHover={{ scale: 1.012 }}
+        style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}
         className="w-full h-full will-change-transform"
       >
         {children}
@@ -471,3 +485,27 @@ export const Tilt3DFrame: React.FC<Tilt3DFrameProps> = ({
   );
 };
 
+
+/* 11. Pressable CTA wrapper — hover lift + tap press, layout-safe */
+interface PressableProps {
+  children: React.ReactNode;
+  className?: string;
+}
+
+export const Pressable: React.FC<PressableProps> = ({ children, className = '' }) => {
+  const shouldReduceMotion = useReducedMotion();
+  if (shouldReduceMotion) {
+    return <span className={`inline-flex ${className}`}>{children}</span>;
+  }
+  return (
+    <motion.span
+      whileHover={{ y: -2, scale: 1.02 }}
+      whileTap={{ scale: 0.96 }}
+      whileFocus={{ scale: 1.02 }}
+      transition={{ type: 'spring', stiffness: 400, damping: 22 }}
+      className={`inline-flex ${className}`}
+    >
+      {children}
+    </motion.span>
+  );
+};
