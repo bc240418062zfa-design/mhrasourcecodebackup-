@@ -113,24 +113,6 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
     title: 'Engineering Papers & Field Insights | MIHORA.TECH',
     description: 'Technical whitepapers, empirical optical jitter benchmarks, and live Google Search-grounded infrastructure intelligence from MIHORA Labs.',
   },
-  '/research': {
-    label: 'Research',
-    title: 'Research | MIHORA.TECH',
-    description: 'MIHORA research papers by Muhammad Matti Ul Hasnain, independent researcher and founder-engineer: measured corpus fairness for AI explanations, and a static-analysis case study of third-party software and assessment controls. Not peer reviewed.',
-    keywords: 'MIHORA research, responsible AI, education research, corpus fairness, academic integrity, static analysis',
-  },
-  '/research/measuring-before-claiming-open-practice-bank': {
-    label: 'Measuring Before Claiming',
-    title: 'Measuring Before Claiming: Corpus Structure, Fairness, and a Responsible Evaluation Design for AI Explanations in a 317,948-Item Open Practice Bank | MIHORA.TECH',
-    description: 'Complete-census study of a 317,948-item open practice bank (269,224 MCQs, 435 subjects, 48,724 subjective questions): coverage, fairness, answer-position and duplicate analysis, and a responsible evaluation design for AI explanations. Not peer reviewed.',
-    keywords: 'generative AI, education, AI-generated explanations, multiple-choice questions, corpus analysis, fairness, academic integrity, open learning resources, evaluation design',
-  },
-  '/research/third-party-software-assessment-controls-case-study': {
-    label: 'Assessment Controls Case Study',
-    title: 'Third-Party Software and Assessment Controls in Online Higher Education: A Static-Analysis Case Study of a Learning-Management-System Companion Tool | MIHORA.TECH',
-    description: 'Static-analysis case study of a third-party LMS companion tool: 2,066 classes and 27 script payloads read in full, five finding classes, and a strict distinction between demonstrated functionality and confirmed institutional compromise. Not peer reviewed.',
-    keywords: 'academic integrity, online assessment, learning management system, browser extension, static analysis, generative AI, assessment security, higher education',
-  },
   '/resources': {
     label: 'Resources Hub',
     title: 'Engineering Knowledge Hub & Open Standards | MIHORA.TECH',

@@ -22,8 +22,6 @@ const Glossary = lazy(() => import('./pages/Glossary'));
 const Compare = lazy(() => import('./pages/Compare'));
 const Press = lazy(() => import('./pages/Press'));
 const Insights = lazy(() => import('./pages/Insights'));
-const Research = lazy(() => import('./pages/Research'));
-const ResearchPaper = lazy(() => import('./pages/ResearchPaper'));
 const Careers = lazy(() => import('./pages/Careers'));
 const Contact = lazy(() => import('./pages/Contact'));
 const Docs = lazy(() => import('./pages/Docs'));
@@ -120,9 +118,6 @@ export default function App() {
               <Route path="compare" element={<Compare />} />
               <Route path="press" element={<Press />} />
               <Route path="insights" element={<Insights />} />
-              <Route path="research" element={<Research />} />
-              <Route path="research/measuring-before-claiming-open-practice-bank" element={<ResearchPaper paperId="paper1" />} />
-              <Route path="research/third-party-software-assessment-controls-case-study" element={<ResearchPaper paperId="paper2" />} />
               <Route path="careers" element={<Careers />} />
               <Route path="contact" element={<Contact />} />
               <Route path="docs" element={<Docs />} />
