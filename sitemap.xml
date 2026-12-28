@@ -227,4 +227,22 @@
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>
+  <url>
+    <loc>https://mihora.tech/research/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://mihora.tech/research/measuring-before-claiming-open-practice-bank/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://mihora.tech/research/third-party-software-assessment-controls-case-study/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
 </urlset>
