@@ -22,7 +22,6 @@ const navLinks = [
   { href: '/how-it-works/', label: 'How It Works' },
   { href: '/case-studies/', label: 'Case Studies' },
   { href: '/insights/', label: 'Insights' },
-  { href: '/research/', label: 'Research' },
   { href: '/resources/', label: 'Resources' },
   { href: '/company/', label: 'Company' },
   { href: '/faq/', label: 'FAQ' },
@@ -56,7 +55,7 @@ function buildHeader() {
     </header>`;
 }
 
-// Every indexable route (home + 33) with descriptive anchors, so no page
+// Every indexable route (home + 30) with descriptive anchors, so no page
 // depends on JavaScript for internal linking. Keep in sync with sitemap.xml.
 const siteLinks = [
   { href: '/', label: 'MIHORA Tech home — sovereign engineering' },
@@ -71,9 +70,6 @@ const siteLinks = [
   { href: '/how-it-works/', label: 'How MIHORA delivery works' },
   { href: '/case-studies/', label: 'Case studies and field benchmarks' },
   { href: '/insights/', label: 'Technical insights and whitepapers' },
-  { href: '/research/', label: 'MIHORA research papers' },
-  { href: '/research/measuring-before-claiming-open-practice-bank/', label: 'Measuring Before Claiming — open practice bank corpus study' },
-  { href: '/research/third-party-software-assessment-controls-case-study/', label: 'Third-party software and assessment controls case study' },
   { href: '/resources/', label: 'Knowledge hub and resources' },
   { href: '/industries/', label: 'Industries served' },
   { href: '/docs/', label: 'Technical documentation codex' },
@@ -240,104 +236,6 @@ function buildRouteJsonLd(route) {
   }
 
   return `<script type="application/ld+json">\n${escapeJsonLd({ '@context': 'https://schema.org', '@graph': graph })}\n    </script>`;
-}
-
-// --- Research papers prerender ---------------------------------------------------
-// Single source of truth: src/data/research-paper-*.md (exact author text).
-// React pages import the same files with ?raw; here they become static HTML
-// so crawlers see the full papers without JavaScript.
-function escapeHtml(text) {
-  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-}
-function inlineHtml(text) {
-  return escapeHtml(text)
-    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" style="color: #60a5fa;">$1</a>')
-    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*([^*]+)\*/g, '<em>$1</em>')
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" style="color: #60a5fa; word-break: break-all;">$1</a>');
-}
-function researchPaperHtml(file) {
-  const mdPath = path.resolve(__dirname, '../src/data/' + file);
-  const lines = fs.readFileSync(mdPath, 'utf8').split('\n');
-  const out = [];
-  let i = 0;
-  while (i < lines.length) {
-    const line = lines[i].trim();
-    if (!line) { i += 1; continue; }
-    if (line === '---') { i += 1; out.push('<hr style="border-color: rgba(255,255,255,0.15); margin: 28px 0;" />'); continue; }
-    if (line.startsWith('```')) {
-      const code = []; i += 1;
-      while (i < lines.length && !lines[i].trim().startsWith('```')) { code.push(lines[i]); i += 1; }
-      i += 1;
-      out.push('<pre style="overflow-x: auto; background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 16px; color: #cbd5e1; font-size: 13px;">' + escapeHtml(code.join('\n')) + '</pre>');
-      continue;
-    }
-    if (line.startsWith('|')) {
-      const rows = [];
-      while (i < lines.length && lines[i].trim().startsWith('|')) {
-        const cells = lines[i].trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
-        if (!cells.every((c) => /^:?-{3,}:?$/.test(c))) rows.push(cells);
-        i += 1;
-      }
-      const [head, ...body] = rows;
-      out.push('<div style="overflow-x: auto; margin: 20px 0;"><table style="width: 100%; border-collapse: collapse; font-size: 14px;">'
-        + '<thead><tr>' + head.map((c) => `<th style="text-align: left; padding: 10px 14px; border: 1px solid rgba(255,255,255,0.15); color: #ffffff;">${inlineHtml(c)}</th>`).join('') + '</tr></thead>'
-        + '<tbody>' + body.map((row) => '<tr>' + row.map((c) => `<td style="padding: 10px 14px; border: 1px solid rgba(255,255,255,0.15); color: #cbd5e1; vertical-align: top;">${inlineHtml(c)}</td>`).join('') + '</tr>').join('') + '</tbody></table></div>');
-      continue;
-    }
-    if (line.startsWith('>')) {
-      const quote = [];
-      while (i < lines.length && lines[i].trim().startsWith('>')) { quote.push(lines[i].trim().replace(/^>\s?/, '')); i += 1; }
-      out.push('<blockquote style="border-left: 4px solid rgba(56,189,248,0.5); padding-left: 18px; margin: 20px 0; color: #cbd5e1; line-height: 1.75;">' + quote.map((q) => `<p>${inlineHtml(q)}</p>`).join('') + '</blockquote>');
-      continue;
-    }
-    if (line.startsWith('- ')) {
-      const items = [];
-      while (i < lines.length && lines[i].trim().startsWith('- ')) { items.push(lines[i].trim().slice(2)); i += 1; }
-      out.push('<ul style="margin: 14px 0; padding-left: 22px; color: #cbd5e1; line-height: 1.7;">' + items.map((item) => `<li style="margin-bottom: 8px;">${inlineHtml(item)}</li>`).join('') + '</ul>');
-      continue;
-    }
-    if (/^\d+\.\s/.test(line)) {
-      const items = [];
-      while (i < lines.length && /^\d+\.\s/.test(lines[i].trim())) { items.push(lines[i].trim().replace(/^\d+\.\s/, '')); i += 1; }
-      out.push('<ol style="margin: 14px 0; padding-left: 22px; color: #cbd5e1; line-height: 1.7;">' + items.map((item) => `<li style="margin-bottom: 8px;">${inlineHtml(item)}</li>`).join('') + '</ol>');
-      continue;
-    }
-    const heading = line.match(/^(#{1,4})\s+(.*)$/);
-    if (heading) {
-      i += 1;
-      if (heading[1].length === 1) continue;
-      const tag = heading[1].length === 2 ? 'h2' : 'h3';
-      const size = heading[1].length === 2 ? '24px' : '18px';
-      out.push(`<${tag} style="font-size: ${size}; font-weight: 800; color: #ffffff; margin: 32px 0 12px;">${inlineHtml(heading[2])}</${tag}>`);
-      continue;
-    }
-    const para = [line.replace(/\s{2}$/, '')];
-    i += 1;
-    while (i < lines.length && lines[i].trim() && !/^(#|\||- |>|```)/.test(lines[i].trim()) && !/^\d+\.\s/.test(lines[i].trim())) {
-      para.push(lines[i].trim().replace(/\s{2}$/, ''));
-      i += 1;
-    }
-    out.push(`<p style="font-size: 15px; color: #cbd5e1; line-height: 1.75; margin: 0 0 16px;">${para.map(inlineHtml).join('<br />')}</p>`);
-  }
-  return out.join('\n');
-}
-function scholarlySchema(slug, title, version, keywords) {
-  return {
-    '@type': 'ScholarlyArticle',
-    '@id': `https://mihora.tech/research/${slug}/#article`,
-    url: `https://mihora.tech/research/${slug}/`,
-    headline: title,
-    author: { '@type': 'Person', name: 'Muhammad Matti Ul Hasnain', description: 'Independent researcher and founder-engineer of MIHORA' },
-    publisher: { '@id': 'https://mihora.tech/#organization' },
-    datePublished: '2026-12-28',
-    dateModified: '2026-12-28',
-    version,
-    inLanguage: 'en',
-    isPartOf: { '@id': 'https://mihora.tech/research/#collection' },
-    keywords,
-  };
 }
 
 const routes = [
@@ -1429,67 +1327,6 @@ const routes = [
         'Official corporate profile, vector marks, verified our US Command Hub office records, and citable BibTeX technical monographs.'
       )
   },
-  {
-    path: 'research',
-    schemaType: 'CollectionPage',
-    breadcrumbName: 'Research',
-    title: 'Research | MIHORA.TECH',
-    description: 'MIHORA research papers by Muhammad Matti Ul Hasnain, independent researcher and founder-engineer: measured corpus fairness for AI explanations, and a static-analysis case study of third-party software and assessment controls. Not peer reviewed.',
-    keywords: 'MIHORA research, responsible AI, education research, corpus fairness, academic integrity, static analysis',
-    renderContent: () =>
-      wrapPage(
-        'MIHORA Research',
-        'Research, measured before claimed',
-        'Detailed research papers by Muhammad Matti Ul Hasnain, independent researcher and founder-engineer of MIHORA. Every number is measured from primary data, every method is stated in full, and limitations are named plainly. Nothing here is presented as peer reviewed unless it is.',
-        `<article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px; margin-bottom: 24px;">
-          <p style="font-family: monospace; font-size: 11px; color: #38bdf8; font-weight: 700; margin: 0 0 10px;">EMPIRICAL CORPUS STUDY &middot; 28 DECEMBER 2026 &middot; VERSION 3.0 &middot; NOT PEER REVIEWED</p>
-          <h2 style="font-size: 24px; font-weight: 800; color: #ffffff; margin: 0 0 12px;"><a href="/research/measuring-before-claiming-open-practice-bank/" style="color: #ffffff; text-decoration: none;">Measuring Before Claiming: Corpus Structure, Fairness, and a Responsible Evaluation Design for AI Explanations in a 317,948-Item Open Practice Bank</a></h2>
-          <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 16px;">A complete-census measurement of 317,948 published practice items — 269,224 multiple-choice questions across 435 subjects and 11,067 topics, plus 48,724 subjective questions — covering coverage concentration, answer-position balance, duplicate redundancy, and a pre-registered, fairness-floored evaluation design for AI-generated explanations.</p>
-          <a href="/research/measuring-before-claiming-open-practice-bank/" style="color: #60a5fa; font-weight: 700; font-size: 14px;">Read the paper</a>
-        </article>
-        <article style="background: #0c111d; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 28px; margin-bottom: 24px;">
-          <p style="font-family: monospace; font-size: 11px; color: #38bdf8; font-weight: 700; margin: 0 0 10px;">STATIC-ANALYSIS CASE STUDY &middot; 28 DECEMBER 2026 &middot; VERSION 2.0 &middot; NOT PEER REVIEWED</p>
-          <h2 style="font-size: 24px; font-weight: 800; color: #ffffff; margin: 0 0 12px;"><a href="/research/third-party-software-assessment-controls-case-study/" style="color: #ffffff; text-decoration: none;">Third-Party Software and Assessment Controls in Online Higher Education: A Static-Analysis Case Study of a Learning-Management-System Companion Tool</a></h2>
-          <p style="font-size: 14px; color: #cbd5e1; line-height: 1.65; margin: 0 0 16px;">A full static-analysis investigation of a third-party learning-management-system companion tool: 2,066 of 2,066 classes, 9,601 methods and all 27 script payloads read, five finding classes evidenced, and demonstrated functionality strictly distinguished from confirmed institutional compromise.</p>
-          <a href="/research/third-party-software-assessment-controls-case-study/" style="color: #60a5fa; font-weight: 700; font-size: 14px;">Read the paper</a>
-        </article>
-        <p style="font-size: 13px; color: #94a3b8; margin-top: 24px;"><strong style="color: #f8fafc;">AI-assistance disclosure:</strong> these papers were drafted with AI assistance under the author&apos;s direction, from primary data and evidence stated in each paper. Related: <a href="/insights/" style="color: #60a5fa;">Engineering Papers &amp; Insights</a> &middot; <a href="/resources/" style="color: #60a5fa;">Knowledge Hub &amp; Standards</a> &middot; <a href="/press/" style="color: #60a5fa;">Press Kit &amp; Citations</a></p>`
-      )
-  },
-  {
-    path: 'research/measuring-before-claiming-open-practice-bank',
-    schemaType: 'WebPage',
-    breadcrumbName: 'Measuring Before Claiming',
-    title: 'Measuring Before Claiming: Corpus Structure, Fairness, and a Responsible Evaluation Design for AI Explanations in a 317,948-Item Open Practice Bank | MIHORA.TECH',
-    description: 'Complete-census study of a 317,948-item open practice bank (269,224 MCQs, 435 subjects, 48,724 subjective questions): coverage, fairness, answer-position and duplicate analysis, and a responsible evaluation design for AI explanations. Not peer reviewed.',
-    keywords: 'generative AI, education, AI-generated explanations, multiple-choice questions, corpus analysis, fairness, academic integrity, open learning resources, evaluation design',
-    extraSchema: scholarlySchema('measuring-before-claiming-open-practice-bank', 'Measuring Before Claiming: Corpus Structure, Fairness, and a Responsible Evaluation Design for AI Explanations in a 317,948-Item Open Practice Bank', '3.0', 'generative AI; education; AI-generated explanations; multiple-choice questions; corpus analysis; fairness; academic integrity; open learning resources; evaluation design'),
-    renderContent: () =>
-      wrapPage(
-        'MIHORA Research &middot; Research paper &middot; Not peer reviewed',
-        'Measuring Before Claiming: Corpus Structure, Fairness, and a Responsible Evaluation Design for AI Explanations in a 317,948-Item Open Practice Bank',
-        '<strong>AI-assistance disclosure:</strong> This paper was drafted with AI assistance under the author\'s direction, from the primary data and evidence stated in it. The author is responsible for the content; no AI-generated results, statistics, or references are presented as real.',
-        researchPaperHtml('research-paper-1.md')
-        + '<p style="font-size: 13px; color: #94a3b8; margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px;"><a href="/research/" style="color: #60a5fa; font-weight: 700;">All MIHORA research</a> &middot; <a href="/insights/" style="color: #60a5fa;">Engineering Papers &amp; Insights</a> &middot; <a href="/press/" style="color: #60a5fa;">Press Kit &amp; Citations</a></p>'
-      )
-  },
-  {
-    path: 'research/third-party-software-assessment-controls-case-study',
-    schemaType: 'WebPage',
-    breadcrumbName: 'Assessment Controls Case Study',
-    title: 'Third-Party Software and Assessment Controls in Online Higher Education: A Static-Analysis Case Study of a Learning-Management-System Companion Tool | MIHORA.TECH',
-    description: 'Static-analysis case study of a third-party LMS companion tool: 2,066 classes and 27 script payloads read in full, five finding classes, and a strict distinction between demonstrated functionality and confirmed institutional compromise. Not peer reviewed.',
-    keywords: 'academic integrity, online assessment, learning management system, browser extension, static analysis, generative AI, assessment security, higher education',
-    extraSchema: scholarlySchema('third-party-software-assessment-controls-case-study', 'Third-Party Software and Assessment Controls in Online Higher Education: A Static-Analysis Case Study of a Learning-Management-System Companion Tool', '2.0', 'academic integrity; online assessment; learning management system; browser extension; static analysis; generative AI; assessment security; higher education'),
-    renderContent: () =>
-      wrapPage(
-        'MIHORA Research &middot; Research paper &middot; Not peer reviewed',
-        'Third-Party Software and Assessment Controls in Online Higher Education: A Static-Analysis Case Study of a Learning-Management-System Companion Tool',
-        '<strong>AI-assistance disclosure:</strong> This paper was drafted with AI assistance under the author\'s direction, from the primary data and evidence stated in it. The author is responsible for the content; no AI-generated results, statistics, or references are presented as real.',
-        researchPaperHtml('research-paper-2.md')
-        + '<p style="font-size: 13px; color: #94a3b8; margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px;"><a href="/research/" style="color: #60a5fa; font-weight: 700;">All MIHORA research</a> &middot; <a href="/insights/" style="color: #60a5fa;">Engineering Papers &amp; Insights</a> &middot; <a href="/press/" style="color: #60a5fa;">Press Kit &amp; Citations</a></p>'
-      )
-  },
 ];
 
 routes.forEach((route) => {
@@ -1554,6 +1391,39 @@ const distCNAME = path.join(distDir, 'CNAME');
 if (!fs.existsSync(distCNAME)) {
   fs.writeFileSync(distCNAME, 'mihora.tech', 'utf8');
   console.log('[generate-routes] Verified dist/CNAME');
+}
+
+// --- Research moved to study.mihora.tech -------------------------------------
+// Canonical home of the research hub and papers is now
+// https://study.mihora.tech/research/ . GitHub Pages cannot issue server
+// 301s, so each former mihora.tech research URL gets a static stub with a
+// canonical link to the study equivalent, noindex, and an instant meta
+// refresh (plus a visible link for no-refresh clients). No paper content is
+// duplicated here.
+const researchRedirects = [
+  ['research', 'https://study.mihora.tech/research/'],
+  ['research/measuring-before-claiming-open-practice-bank', 'https://study.mihora.tech/research/measuring-before-claiming-open-practice-bank/'],
+  ['research/third-party-software-assessment-controls-case-study', 'https://study.mihora.tech/research/third-party-software-assessment-controls-case-study/'],
+];
+for (const [fromPath, target] of researchRedirects) {
+  const dir = path.join(distDir, fromPath);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MIHORA Research has moved</title>
+<link rel="canonical" href="${target}" />
+<meta name="robots" content="noindex, follow" />
+<meta http-equiv="refresh" content="0; url=${target}" />
+</head>
+<body>
+<p>MIHORA Research now lives at <a href="${target}">${target}</a>.</p>
+<script>window.location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`, 'utf8');
+  console.log(`[generate-routes] Redirect stub: ${fromPath}/ -> ${target}`);
 }
 
 console.log(`[generate-routes] Successfully generated ${routes.length} dark-themed, JSON-LD enriched static route HTML files.`);

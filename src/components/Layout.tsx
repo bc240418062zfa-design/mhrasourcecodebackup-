@@ -41,9 +41,6 @@ const SEARCH_CATALOG: SearchItem[] = [
   { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across our US Command Hub' },
   { title: 'Technical Documentation Codex', category: 'Docs', path: '/docs/', description: 'Authoritative engineering codex covering cabling tolerances, kernel tuning, and hub quorum' },
   { title: 'Engineering Papers & Live Research', category: 'Insights', path: '/insights/', description: 'Empirical systems research, whitepapers, and grounded industry intelligence' },
-  { title: 'MIHORA Research', category: 'Research', path: '/research/', description: 'Detailed research papers: measured corpus fairness and assessment-controls case study' },
-  { title: 'Measuring Before Claiming — Open Practice Bank Study', category: 'Research', path: '/research/measuring-before-claiming-open-practice-bank/', description: 'Complete-census corpus, fairness and AI-explanation evaluation design, 28 December 2026' },
-  { title: 'Third-Party Software and Assessment Controls', category: 'Research', path: '/research/third-party-software-assessment-controls-case-study/', description: 'Static-analysis case study of an LMS companion tool, 28 December 2026' },
   { title: 'Verified Entity FAQs', category: 'FAQ', path: '/faq/', description: 'Direct answers on MIHORA.TECH governance, founders, global hubs, and service SLAs' },
   { title: 'Infrastructure Status & Telemetry', category: 'Status', path: '/status/', description: 'Live 99.999% operational record, PUE metrics, and US Command Hub corridor latency' },
   { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in US Command Hub' },
@@ -168,7 +165,6 @@ const NAV_GROUPS: NavGroup[] = [
       { label: 'Engineering Glossary (A–Z)', desc: 'Authoritative definitions for OTDR, EVPN & HSM terms', path: '/glossary/' },
       { label: 'Technical Documentation Codex', desc: 'Complete engineering specs, kernel rules & runbooks', path: '/docs/' },
       { label: 'Research Papers & Insights', desc: 'Peer-reviewed systems monographs & grounded intelligence', path: '/insights/' },
-      { label: 'MIHORA Research', desc: 'Detailed papers, measured data & stated limitations', path: '/research/', badge: 'New' },
       { label: 'Verified Entity FAQ', desc: 'Direct answers on MIHORA, founders, security & SLAs', path: '/faq/' },
     ],
     featured: {
@@ -195,7 +191,6 @@ const MOBILE_NAV_LINKS = [
   { label: 'Engineering Glossary', path: '/glossary/', icon: BookOpen, desc: 'Searchable systems & optical terminology' },
   { label: 'Technical Docs Codex', path: '/docs/', icon: FileText, desc: 'Specifications, hardware tolerances & runbooks' },
   { label: 'Insights & Research', path: '/insights/', icon: FileText, desc: 'Whitepapers & grounded industry news' },
-  { label: 'MIHORA Research', path: '/research/', icon: BookOpen, desc: 'Detailed research papers & measured data' },
   { label: 'Company & Founders', path: '/company/', icon: Building, desc: 'M. Matti ul Hasnain, Omema Iqbal & global hubs' },
   { label: 'Our Story', path: '/our-story/', icon: Building, desc: 'Founding doctrine & synchronized hubs' },
   { label: 'Strategic Partnerships', path: '/partnerships/', icon: Handshake, desc: 'Carrier peering & colocation alliances' },
@@ -1009,7 +1004,6 @@ export default function Layout() {
                 <li><Link to="/resources/" className="hover:text-white transition-colors">Knowledge Hub &amp; Standards</Link></li>
                 <li><Link to="/docs/" className="hover:text-white transition-colors">Technical Docs Codex</Link></li>
                 <li><Link to="/insights/" className="hover:text-white transition-colors">Technical Insights &amp; Whitepapers</Link></li>
-                <li><Link to="/research/" className="hover:text-white transition-colors">MIHORA Research</Link></li>
               </ul>
             </div>
 
