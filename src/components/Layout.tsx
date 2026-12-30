@@ -129,7 +129,7 @@ const NAV_GROUPS: NavGroup[] = [
       { label: 'Service Status', desc: 'Status for dispatch, placement, and support enquiries', path: '/status/' },
     ],
     featured: {
-      kicker: '180 Dispatch Employees',
+      kicker: 'Ready Dispatch Network',
       title: 'Engineers Dispatched to Stated Requirements',
       detail: 'Break-fix visits, smart-hands tasks, desktop and network support — matched to the requirement and confirmed per request.',
       ctaLabel: 'Explore IT Support',
@@ -940,7 +940,7 @@ export default function Layout() {
                 Field Engineer Dispatch · Permanent Roles · IT Support
               </p>
               <p className="text-sm text-slate-400 leading-relaxed">
-                MIHORA is a service-based B2B company in the United States with 180 dispatch employees. State an IT support requirement and a related engineer available in the area attends onsite, or fill the role permanently.
+                MIHORA is a service-based B2B company in the United States with a ready network of vetted dispatch engineers. State an IT support requirement and a related engineer available in the area attends onsite, or fill the role permanently.
               </p>
             </div>
 

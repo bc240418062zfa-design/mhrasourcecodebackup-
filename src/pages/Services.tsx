@@ -326,7 +326,7 @@ Source: https://mihora.tech/services/`;
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  MIHORA is a service-based B2B company with 180 dispatch employees. State the IT support requirement and a related engineer available in the area does the work onsite — or take an engineer permanently, on contract, or for a project.
+                  MIHORA is a service-based B2B company with a ready network of vetted dispatch engineers. State the IT support requirement and a related engineer available in the area does the work onsite — or take an engineer permanently, on contract, or for a project.
                 </p>
               </Reveal>
             </div>
@@ -347,8 +347,8 @@ Source: https://mihora.tech/services/`;
               </div>
               <div className="bg-white/[0.04] p-5 rounded-2xl border border-white/15 space-y-2.5 text-xs font-mono backdrop-blur-md">
                 <div className="flex justify-between">
-                  <span className="text-slate-400">Dispatch Employees</span>
-                  <span className="font-bold text-white">180</span>
+                  <span className="text-slate-400">Dispatch Network</span>
+                  <span className="font-bold text-white">Ready Network</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-400">Service Area</span>
@@ -611,9 +611,9 @@ Source: https://mihora.tech/services/`;
             </p>
             <div className="grid grid-cols-2 gap-4 pt-1">
               <div className="p-4 bg-surface-container-lowest rounded-xl border border-outline/20">
-                <div className="text-xs font-mono text-on-surface-variant uppercase">Dispatch Employees</div>
+                <div className="text-xs font-mono text-on-surface-variant uppercase">Dispatch Network</div>
                 <div className="font-headline text-2xl font-extrabold text-primary mt-1">
-                  <AnimatedCounter target={180} />
+                  <span>Ready</span>
                 </div>
               </div>
               <div className="p-4 bg-surface-container-lowest rounded-xl border border-outline/20">

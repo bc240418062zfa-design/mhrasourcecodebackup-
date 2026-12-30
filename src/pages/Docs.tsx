@@ -29,12 +29,12 @@ const DOC_CHAPTERS: Chapter[] = [
     content: [
       'MIHORA.TECH is a service-based B2B provider focused on three closely related services: dispatch roles (field engineer dispatch), permanent roles (permanent placement), and IT support with related staffing.',
       'The model is simple. A client states an IT support requirement, and MIHORA dispatches a related engineer who is available in the area to attend the client site onsite. Our engineers are people providing a service, and every arrangement is scoped and confirmed for the specific request.',
-      'MIHORA has 180 dispatch employees. Availability for a particular site, date, and skill set is always checked and confirmed before a visit is agreed — it is never assumed.',
+      'MIHORA has a ready network of vetted dispatch engineers. Availability for a particular site, date, and skill set is always checked and confirmed before a visit is agreed — it is never assumed.',
     ],
     specs: [
       { label: 'Services', value: 'Dispatch Roles · Permanent Roles · IT Support' },
       { label: 'Service Area', value: 'United States' },
-      { label: 'Dispatch Employees', value: '180' },
+      { label: 'Dispatch Network', value: 'Ready network of vetted engineers' },
       { label: 'Dispatch Requests', value: 'dispatch@mihora.tech' },
     ],
     codeSnippet: {
@@ -190,7 +190,7 @@ export default function Docs() {
           </Reveal>
           <div className="flex flex-wrap items-center gap-3 pt-1 text-xs font-mono text-on-surface-variant">
             <span className="px-2.5 py-1 bg-surface-container rounded-md border border-outline/25 font-semibold text-secondary">
-              180 Dispatch Employees
+              Ready Dispatch Network
             </span>
             <span className="px-2.5 py-1 bg-surface-container rounded-md border border-outline/25">
               United States

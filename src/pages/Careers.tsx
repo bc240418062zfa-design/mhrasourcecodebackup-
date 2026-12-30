@@ -69,7 +69,7 @@ export default function Careers() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  MIHORA is a service-based B2B dispatch, staffing, and IT support company with 180 dispatch employees. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. We also support permanent placement and IT support roles, including help desk, desktop, and network support.
+                  MIHORA is a service-based B2B dispatch, staffing, and IT support company with a ready network of vetted dispatch engineers. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. We also support permanent placement and IT support roles, including help desk, desktop, and network support.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>

@@ -27,7 +27,7 @@
 * **Permanent Roles** — permanent placement for IT roles a business needs filled on a permanent basis.
 * **IT Support** — IT support delivered in person by an engineer onsite, and closely related staffing and support.
 
-The engineers are people providing a service. MIHORA has **180 dispatch employees**.
+The engineers are people providing a service. MIHORA has **a ready network of vetted dispatch engineers**.
 
 ### How dispatch works
 

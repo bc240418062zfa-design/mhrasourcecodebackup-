@@ -248,11 +248,12 @@ export default function AnimeLayer() {
       /* ---- 6. Counter + timer + WAAPI + keyframes showcase (ornament) ---- */
       const counterEl = root.querySelector('[data-anime-counter]');
       if (counterEl) {
+        const phrases = ['ready network', 'right engineer', 'engineer onsite'];
         const obj = { value: 0 };
         animate(obj, {
-          value: 180, duration: 2200, ease: 'outExpo',
+          value: phrases.length - 1, duration: 2200, ease: 'outExpo',
           modifier: (v: number) => Math.round(v),
-          onUpdate: () => { counterEl.textContent = `${obj.value} engineers`; },
+          onUpdate: () => { counterEl.textContent = phrases[Math.min(phrases.length - 1, Math.max(0, obj.value))]; },
         });
       }
       const tickEl = root.querySelector('[data-anime-tick]');
@@ -396,7 +397,7 @@ export default function AnimeLayer() {
           <path data-anime-morph-target d="M20 40 Q32 20 44 40 Q32 58 20 40 Z" fill="none" stroke="none" />
         </svg>
         <span data-anime-progress-label className="relative font-mono text-[11px] font-bold text-white">0%</span>
-        <span data-anime-counter className="relative font-mono text-[8px] text-amber-300">180 engineers</span>
+        <span data-anime-counter className="relative font-mono text-[8px] text-amber-300">ready network</span>
         <span data-anime-tick className="relative font-mono text-[8px] text-slate-300">DISPATCH</span>
         <span data-anime-pulse className="absolute inset-0 rounded-full border border-amber-400/60" />
         <span data-anime-waapi className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-sky-400" />

@@ -1,6 +1,6 @@
 {
   "name": "MIHORA.TECH",
-  "description": "MIHORA is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has 180 dispatch employees.",
+  "description": "MIHORA is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has a ready network of vetted dispatch engineers.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

@@ -42,7 +42,7 @@ const FAQ_DATA: FAQItem[] = [
     category: 'Dispatch Roles',
     question: 'Is an engineer guaranteed to be available in my area?',
     answer:
-      'Availability depends on the site location, timing, and skills required, so it is checked for each specific request and confirmed with you before anything is agreed. MIHORA has 180 dispatch employees, and if a request cannot be matched as stated, that is discussed openly so alternatives can be considered.',
+      'Availability depends on the site location, timing, and skills required, so it is checked for each specific request and confirmed with you before anything is agreed. MIHORA has a ready network of vetted dispatch engineers, and if a request cannot be matched as stated, that is discussed openly so alternatives can be considered.',
   },
   {
     id: 'what-to-include',

@@ -33,7 +33,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['dispatch', 'field engineer', 'onsite', 'on-site', 'break-fix', 'break fix', 'smart hands', 'smart-hands', 'send an engineer', 'technician'],
     response: {
       summary:
-        'Field engineer dispatch is the core MIHORA service. You state the IT support requirement and site location, and MIHORA dispatches a related engineer who is available in the area to attend onsite. The dispatch team has 180 dispatch employees.',
+        'Field engineer dispatch is the core MIHORA service. You state the IT support requirement and site location, and MIHORA dispatches a related engineer who is available in the area to attend onsite. MIHORA draws on a ready network of vetted dispatch engineers.',
       architecturePoints: [
         'Break-fix visits, desktop issues, connectivity checks, equipment swaps, and smart-hands tasks under your direction.',
         'Availability is checked and confirmed per request — no blanket coverage or response-time promises are made in advance.',
@@ -254,7 +254,7 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['faq', 'what is mihora', 'about mihora', 'about', 'info', 'help', 'company'],
     response: {
       summary:
-        'MIHORA.TECH is a service-based B2B company in the United States focused on field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees. Engineers are people dispatched to stated requirements, not a product.',
+        'MIHORA.TECH is a service-based B2B company in the United States focused on field engineer dispatch, permanent IT role placement, and IT support staffing, with a ready network of vetted dispatch engineers. Engineers are people dispatched to stated requirements, not a product.',
       architecturePoints: [
         'Dispatch Roles: state the requirement; a related engineer available in the area attends onsite.',
         'Permanent Roles: long-term IT support and field engineering placement.',
@@ -280,7 +280,7 @@ export function queryAIEngine(prompt: string): AIResponse {
 
   return {
     summary:
-      'MIHORA.TECH is a service-based B2B company focused on field engineer dispatch, permanent IT role placement, and IT support staffing in the United States, with 180 dispatch employees. State your IT support requirement and location, and MIHORA checks for a related engineer available in the area.',
+      'MIHORA.TECH is a service-based B2B company focused on field engineer dispatch, permanent IT role placement, and IT support staffing in the United States, with a ready network of vetted dispatch engineers. State your IT support requirement and location, and MIHORA checks for a related engineer available in the area.',
     architecturePoints: [
       'Dispatch Roles: break-fix visits, smart-hands tasks, desktop and network support onsite — dispatch@mihora.tech.',
       'Permanent Roles: long-term IT support and field engineering placement — hr@mihora.tech.',

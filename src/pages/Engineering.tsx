@@ -31,8 +31,8 @@ const layerData: Record<number, LayerSpec> = {
     description:
       'State the IT support requirement and MIHORA dispatches a related engineer available in the area to do the work onsite.',
     tags: ['Field engineer dispatch', 'Onsite attendance', 'Requirement-led matching', 'Follow-up'],
-    kpi1: '180',
-    kpi1Sub: 'dispatch employees',
+    kpi1: 'Ready',
+    kpi1Sub: 'network of vetted dispatch engineers',
     kpi2: 'Onsite',
     kpi2Sub: 'at your location',
   },
@@ -166,7 +166,7 @@ export default function Engineering() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
-                  MIHORA is a service-based B2B company with 180 dispatch employees. You state the IT support requirement, we match a related engineer available in the area, and that engineer works onsite — or joins your team permanently, on contract, or for a project.
+                  MIHORA is a service-based B2B company with a ready network of vetted dispatch engineers. You state the IT support requirement, we match a related engineer available in the area, and that engineer works onsite — or joins your team permanently, on contract, or for a project.
                 </p>
               </Reveal>
             </div>
@@ -182,9 +182,9 @@ export default function Engineering() {
                   <div className="font-headline text-2xl font-extrabold text-white mt-0.5">09 Areas</div>
                 </div>
                 <div className="p-3.5">
-                  <div className="text-[11px] font-mono text-slate-400 uppercase">Dispatch Employees</div>
+                  <div className="text-[11px] font-mono text-slate-400 uppercase">Dispatch Network</div>
                   <div className="font-headline text-2xl font-extrabold text-amber-400 mt-0.5">
-                    <AnimatedCounter target={180} />
+                    <span>Ready</span>
                   </div>
                 </div>
               </div>
@@ -325,7 +325,7 @@ export default function Engineering() {
               </AnimatePresence>
 
               <div className="pt-6 mt-6 border-t border-outline/15 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-                <span className="text-on-surface-variant">180 dispatch employees · United States</span>
+                <span className="text-on-surface-variant">Ready dispatch network · United States</span>
                 <Link to="/how-it-works/" className="text-primary hover:underline font-semibold inline-flex items-center gap-1">
                   <span>See How It Works</span>
                   <ArrowRight size={13} />

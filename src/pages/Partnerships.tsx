@@ -90,7 +90,7 @@ export default function Partnerships() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                  MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States with 180 dispatch employees. We welcome partnerships with staffing firms, IT support providers, field engineers, and businesses that need dispatch, permanent placement, or IT support.
+                  MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States with a ready network of vetted dispatch engineers. We welcome partnerships with staffing firms, IT support providers, field engineers, and businesses that need dispatch, permanent placement, or IT support.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>

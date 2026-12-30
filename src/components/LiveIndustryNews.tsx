@@ -116,7 +116,7 @@ const TOPIC_GUIDES: IndustryDispatch[] = [
     summary:
       'MIHORA does not promise blanket coverage or response times in advance. For each requirement, availability of a related engineer in the area is checked and confirmed before anything is agreed.',
     keyFinding: 'Confirmed per request, before dispatch',
-    relevance: 'MIHORA has 180 dispatch employees.',
+    relevance: 'MIHORA has a ready network of vetted dispatch engineers.',
     url: '/how-it-works/',
   },
   {
