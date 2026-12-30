@@ -32,58 +32,58 @@ app.use(import_express.default.json());
 var FALLBACK_DISPATCHES = [
   {
     id: "dispatch-01",
-    title: "international Sovereign Cloud Interconnect Framework & Hardware Trust Mandates",
-    source: "international Cyber Sovereignty Advisory & ENISA",
-    category: "SOVEREIGN COMPUTE",
-    publishedDate: "September 2026",
-    summary: "New architectural standards mandate hardware-rooted cryptographic verification and physical data residency for public sector and defense cloud workloads across EU member states.",
-    keyFinding: "Zero foreign cloud provider dependencies for Level 3 sovereign telemetry",
-    relevance: "Directly validates MIHORA\u2019s US Command Hub air-gapped sovereign architectural paradigm.",
-    url: "https://www.enisa.europa.eu/topics/cloud-security"
+    title: "Dispatch Roles: An Engineer Onsite for Your Stated Requirement",
+    source: "MIHORA.TECH",
+    category: "DISPATCH ROLES",
+    publishedDate: "",
+    summary: "A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite.",
+    keyFinding: "MIHORA has 180 dispatch employees",
+    relevance: "For businesses in the United States that need an engineer in person for a stated piece of IT support work.",
+    url: "https://mihora.tech/services/field-engineering/"
   },
   {
     id: "dispatch-02",
-    title: "Sub-0.03 dB Optical Loss Thresholds in Next-Gen 800G Datacenter Fabrics",
-    source: "IEEE Photonic Systems & DatacenterDynamics",
-    category: "DATACENTER & FIBER",
-    publishedDate: "September 2026",
-    summary: "Empirical multi-facility studies show core-alignment fusion splicing reduces optical return loss (ORL) by 41% compared to mechanical connectors in ultra-dense 800G QSFP-DD inter-rack fabrics.",
-    keyFinding: "\u2264 0.03 dB average splice loss required for 800G PAM4 jitter stability",
-    relevance: "Aligns directly with MIHORA physical layer optical standards (\u2264 0.05 dB certified limit).",
-    url: "https://www.datacenterdynamics.com"
+    title: "Permanent Roles: Permanent Placement for IT Roles",
+    source: "MIHORA.TECH",
+    category: "PERMANENT ROLES",
+    publishedDate: "",
+    summary: "A business that needs an IT role filled on a permanent basis can ask MIHORA about permanent placement for that role.",
+    keyFinding: "Permanent-role enquiries go to hr@mihora.tech",
+    relevance: "For businesses with an ongoing IT staffing need inside the business.",
+    url: "https://mihora.tech/careers/"
   },
   {
     id: "dispatch-03",
-    title: "OCP Open Rack v3 Specifications for 100kW+ AI High-Density Pods",
-    source: "Open Compute Project (OCP) Global Summit",
-    category: "POWER & HARDWARE",
-    publishedDate: "August 2026",
-    summary: "OCP updates physical rack architecture guidelines with direct-to-chip liquid cooling loops and 48V DC busbars to curb thermal throttling in ultra-dense accelerated compute clusters.",
-    keyFinding: "PUE reduction from 1.34 to 1.11 under continuous 120kW pod loads",
-    relevance: "Essential for MIHORA Layer 1 physical rack elevations and hot/cold aisle containment.",
-    url: "https://www.opencompute.org"
+    title: "IT Support Delivered in Person, Onsite",
+    source: "MIHORA.TECH",
+    category: "IT SUPPORT",
+    publishedDate: "",
+    summary: "MIHORA is a service-based B2B company. Its engineers are people providing a service: IT support done in person at the client site, and closely related staffing and support.",
+    keyFinding: "IT support enquiries go to support@mihora.tech",
+    relevance: "For businesses that want IT support from an engineer onsite rather than only at a distance.",
+    url: "https://mihora.tech/services/"
   },
   {
     id: "dispatch-04",
-    title: "Post-Quantum Cryptography in Air-Gapped Industrial SCADA Backbones",
-    source: "National Institute of Standards & Technology (NIST)",
-    category: "SECURITY & AIR-GAP",
-    publishedDate: "September 2026",
-    summary: "NIST finalizes ML-KEM and ML-DSA cryptographic standards for critical infrastructure control loops, requiring isolated hardware security modules (HSMs) for microsecond key rotation.",
-    keyFinding: "1.4ms hardware-accelerated lattice handshake latency on RISC-V edge silicon",
-    relevance: "Mirrors MIHORA Layer 3 & Layer 4 zero-trust air-gapped networking axioms.",
-    url: "https://csrc.nist.gov"
+    title: "How to State an IT Support Requirement",
+    source: "MIHORA.TECH",
+    category: "DISPATCH ROLES",
+    publishedDate: "",
+    summary: "State what IT support work is needed and where, and MIHORA dispatches a related engineer available in the area. The engineer attends the site and does the work.",
+    keyFinding: "Dispatch requests go to dispatch@mihora.tech",
+    relevance: "A clear requirement helps MIHORA dispatch a related engineer for the work.",
+    url: "https://mihora.tech/how-it-works/"
   },
   {
     id: "dispatch-05",
-    title: "Subsea Cable Landing Resiliency & Terrestrial Fiber Redundancy in North America",
-    source: "Subsea Telecoms Forum & Telecom Review",
-    category: "DATACENTER & FIBER",
-    publishedDate: "August 2026",
-    summary: "Field data confirms dual-homed diverse terrestrial routing over disparate geographic fault lines mitigates 99.8% of subsea cable cut transit interruptions between Europe and Central Asia.",
-    keyFinding: "Sub-85ms roundtrip latency achieved between our US Command Hub corridors",
-    relevance: "Confirms the strategic geographic thesis behind MIHORA\u2019s US Command Hub US command hubs.",
-    url: "https://subtelforum.com"
+    title: "Dispatch Role or Permanent Role?",
+    source: "MIHORA.TECH",
+    category: "PERMANENT ROLES",
+    publishedDate: "",
+    summary: "A dispatch role covers a stated piece of onsite IT support work. A permanent role fills an IT position on a permanent basis. MIHORA provides both.",
+    keyFinding: "Both options start with stating the requirement",
+    relevance: "Choosing between the two depends on whether the need is a defined piece of work or an ongoing position.",
+    url: "https://mihora.tech/compare/"
   }
 ];
 var aiClient = null;
@@ -94,7 +94,7 @@ function getAi() {
   return aiClient;
 }
 app.get("/api/insights/news", async (req, res) => {
-  const queryTopic = req.query.topic || "sovereign engineering and datacenter infrastructure";
+  const queryTopic = req.query.topic || "dispatch roles, permanent roles and IT support staffing";
   const startTime = Date.now();
   try {
     const ai = getAi();
@@ -104,30 +104,30 @@ app.get("/api/insights/news", async (req, res) => {
         source: "curated_verified_cache",
         grounded: false,
         latencyMs: Date.now() - startTime,
-        message: "Serving verified sovereign engineering intelligence cache. To enable real-time live Google Search queries, ensure GEMINI_API_KEY is configured in Settings.",
+        message: "Serving MIHORA service notes on dispatch roles, permanent roles and IT support. To enable real-time live Google Search queries, ensure GEMINI_API_KEY is configured in Settings.",
         dispatches: FALLBACK_DISPATCHES,
         groundingSources: [
-          { title: "international Union Agency for Cybersecurity (ENISA)", uri: "https://www.enisa.europa.eu" },
-          { title: "Open Compute Project (OCP)", uri: "https://www.opencompute.org" },
-          { title: "IEEE Photonics Society", uri: "https://www.photonicssociety.org" }
+          { title: "MIHORA.TECH Services", uri: "https://mihora.tech/services/" },
+          { title: "How Dispatch Works", uri: "https://mihora.tech/how-it-works/" },
+          { title: "MIHORA.TECH FAQ", uri: "https://mihora.tech/faq/" }
         ]
       });
     }
-    const prompt = `Search for the latest industry news, whitepapers, technical breakthroughs, and critical infrastructure announcements published within the last 30 days (recent developments as of today) regarding:
+    const prompt = `Search for recent, reputable information published within the last 30 days regarding:
 "${queryTopic}". Focus especially on:
-- Sovereign engineering, national digital sovereignty, air-gapped computing, zero-trust infrastructure.
-- Datacenter hardware, optical fiber splicing, subsea cabling, rack elevations, power distribution.
-- High-reliability SRE, SCADA industrial systems, and hardware-software telemetry.
+- Field engineer dispatch and dispatch roles for onsite IT support work.
+- Permanent placement and permanent IT roles.
+- IT support staffing and closely related staffing and support for businesses in the United States.
 
-Extract 5 to 7 high-impact recent items. Return a JSON array where each object has:
+Extract 5 to 7 relevant items. Return a JSON array where each object has:
 - "id": string (e.g. "dispatch-live-1")
-- "title": string (concise, technical headline)
-- "source": string (publisher or organization, e.g. IEEE, OCP, Reuters, DatacenterDynamics)
-- "category": "SOVEREIGN COMPUTE" | "DATACENTER & FIBER" | "SECURITY & AIR-GAP" | "POWER & HARDWARE"
-- "publishedDate": string (e.g. "September 2026" or specific recent date within the last 30 days)
-- "summary": string (2-3 detailed sentences on the engineering breakthrough or policy)
-- "keyFinding": string (a specific quantitative metric or specification)
-- "relevance": string (why this matters for sovereign digital & physical infrastructure)
+- "title": string (concise headline)
+- "source": string (publisher or organization)
+- "category": "DISPATCH ROLES" | "PERMANENT ROLES" | "IT SUPPORT"
+- "publishedDate": string (recent date within the last 30 days)
+- "summary": string (2-3 sentences)
+- "keyFinding": string (the main point, without invented statistics)
+- "relevance": string (why this matters for dispatch roles, permanent roles or IT support)
 - "url": string (valid web URL from the search results)
 
 Output ONLY a valid JSON array of objects.`;
@@ -191,8 +191,8 @@ Output ONLY a valid JSON array of objects.`;
       errorNotice: err.message,
       dispatches: FALLBACK_DISPATCHES,
       groundingSources: [
-        { title: "international Cyber Sovereignty Advisory", uri: "https://www.enisa.europa.eu" },
-        { title: "DatacenterDynamics", uri: "https://www.datacenterdynamics.com" }
+        { title: "MIHORA.TECH Services", uri: "https://mihora.tech/services/" },
+        { title: "MIHORA.TECH Contact", uri: "https://mihora.tech/contact/" }
       ]
     });
   }
@@ -200,7 +200,7 @@ Output ONLY a valid JSON array of objects.`;
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
-    service: "MIHORA Sovereign Systems Engine",
+    service: "MIHORA.TECH \u2014 Dispatch Roles, Permanent Roles & IT Support",
     geminiConfigured: !!process.env.GEMINI_API_KEY
   });
 });
@@ -243,7 +243,7 @@ async function startServer() {
     });
   }
   app.listen(PORT, "0.0.0.0", () => {
-    console.log(`[MIHORA Systems] Server listening on http://0.0.0.0:${PORT}`);
+    console.log(`[MIHORA.TECH] Server listening on http://0.0.0.0:${PORT}`);
   });
 }
 startServer();
