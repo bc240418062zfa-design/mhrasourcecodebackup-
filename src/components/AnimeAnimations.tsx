@@ -250,9 +250,9 @@ export default function AnimeLayer() {
       if (counterEl) {
         const obj = { value: 0 };
         animate(obj, {
-          value: 99.999, duration: 2200, ease: 'outExpo',
-          modifier: (v: number) => utils.roundPad(v, 3),
-          onUpdate: () => { counterEl.textContent = `${obj.value}%`; },
+          value: 180, duration: 2200, ease: 'outExpo',
+          modifier: (v: number) => Math.round(v),
+          onUpdate: () => { counterEl.textContent = `${obj.value} engineers`; },
         });
       }
       const tickEl = root.querySelector('[data-anime-tick]');
@@ -261,8 +261,8 @@ export default function AnimeLayer() {
         const timer = createTimer({
           duration: 2400, loop: true,
           onLoop: () => {
-            const v = utils.lerp(0.01, 0.05, seeded());
-            tickEl.textContent = `${utils.roundPad(v, 3)} dB`;
+            const roles = ['DISPATCH', 'PERMANENT', 'IT SUPPORT'];
+            tickEl.textContent = roles[Math.floor(seeded() * roles.length)];
             animate(tickEl, { scale: [1.15, 1], duration: 420, ease: 'outBounce' });
           },
         });
@@ -396,8 +396,8 @@ export default function AnimeLayer() {
           <path data-anime-morph-target d="M20 40 Q32 20 44 40 Q32 58 20 40 Z" fill="none" stroke="none" />
         </svg>
         <span data-anime-progress-label className="relative font-mono text-[11px] font-bold text-white">0%</span>
-        <span data-anime-counter className="relative font-mono text-[8px] text-amber-300">99.999%</span>
-        <span data-anime-tick className="relative font-mono text-[8px] text-slate-300">0.030 dB</span>
+        <span data-anime-counter className="relative font-mono text-[8px] text-amber-300">180 engineers</span>
+        <span data-anime-tick className="relative font-mono text-[8px] text-slate-300">DISPATCH</span>
         <span data-anime-pulse className="absolute inset-0 rounded-full border border-amber-400/60" />
         <span data-anime-waapi className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-sky-400" />
         <span data-anime-keyframes className="absolute -bottom-1 -left-1 block h-3 w-3 rotate-0 rounded-[3px] bg-amber-400" />

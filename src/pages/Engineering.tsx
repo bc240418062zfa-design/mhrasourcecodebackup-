@@ -6,8 +6,8 @@ import {
   SlidersHorizontal, ChevronRight, ShieldCheck, Gauge, ArrowRight,
   Network, Globe, Shield, Pointer
 } from 'lucide-react';
-import { SubseaCableExplorer } from '../components/SubseaCableExplorer';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { SEOHead } from '../components/SEOHead';
 import { VISUAL_ASSETS } from '../assets/visuals';
 import { Reveal, StaggerGrid, StaggerItem, AnimatedCounter, MaskTextReveal, Tilt3DFrame } from '../components/MotionPrimitives';
 
@@ -25,112 +25,112 @@ interface LayerSpec {
 
 const layerData: Record<number, LayerSpec> = {
   1: {
-    code: 'Layer 01 · Domain & Software Architecture',
-    title: 'Software Layer',
-    tier: 'Enterprise Logic',
+    code: 'Area 01 · Dispatch Roles',
+    title: 'Dispatch Roles',
+    tier: 'Field Engineer Dispatch',
     description:
-      'Decoupled domain architecture designed to survive years of business evolution. Enforces typed interfaces, strict boundary isolation, and deterministic state persistence.',
-    tags: ['Rust / Go / TypeScript', 'CQRS Pattern', 'Event Sourcing', 'Hermetic Builds', 'Hexagonal Ports'],
-    kpi1: '99.99%',
-    kpi1Sub: 'Static verification & test coverage gate',
-    kpi2: '< 1.4 ms',
-    kpi2Sub: 'Core microservice processing latency',
+      'State the IT support requirement and MIHORA dispatches a related engineer available in the area to do the work onsite.',
+    tags: ['Field engineer dispatch', 'Onsite attendance', 'Requirement-led matching', 'Follow-up'],
+    kpi1: '180',
+    kpi1Sub: 'dispatch employees',
+    kpi2: 'Onsite',
+    kpi2Sub: 'at your location',
   },
   2: {
-    code: 'Layer 02 · Client & Edge Interfaces',
-    title: 'Application Layer',
-    tier: 'Client & Runtime',
+    code: 'Area 02 · Permanent Roles',
+    title: 'Permanent Roles',
+    tier: 'Permanent IT Placement',
     description:
-      'High-performance web frontends and native offline-first mobile runtimes engineered for crisp typography, zero UI blocking, and rapid state convergence.',
-    tags: ['React 19', 'TypeScript', 'WebAssembly', 'CRDT Sync', 'WCAG AAA Contrast'],
-    kpi1: '< 250 ms',
-    kpi1Sub: 'Target First Contentful Paint',
-    kpi2: '60 FPS',
-    kpi2Sub: 'Reduced-motion safe surface responsiveness',
+      'Permanent placement for IT support roles, matched to the duties and location you state.',
+    tags: ['Help desk roles', 'Desktop roles', 'Network roles', 'Field engineer roles'],
+    kpi1: 'Permanent',
+    kpi1Sub: 'placement into your team',
+    kpi2: 'hr@mihora.tech',
+    kpi2Sub: 'permanent role enquiries',
   },
   3: {
-    code: 'Layer 03 · High-Throughput Service Mesh',
-    title: 'API & Integration Layer',
-    tier: 'Transit & Streaming',
+    code: 'Area 03 · IT Support',
+    title: 'IT Support',
+    tier: 'IT Support Staffing',
     description:
-      'Distributed integration gateways utilizing binary serialized gRPC schemas, Apache Kafka pipelines, and mutual TLS v1.3 transport authentication.',
-    tags: ['gRPC / Protobuf', 'Kafka Pipelines', 'HTTP/3 & QUIC', 'Envoy Mesh', 'Mutual TLS 1.3'],
-    kpi1: '1.2M req/s',
-    kpi1Sub: 'Cluster gateway capacity',
-    kpi2: '< 0.8 ms',
-    kpi2Sub: 'P99 gateway transit overhead',
+      'IT support engineers matched to your requirement, dispatched, on contract, or placed permanently.',
+    tags: ['Onsite IT support', 'Contract cover', 'Project staffing', 'Permanent hires'],
+    kpi1: 'Requirement-led',
+    kpi1Sub: 'matching to the stated need',
+    kpi2: 'support@mihora.tech',
+    kpi2Sub: 'IT support enquiries',
   },
   4: {
-    code: 'Layer 04 · OS Kernels & Orchestration',
-    title: 'System Layer',
-    tier: 'Kernel & Containers',
+    code: 'Area 04 · Help Desk Support',
+    title: 'Help Desk Support',
+    tier: 'User Support Engineers',
     description:
-      'Hardened Linux kernel profiles tuned for low-latency I/O, paired with sovereign Kubernetes topologies and eBPF host-level security telemetry.',
-    tags: ['Hardened Linux Kernel', 'Kubernetes', 'eBPF Telemetry', 'cgroups v2', 'CIS Level 2'],
-    kpi1: 'Zero-Downtime',
-    kpi1Sub: 'Canary blue-green rollout topology',
-    kpi2: '3.2 μs',
-    kpi2Sub: 'eBPF packet trace interception',
+      'Help desk engineers dispatched onsite when user support needs hands on the desk, or placed permanently.',
+    tags: ['User support', 'Desk-side help', 'New-starter setup', 'Meeting-room support'],
+    kpi1: 'Onsite',
+    kpi1Sub: 'at the desk',
+    kpi2: 'Dispatch or permanent',
+    kpi2Sub: 'engagement to fit the need',
   },
   5: {
-    code: 'Layer 05 · Spine-Leaf & BGP Networks',
-    title: 'Network Layer',
-    tier: 'Carrier & Routing',
+    code: 'Area 05 · Desktop Support',
+    title: 'Desktop Support',
+    tier: 'Workstation Support Engineers',
     description:
-      'EVPN-VXLAN switching fabrics, multi-homed optical uplinks, WireGuard meshes, and sub-second BGP route failover across sovereign perimeters.',
-    tags: ['Leaf-Spine 100GbE', 'BGP Anycast', 'WireGuard Mesh', 'Zero-Trust VLANs', 'Flowspec'],
-    kpi1: '0.00%',
-    kpi1Sub: 'Target packet drop under SLA',
-    kpi2: '< 18.5 ms',
-    kpi2Sub: 'Cross-hub US Command Hub transport RTT',
+      'Desktop support engineers for workstations, peripherals, printers, and desk equipment at your location.',
+    tags: ['Workstation support', 'Peripherals & printers', 'Setup & moves', 'Refresh support'],
+    kpi1: 'Onsite',
+    kpi1Sub: 'at your location',
+    kpi2: 'Related engineer',
+    kpi2Sub: 'matched to the requirement',
   },
   6: {
-    code: 'Layer 06 · Compute & NVMe Storage',
-    title: 'Server Layer',
-    tier: 'Silicon & SAN Fabrics',
+    code: 'Area 06 · Network Support',
+    title: 'Network Support',
+    tier: 'Site Network Engineers',
     description:
-      'Bare-metal high-density compute nodes, Proxmox/KVM hypervisors, NVMe-oF storage arrays, and isolated out-of-band IPMI management.',
-    tags: ['NVMe-oF SAN', 'KVM Hypervisors', 'ECC DDR5', 'IPMI Air-Gap', 'Ceph 3x Replication'],
-    kpi1: '64 GB/s',
-    kpi1Sub: 'SAN flash bus sequential throughput',
-    kpi2: '99.999%',
-    kpi2Sub: 'Hardware node compute availability',
+      'Network support engineers dispatched onsite for connectivity issues, network equipment, Wi-Fi, and patching.',
+    tags: ['Connectivity support', 'Switch & router hands', 'Wi-Fi site support', 'Patching tasks'],
+    kpi1: 'Onsite',
+    kpi1Sub: 'at the site',
+    kpi2: 'Related engineer',
+    kpi2Sub: 'matched to the requirement',
   },
   7: {
-    code: 'Layer 07 · Power & Thermal Containment',
-    title: 'Infrastructure Layer',
-    tier: 'Thermodynamics & Power',
+    code: 'Area 07 · Onsite Break-Fix',
+    title: 'Onsite Break-Fix',
+    tier: 'Break-Fix Engineers',
     description:
-      'CFD thermal airflow balancing, hot/cold aisle containment, three-phase PDU distribution, and 2N Automatic Transfer Switch redundancy.',
-    tags: ['2N Redundant UPS', 'Cold-Aisle Containment', '3-Phase PDU', 'Precision Cooling', 'Clean-Agent Fire'],
-    kpi1: 'PUE 1.14',
-    kpi1Sub: 'Design facility Power Usage Effectiveness',
-    kpi2: '22°C +/- 1°C',
-    kpi2Sub: 'Rack intake ambient temperature hold',
+      'Break-fix engineers dispatched onsite when IT equipment needs hands-on attention or replacement.',
+    tags: ['Fault attendance', 'Hardware swaps', 'Replacement setup', 'Outcome reported'],
+    kpi1: 'Dispatched',
+    kpi1Sub: 'engineer onsite',
+    kpi2: 'dispatch@mihora.tech',
+    kpi2Sub: 'state the fault and location',
   },
   8: {
-    code: 'Layer 08 · Physical Field Execution',
-    title: 'Field Layer',
-    tier: 'Cabling & Enclosures',
+    code: 'Area 08 · Install Support',
+    title: 'Install Support',
+    tier: 'Install Engineers',
     description:
-      'Core-alignment optical fusion splicing verified bidirectionally via EXFO OTDR, Fluke DSX Cat6A testing, seismic cabinet anchoring, and industrial surveillance.',
-    tags: ['Fluke DSX-8000', 'EXFO OTDR <= 0.03 dB', 'Seismic Bracing', 'NEMA-4X Enclosures', 'NDAA Optics'],
-    kpi1: '100% Certified',
-    kpi1Sub: 'Bidirectional OTDR optical loss trace pass',
-    kpi2: 'TIA-568-D',
-    kpi2Sub: 'Structured cabling certification baseline',
+      'Engineers onsite to install IT equipment, from single devices to rollout and refresh work.',
+    tags: ['Equipment installs', 'Rollout support', 'Refresh work', 'Completion reported'],
+    kpi1: 'Onsite',
+    kpi1Sub: 'install support',
+    kpi2: 'Project staffing',
+    kpi2Sub: 'for larger rollouts',
   },
   9: {
-    code: 'Layer 09 · Follow-the-Sun SRE',
-    title: 'Operations Layer',
-    tier: '24/7 US Command Hub Custody',
+    code: 'Area 09 · Contract & Project Staffing',
+    title: 'Contract & Project Staffing',
+    tier: 'Extra Engineers',
     description:
-      'Around-the-clock engineering observation uniting optical, thermal, and microservice traces across our synchronized our US Command Hub watchdesks.',
-    tags: ['Prometheus / OTel', 'Grafana Dashboards', 'Sub-15m P1 Escalation', 'CVE Automation', 'DR Drills'],
-    kpi1: '< 15 Mins',
-    kpi1Sub: 'Guaranteed P1 incident containment SLA',
-    kpi2: '100% Trace',
-    kpi2Sub: 'Observability from Layer 1 through Layer 9',
+      'Contract and project engineers for rollouts, cover, backfill, recurring support, and busy periods.',
+    tags: ['Contract engineers', 'Project staffing', 'Cover & backfill', 'Recurring support'],
+    kpi1: 'Contract',
+    kpi1Sub: 'or project engagement',
+    kpi2: 'support@mihora.tech',
+    kpi2Sub: 'staffing enquiries',
   },
 };
 
@@ -140,6 +140,12 @@ export default function Engineering() {
 
   return (
     <div className="flex flex-col w-full">
+      <SEOHead
+        title="Engineering Roles | Dispatch, Permanent & IT Support Engineers | MIHORA"
+        description="The engineering roles MIHORA staffs in the United States: dispatched field engineers, permanent IT placements, and IT support engineers across help desk, desktop, network, break-fix, and install support."
+        keywords="MIHORA, engineering roles, field engineer dispatch, permanent IT placement, IT support engineers, United States"
+        canonicalPath="/engineering"
+      />
       {/* Header */}
       <section id="architecture" className="w-full obsidian-band obsidian-grid border-b border-white/10 py-14 lg:py-22 px-4 sm:px-6 lg:px-8 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-8">
@@ -150,35 +156,35 @@ export default function Engineering() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <SlidersHorizontal size={14} />
-                  <span>Sovereign Engineering &amp; Physical Architecture</span>
+                  <span>Dispatch Roles · Permanent Roles · IT Support</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-tight">
-                  Where Digital Code Meets Physical Reality
+                  The Engineers MIHORA Dispatches, Places, and Staffs
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
-                  Software vendors frequently ignore hardware bottlenecks, while cabling contractors rarely understand microservice resilience. MIHORA.TECH bridges both domains through an integrated 9-layer architecture spanning optical fiber to cloud APIs.
+                  MIHORA is a service-based B2B company with 180 dispatch employees. You state the IT support requirement, we match a related engineer available in the area, and that engineer works onsite — or joins your team permanently, on contract, or for a project.
                 </p>
               </Reveal>
             </div>
 
             <div className="lg:col-span-4 bg-white/[0.04] p-5 rounded-2xl border border-white/15 space-y-3 backdrop-blur-md">
               <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-amber-400 font-bold uppercase">Stack Architecture</span>
-                <span className="text-slate-400">US Command Hub</span>
+                <span className="text-amber-400 font-bold uppercase">Engineering Roles</span>
+                <span className="text-slate-400">United States</span>
               </div>
               <div className="grid grid-cols-2 divide-x divide-white/15 border border-white/15 bg-black/30 rounded-xl overflow-hidden">
                 <div className="p-3.5">
-                  <div className="text-[11px] font-mono text-slate-400 uppercase">Stack Span</div>
-                  <div className="font-headline text-2xl font-extrabold text-white mt-0.5">09 Layers</div>
+                  <div className="text-[11px] font-mono text-slate-400 uppercase">Role Areas</div>
+                  <div className="font-headline text-2xl font-extrabold text-white mt-0.5">09 Areas</div>
                 </div>
                 <div className="p-3.5">
-                  <div className="text-[11px] font-mono text-slate-400 uppercase">Target SLA</div>
+                  <div className="text-[11px] font-mono text-slate-400 uppercase">Dispatch Employees</div>
                   <div className="font-headline text-2xl font-extrabold text-amber-400 mt-0.5">
-                    <AnimatedCounter target={99.999} decimals={3} suffix="%" />
+                    <AnimatedCounter target={180} />
                   </div>
                 </div>
               </div>
@@ -187,39 +193,39 @@ export default function Engineering() {
         </div>
       </section>
 
-      {/* Interactive 9-Layer Architecture Stack */}
+      {/* Interactive role-area explorer */}
       <section id="systems-design" className="w-full bg-surface py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-2 max-w-2xl">
               <div className="font-mono text-xs text-primary uppercase tracking-widest font-semibold">
-                Structural Topology Matrix
+                Role Explorer
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl text-on-surface font-extrabold tracking-tight">
-                The 9-Layer Sovereign Architecture Stack
+                Nine Engineering Role Areas
               </h2>
               <p className="text-sm sm:text-base text-on-surface-variant">
-                Select any layer below to inspect underlying protocols, verification gates, and quantitative tolerances.
+                Select any area below to see what the engineers do and how the engagement works.
               </p>
             </div>
             <div className="font-mono text-xs text-primary flex items-center gap-2 font-semibold">
               <Pointer size={14} />
-              <span>Select layer L01–L09 to inspect</span>
+              <span>Select an area to inspect</span>
             </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-5 flex flex-col space-y-2">
               {[
-                { id: 1, name: 'Software Layer', desc: 'Clean architecture, microservices, deterministic logic' },
-                { id: 2, name: 'Application Layer', desc: 'High-speed web platforms & native runtimes' },
-                { id: 3, name: 'API & Integration Layer', desc: 'gRPC gateways, Kafka event streams, mTLS' },
-                { id: 4, name: 'System Layer', desc: 'Hardened Linux kernels, Kubernetes & eBPF' },
-                { id: 5, name: 'Network Layer', desc: 'EVPN-VXLAN spine-leaf, BGP Anycast, SD-WAN' },
-                { id: 6, name: 'Server Layer', desc: 'Bare-metal compute clusters & NVMe SANs' },
-                { id: 7, name: 'Infrastructure Layer', desc: '2N power distribution & cold-aisle thermal containment' },
-                { id: 8, name: 'Field Layer', desc: 'OTDR-certified fiber optics & ruggedized enclosures' },
-                { id: 9, name: 'Operations Layer', desc: '24/7 US Command Hub observability & field dispatch' },
+                { id: 1, name: 'Dispatch Roles', desc: 'Field engineers dispatched onsite to your requirement' },
+                { id: 2, name: 'Permanent Roles', desc: 'IT support engineers placed permanently with your team' },
+                { id: 3, name: 'IT Support', desc: 'Support staffing matched to the stated requirement' },
+                { id: 4, name: 'Help Desk Support', desc: 'User support engineers, onsite at the desk' },
+                { id: 5, name: 'Desktop Support', desc: 'Workstation, peripheral, and printer support' },
+                { id: 6, name: 'Network Support', desc: 'Site connectivity and network equipment support' },
+                { id: 7, name: 'Onsite Break-Fix', desc: 'Engineers dispatched when equipment needs attention' },
+                { id: 8, name: 'Install Support', desc: 'Equipment installs, rollouts, and refresh work' },
+                { id: 9, name: 'Contract & Project Staffing', desc: 'Extra engineers for cover, projects, and busy periods' },
               ].map((layer) => (
                 <button
                   key={layer.id}
@@ -233,7 +239,7 @@ export default function Engineering() {
                   onClick={() => setActiveLayer(layer.id)}
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="font-mono text-xs font-bold text-primary">L0{layer.id}</span>
+                    <span className="font-mono text-xs font-bold text-primary">0{layer.id}</span>
                     <div>
                       <div className="font-headline text-sm sm:text-base text-on-surface font-bold">
                         {layer.name}
@@ -278,7 +284,7 @@ export default function Engineering() {
 
                   <div className="space-y-2">
                     <div className="font-mono text-xs uppercase text-on-surface-variant font-semibold">
-                      Core Protocols &amp; Components
+                      What This Covers
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {data.tags.map((tag) => (
@@ -296,7 +302,7 @@ export default function Engineering() {
                     <div className="bg-surface-container-low p-4 rounded-xl border border-outline/20 space-y-1">
                       <div className="flex items-center gap-1.5 text-primary font-mono text-xs uppercase font-bold">
                         <ShieldCheck size={15} />
-                        <span>Verification Metric</span>
+                        <span>Engagement</span>
                       </div>
                       <div className="font-headline text-xl font-extrabold text-on-surface tabular-nums">
                         {data.kpi1}
@@ -307,7 +313,7 @@ export default function Engineering() {
                     <div className="bg-surface-container-low p-4 rounded-xl border border-outline/20 space-y-1">
                       <div className="flex items-center gap-1.5 text-primary font-mono text-xs uppercase font-bold">
                         <Gauge size={15} />
-                        <span>Execution Telemetry</span>
+                        <span>Setting &amp; Contact</span>
                       </div>
                       <div className="font-headline text-xl font-extrabold text-on-surface tabular-nums">
                         {data.kpi2}
@@ -319,9 +325,9 @@ export default function Engineering() {
               </AnimatePresence>
 
               <div className="pt-6 mt-6 border-t border-outline/15 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-                <span className="text-on-surface-variant">Standards: TIA-568-D &amp; ISO/IEC 27001</span>
-                <Link to="/docs/" className="text-primary hover:underline font-semibold inline-flex items-center gap-1">
-                  <span>Open Full Docs Codex</span>
+                <span className="text-on-surface-variant">180 dispatch employees · United States</span>
+                <Link to="/how-it-works/" className="text-primary hover:underline font-semibold inline-flex items-center gap-1">
+                  <span>See How It Works</span>
                   <ArrowRight size={13} />
                 </Link>
               </div>
@@ -330,45 +336,45 @@ export default function Engineering() {
         </div>
       </section>
 
-      {/* Hardware-Software Stack Showcase (Bundled Visual Assets) */}
-      <section id="hardware-software-stack" className="w-full bg-surface-container-low py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20 scroll-mt-20">
+      {/* Role showcase */}
+      <section id="role-showcase" className="w-full bg-surface-container-low py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-1.5">
               <div className="font-mono text-xs text-primary uppercase tracking-widest font-semibold">
-                Field &amp; Silicon Verification
+                Onsite, In Person
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl text-on-surface font-extrabold">
-                Hardware-Software Production Standards
+                Engineers Where the Work Is
               </h2>
             </div>
             <p className="text-sm text-on-surface-variant max-w-md">
-              Accountability spanning optical glass, thermal management, and distributed runtime tracing.
+              Dispatched onsite, placed permanently, or staffed on contract — matched to the requirement you state.
             </p>
           </div>
 
           <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               {
-                img: VISUAL_ASSETS.fiberOpticsHardware,
-                alt: 'TIA-568-D certified structured optical fiber patch cabling and QSFP28 switches',
-                title: 'Physical Structured Cabling',
-                desc: 'Every optical span labeled, bidirectional EXFO OTDR certified, and groomed for hot-swap maintenance.',
-                spec: 'TIA-568-D · <= 0.03 dB Mean Loss',
+                img: VISUAL_ASSETS.fieldEngineeringEdge,
+                alt: 'Field engineer providing desktop IT support onsite',
+                title: 'Dispatched Field Engineers',
+                desc: 'State the requirement and a related engineer available in the area attends your location to do the work.',
+                spec: 'Dispatch Roles · dispatch@mihora.tech',
               },
               {
-                img: VISUAL_ASSETS.sovereignCommandHub,
-                alt: 'our US Command Hub synchronized NOC command studio',
-                title: 'Command Telemetry & NOC',
-                desc: 'Live ingestion of PDU thermals, optical transceiver light levels, and microservice tail latency traces.',
-                spec: 'Follow-the-Sun US Command Hub Watchdesk',
+                img: VISUAL_ASSETS.commandStudio,
+                alt: 'MIHORA team coordinating permanent IT role placement',
+                title: 'Permanent Placement',
+                desc: 'Help desk, desktop, network, and field engineer roles placed permanently with your team.',
+                spec: 'Permanent Roles · hr@mihora.tech',
               },
               {
                 img: VISUAL_ASSETS.fieldEngineeringEdge,
-                alt: 'Ruggedized NEMA-4X industrial edge telemetry enclosure',
-                title: 'Edge SCADA & Field Enclosures',
-                desc: 'Optically isolated hardware relays and deterministic local runtimes surviving demanding field environments.',
-                spec: 'eBPF Tracing · Optical Diode Isolation',
+                alt: 'Network support engineer working onsite at a client site',
+                title: 'IT Support Staffing',
+                desc: 'Contract and project engineers for rollouts, cover, backfill, and recurring onsite support.',
+                spec: 'IT Support · support@mihora.tech',
               },
             ].map((item) => (
               <StaggerItem key={item.title}>
@@ -398,16 +404,16 @@ export default function Engineering() {
         </div>
       </section>
 
-      {/* Core Engineering Principles */}
-      <section id="reliability-telemetry" className="w-full bg-surface py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20 scroll-mt-20">
+      {/* Working principles */}
+      <section id="working-principles" className="w-full bg-surface py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Reveal>
             <div className="space-y-2 max-w-2xl">
               <div className="font-mono text-xs text-primary uppercase tracking-widest font-semibold">
-                Axioms of Production
+                How We Work
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl text-on-surface font-extrabold">
-                Five Non-Negotiable Engineering Principles
+                Five Working Principles
               </h2>
             </div>
           </Reveal>
@@ -416,33 +422,33 @@ export default function Engineering() {
             {[
               {
                 num: '01',
-                title: 'Engineer the Complete System',
-                tag: 'Holistic Ownership',
-                desc: 'Software and hardware never fail in separate universes. When a query stalls, we trace from the SQL plan through the kernel driver and optical transceiver.',
+                title: 'Start From the Requirement',
+                tag: 'Requirement-Led',
+                desc: 'Every engagement begins with what you actually need: the role or task, the location, and whether it is dispatch, permanent, or contract.',
               },
               {
                 num: '02',
-                title: 'Respect Physical Thermodynamics',
-                tag: 'Environmental Hardening',
-                desc: 'Dust, voltage transients, humidity, and thermal bottlenecks degrade clean software. Every rollout begins with power and cooling discipline.',
+                title: 'Match a Related Engineer',
+                tag: 'Right Skills',
+                desc: 'The engineer matched to your requirement should be related to the work — desktop, help desk, network, break-fix, or install support.',
               },
               {
                 num: '03',
-                title: 'Design for 03:00 AM Triage',
-                tag: 'Operator Clarity',
-                desc: 'Metrics mean little if engineers cannot diagnose faults under pressure. Clear runbooks, predictable naming, and instant rollback paths ship by default.',
+                title: 'Onsite Where the Work Is',
+                tag: 'In Person',
+                desc: 'Hands-on IT support happens at your location, with your users and your equipment, not from a distance.',
               },
               {
                 num: '04',
-                title: 'Build on Open, Evolvable Standards',
-                tag: 'Zero Lock-In',
-                desc: 'Clean contracts, Terraform/Ansible reproducibility, and standard protocols keep clients free to adapt as hardware and traffic grow.',
+                title: 'Clear Next Steps',
+                tag: 'No Guesswork',
+                desc: 'You know who to email for what: dispatch@mihora.tech for dispatch, hr@mihora.tech for permanent roles, support@mihora.tech for staffing.',
               },
               {
                 num: '05',
-                title: 'Maintain Accountability After Launch',
-                tag: 'Multi-Year Continuity',
-                desc: 'Cutover is day zero of runtime custody. Our our US Command Hub teams stand behind every deployment with contracted 24/7 telemetry.',
+                title: 'Follow Up After the Work',
+                tag: 'Follow-Through',
+                desc: 'After a dispatch visit or a placement, MIHORA follows up with you and stays the route for the next requirement.',
               },
             ].map((axiom) => (
               <div
@@ -450,13 +456,13 @@ export default function Engineering() {
                 className="p-6 bg-surface-container-lowest rounded-2xl border border-outline/20 flex flex-col lg:flex-row justify-between lg:items-center gap-4"
               >
                 <div className="space-y-1.5 max-w-3xl">
-                  <div className="font-mono text-xs text-primary font-semibold">Axiom {axiom.num} · {axiom.tag}</div>
+                  <div className="font-mono text-xs text-primary font-semibold">Principle {axiom.num} · {axiom.tag}</div>
                   <h3 className="font-headline text-xl text-on-surface font-bold">{axiom.title}</h3>
                   <p className="text-sm text-on-surface-variant leading-relaxed">{axiom.desc}</p>
                 </div>
                 <div className="flex items-center gap-4 shrink-0 text-xs font-mono text-on-surface-variant">
-                  <span className="flex items-center gap-1.5"><Network size={14} className="text-primary" /> Verified</span>
-                  <span className="flex items-center gap-1.5"><Shield size={14} className="text-primary" /> Audited</span>
+                  <span className="flex items-center gap-1.5"><Network size={14} className="text-primary" /> Requirement-Led</span>
+                  <span className="flex items-center gap-1.5"><Shield size={14} className="text-primary" /> Onsite</span>
                 </div>
               </div>
             ))}
@@ -464,31 +470,43 @@ export default function Engineering() {
         </div>
       </section>
 
-      {/* Interactive Subsea Cable Explorer */}
-      <SubseaCableExplorer />
+      {/* Requirement CTA */}
+      <section className="w-full bg-surface py-16 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
+        <div className="max-w-4xl mx-auto text-center space-y-4">
+          <div className="font-mono text-xs uppercase tracking-widest text-primary font-semibold">
+            State the Requirement
+          </div>
+          <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface">
+            Need an Engineer Onsite, or a Permanent Hire?
+          </h2>
+          <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+            Email dispatch@mihora.tech for dispatched engineers, hr@mihora.tech for permanent roles, or support@mihora.tech for contract and project staffing.
+          </p>
+        </div>
+      </section>
 
-      {/* Final Engineering Links */}
+      {/* Final links */}
       <section className="w-full bg-surface-container-lowest py-16 px-4 sm:px-6 lg:px-8 border-t border-outline/20">
         <div className="max-w-4xl mx-auto text-center space-y-5">
           <div className="font-mono text-xs uppercase tracking-widest text-primary font-semibold">
             Next Steps
           </div>
           <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface">
-            Review Full Reference Standards or Scope Your Stack
+            Explore the Services or State Your Requirement
           </h2>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
             <Link
-              to="/resources/"
+              to="/services/"
               className="px-6 py-3 bg-surface-container border border-outline/30 hover:border-primary/50 text-on-surface text-sm font-semibold rounded-lg inline-flex items-center gap-2"
             >
               <Globe size={16} className="text-primary" />
-              <span>Knowledge Hub &amp; Standards</span>
+              <span>Dispatch, Permanent &amp; IT Support Services</span>
             </Link>
             <Link
               to="/contact/"
               className="px-6 py-3 bg-primary hover:bg-primary/90 text-white text-sm font-semibold rounded-lg inline-flex items-center gap-2"
             >
-              <span>Engage Engineering Desk</span>
+              <span>Contact MIHORA</span>
               <ArrowRight size={16} />
             </Link>
           </div>

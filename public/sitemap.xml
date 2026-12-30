@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- MIHORA.TECH Official Sovereign Systems Sitemap — Updated 2026-12-25 -->
+  <!-- MIHORA.TECH Sitemap — MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support — Updated 2026-12-30 -->
 
   <!-- Tier 1: Core Landing & Strategic Conversion Hub -->
   <url>
     <loc>https://mihora.tech/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://mihora.tech/og-image.jpg</image:loc>
-      <image:title>MIHORA.TECH — Sovereign Engineering &amp; Datacenter Infrastructure</image:title>
+      <image:loc>https://mihora.tech/og-image.svg</image:loc>
+      <image:title>MIHORA.TECH — Dispatch Roles, Permanent Roles &amp; IT Support</image:title>
     </image:image>
     <image:image>
       <image:loc>https://mihora.tech/founder-matti.jpg</image:loc>
-      <image:title>M. Matti ul Hasnain — Co-Founder &amp; Principal Systems Architect</image:title>
-      <image:caption>M. Matti ul Hasnain leads sovereign systems architecture and physical datacenter engineering at MIHORA.TECH</image:caption>
+      <image:title>M. Matti ul Hasnain — Co-Founder of MIHORA.TECH</image:title>
+      <image:caption>M. Matti ul Hasnain is a co-founder of MIHORA.TECH, a service-based B2B company providing dispatch roles, permanent roles and IT support</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mihora.tech/founder-omema.jpg</image:loc>
-      <image:title>Omema Iqbal (Omaima Hasnain) — Co-Founder &amp; Operations Director</image:title>
-      <image:caption>Omema Iqbal directs global US Command Hub operations and enterprise delivery at MIHORA.TECH</image:caption>
+      <image:title>Omema Iqbal — Co-Founder of MIHORA.TECH</image:title>
+      <image:caption>Omema Iqbal is a co-founder of MIHORA.TECH, a service-based B2B company providing dispatch roles, permanent roles and IT support</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://mihora.tech/mihora-logo.svg</image:loc>
@@ -30,16 +30,16 @@
     </image:image>
   </url>
 
-  <!-- Tier 2: High-Value Commercial & Technical Money Pages (0.92–0.95) -->
+  <!-- Tier 2: Core Pages (0.92-0.95) -->
   <url>
     <loc>https://mihora.tech/services/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://mihora.tech/company/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -48,182 +48,182 @@
     </image:image>
     <image:image>
       <image:loc>https://mihora.tech/founder-omema.jpg</image:loc>
-      <image:title>Omema Iqbal (Omaima Hasnain) — Co-Founder of MIHORA.TECH</image:title>
+      <image:title>Omema Iqbal — Co-Founder of MIHORA.TECH</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://mihora.tech/engineering/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://mihora.tech/solutions/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://mihora.tech/case-studies/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://mihora.tech/insights/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://mihora.tech/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://mihora.tech/how-it-works/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://mihora.tech/contact/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
-  <!-- Tier 3: Individual Service Division Offerings (0.88) -->
+  <!-- Tier 3: Individual Service Pages (0.88) -->
   <url>
     <loc>https://mihora.tech/services/digital-engineering/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mihora.tech/services/automation-intelligence/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mihora.tech/services/physical-infrastructure/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mihora.tech/services/field-engineering/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://mihora.tech/services/managed-sre/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
 
-  <!-- Tier 4: Architectural Reference & Trust Foundations (0.80–0.85) -->
+  <!-- Tier 4: Reference Pages (0.80-0.85) -->
   <url>
     <loc>https://mihora.tech/our-story/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mihora.tech/security/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mihora.tech/resources/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mihora.tech/industries/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mihora.tech/docs/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mihora.tech/tools/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://mihora.tech/glossary/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://mihora.tech/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- Tier 5: Institutional & Ecosystem (0.70) -->
+  <!-- Tier 5: Company Pages (0.70) -->
   <url>
     <loc>https://mihora.tech/partnerships/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://mihora.tech/careers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://mihora.tech/press/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
 
-  <!-- Tier 6: Utility & Legal Compliance (Prioritized Down to Prevent Crawl Dilution: 0.20–0.40) -->
+  <!-- Tier 6: Utility & Legal (0.20-0.40) -->
   <url>
     <loc>https://mihora.tech/status/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.40</priority>
   </url>
   <url>
     <loc>https://mihora.tech/legal/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://mihora.tech/privacy/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>
   <url>
     <loc>https://mihora.tech/terms/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>
   <url>
     <loc>https://mihora.tech/disclaimer/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.20</priority>
   </url>

@@ -32,213 +32,219 @@ export const ICON_MAP: Record<ServiceDivisionDetail['iconKey'], LucideIcon> = {
   headset: Headset,
 };
 
+/**
+ * MIHORA is a service-based B2B staffing and support company. A client
+ * states an IT support requirement and MIHORA dispatches a related engineer
+ * who is available in the area to attend onsite, or helps fill the role on a
+ * permanent basis. Slugs and ids are kept stable for existing routes.
+ */
 export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
   {
     slug: 'digital-engineering',
     id: 'digital',
     num: '01',
-    name: 'Digital Systems Engineering',
-    shortTitle: 'Digital Engineering',
-    tagline: 'High-concurrency backends, sovereign cloud platforms, and zero-trust API meshes.',
+    name: 'Permanent IT Roles & Placement',
+    shortTitle: 'Permanent Roles',
+    tagline: 'Permanent placement for IT support and field engineering roles.',
     summary:
-      'Architecting mission-critical web platforms, distributed Go and TypeScript microservices, real-time settlement rails, and fault-tolerant storage topologies engineered without fragile third-party lock-in.',
+      'When a support need is long-term rather than a single visit, MIHORA helps fill the role permanently — desktop support, help-desk, network support, and field engineering positions in the United States.',
     overview:
-      'Enterprise applications fail when software architecture is isolated from underlying network and storage behavior. MIHORA.TECH designs complete digital platforms from database consensus through API gateway serialization and edge delivery—ensuring deterministic tail latency, linear horizontal scaling, and full source sovereignty.',
-    heroImage: VISUAL_ASSETS.sovereignCommandHub,
-    heroAlt: 'MIHORA.TECH systems engineering studio managing distributed software topologies',
+      'Tell us the role, the location, and the skills the work actually needs. We match the requirement against engineers suited to permanent placement and coordinate introductions, so the person who joins your team fits the day-to-day support work from the start.',
+    heroImage: VISUAL_ASSETS.commandStudio,
+    heroAlt: 'MIHORA team coordinating permanent IT role placement',
     iconKey: 'terminal',
-    responseSla: 'Sub-2ms P99 API routing',
-    availabilityTarget: '99.999% Multi-Region Quorum',
-    deliveryHubs: 'US Command Hub & US Hub',
-    techStack: ['TypeScript', 'React 19', 'Go 1.23', 'Rust', 'PostgreSQL', 'Apache Kafka', 'gRPC', 'Kubernetes'],
+    responseSla: 'Requirement-led matching',
+    availabilityTarget: 'Matched to the stated role',
+    deliveryHubs: 'United States — confirmed per requirement',
+    techStack: ['Desktop Support', 'Help Desk', 'Network Support', 'Field Engineering', 'End-User Support', 'IT Technician Roles'],
     deliverables: [
       {
-        title: 'Domain-Driven Microservice Topologies',
-        detail: 'Decoupled Go and TypeScript services communicating via typed gRPC schemas and idempotent outbox patterns.'
+        title: 'Role Requirement Intake',
+        detail: 'We record the duties, location, working pattern, and must-have skills for the permanent role before any matching begins.'
       },
       {
-        title: 'High-Concurrency Data Persistence',
-        detail: 'Partitioned PostgreSQL clusters, NVMe caching tiers, and automated point-in-time recovery dry runs.'
+        title: 'Candidate Matching',
+        detail: 'Engineers are matched to the stated requirement, not sent as a generic list — the fit is to your support workload.'
       },
       {
-        title: 'Zero-Trust Cryptographic Gateways',
-        detail: 'Mutual TLS (mTLS v1.3) service authentication, short-lived certificates, and role-audited API egress.'
+        title: 'Introduction Coordination',
+        detail: 'We coordinate introductions and next steps between your team and suitable candidates.'
       },
       {
-        title: 'Canary Release & Static Security Gates',
-        detail: 'Automated CI/CD pipelines with fuzz testing, dependency attestation, and instant rollback triggers.'
+        title: 'Dispatch While You Hire',
+        detail: 'If cover is needed while a permanent hire is arranged, a dispatched engineer can support the site in the meantime, subject to availability in the area.'
       }
     ],
     benchmarks: [
-      { label: 'P99 Execution Target', value: '< 2.0 ms', note: 'Core API gateway processing overhead' },
-      { label: 'Availability Design', value: '99.999%', note: 'Active-active cross-zone redundancy' },
-      { label: 'Zero-Downtime Cutover', value: '100%', note: 'Shadow-rehearsed schema migrations' }
+      { label: 'Engagement Type', value: 'Permanent', note: 'Long-term role placement' },
+      { label: 'Matching Basis', value: 'Requirement-led', note: 'Skills, location, and duties as stated' },
+      { label: 'Contact', value: 'hr@mihora.tech', note: 'Permanent roles and applications' }
     ],
     comparisonRows: [
       {
-        capability: 'Architecture Ownership',
-        standardVendor: 'Proprietary SaaS lock-in & opaque APIs',
-        mihoraStandard: 'Full source custody & open standard protocols'
+        capability: 'Starting Point',
+        standardVendor: 'A generic candidate list against a job title',
+        mihoraStandard: 'Your stated support requirement, duties, and location'
       },
       {
-        capability: 'Database Scalability',
-        standardVendor: 'Vertical monolith bottlenecks under burst load',
-        mihoraStandard: 'Sharded read/write topology with CDC replication'
+        capability: 'Interim Cover',
+        standardVendor: 'The role sits empty until the hire starts',
+        mihoraStandard: 'Dispatched engineer cover can be discussed while hiring, subject to area availability'
       },
       {
-        capability: 'Release Safety',
-        standardVendor: 'Manual maintenance windows & service pauses',
-        mihoraStandard: 'Automated canary verification & sub-second rollback'
+        capability: 'Role Focus',
+        standardVendor: 'Any vacancy, any industry',
+        mihoraStandard: 'IT support, desktop, help-desk, network, and field engineering roles'
       }
     ],
     faqs: [
       {
-        question: 'Does MIHORA deliver full source code ownership for digital systems?',
-        answer: 'Yes. Every digital platform engineered by MIHORA.TECH is delivered with clean repositories, reproducible Infrastructure-as-Code manifests, and full intellectual property custody without recurring license tolls.'
+        question: 'Which permanent roles does MIHORA help fill?',
+        answer: 'IT support roles closely related to our dispatch work: desktop support, help-desk, network support, IT technician, and field engineering positions. Email hr@mihora.tech with the role and location.'
       },
       {
-        question: 'How does MIHORA achieve sub-millisecond API reliability?',
-        answer: 'By pairing compiled Go/Rust backend services with binary gRPC transport, hardware-tuned kernel TCP parameters, and co-located caching topologies across our US Command Hub engineering clusters.'
+        question: 'Can we get onsite cover while a permanent hire is arranged?',
+        answer: 'Yes, that can be discussed. State the requirement and site location and we will check whether a related engineer is available in the area to dispatch in the meantime.'
       }
     ],
-    relatedSlugs: ['automation-intelligence', 'managed-sre']
+    relatedSlugs: ['field-engineering', 'managed-sre']
   },
   {
     slug: 'automation-intelligence',
     id: 'automation',
     num: '02',
-    name: 'Automation & Applied Intelligence',
-    shortTitle: 'Automation & AI',
-    tagline: 'Deterministic event orchestration, industrial SCADA bridges, and private sovereign inference.',
+    name: 'Help Desk & Desktop Support Staffing',
+    shortTitle: 'Help Desk & Desktop',
+    tagline: 'Desktop and help-desk support engineers, dispatched onsite or placed permanently.',
     summary:
-      'Replacing manual enterprise friction and fragmented spreadsheets with idempotent Kafka/NATS event pipelines, ruggedized industrial telemetry bridges, and air-gapped intelligence workflows.',
+      'End-user support where the work happens: workstation setup and troubleshooting, account and access help, peripheral issues, and day-to-day desktop support for your team in the United States.',
     overview:
-      'Modern automation requires determinism, auditability, and strict data privacy. MIHORA constructs event-driven orchestration fabrics alongside private, on-premise inference environments so critical intellectual property and SCADA telemetry never leave controlled boundaries.',
+      'Some support problems need a person at the desk, not another ticket reply. State the requirement — a single visit, cover for a busy period, or a permanent help-desk role — and MIHORA matches an engineer with related desktop and help-desk skills.',
     heroImage: VISUAL_ASSETS.fieldEngineeringEdge,
-    heroAlt: 'Industrial edge automation hardware and optical telemetry enclosure engineered by MIHORA',
+    heroAlt: 'Field engineer providing desktop support onsite',
     iconKey: 'bot',
-    responseSla: 'Sub-5ms PLC / edge polling loop',
-    availabilityTarget: '99.99% Deterministic Delivery',
-    deliveryHubs: 'US Command Hub & US Hub',
-    techStack: ['Apache Kafka', 'Temporal', 'Python 3.12', 'PyTorch', 'Modbus TCP', 'OPC-UA', 'ClickHouse', 'Vector Search'],
+    responseSla: 'Confirmed per request',
+    availabilityTarget: 'Engineer available in the area',
+    deliveryHubs: 'United States — confirmed per request',
+    techStack: ['Desktop Support', 'Help Desk', 'Workstation Setup', 'Account & Access Help', 'Peripherals', 'End-User Troubleshooting'],
     deliverables: [
       {
-        title: 'Event-Driven Reconciliation Engines',
-        detail: 'Real-time Change Data Capture (CDC) syncing ERP, inventory, and financial ledgers without batch delays.'
+        title: 'Onsite Desktop Support Visits',
+        detail: 'A dispatched engineer attends your site to work through desktop, workstation, and peripheral issues with your users.'
       },
       {
-        title: 'Air-Gapped Sovereign AI & OCR Pipelines',
-        detail: 'Private document intelligence, computer vision quality gates, and guardrail-enforced tool routing.'
+        title: 'Help-Desk Cover',
+        detail: 'Additional help-desk hands for busy periods, office moves, or new-starter setup, matched to the stated requirement.'
       },
       {
-        title: 'Industrial SCADA & Hardware Watchdogs',
-        detail: 'Optically isolated Modbus/CAN-Bus translators streaming substation and factory telemetry safely.'
+        title: 'Workstation Setup & Refresh Support',
+        detail: 'Hands-on help preparing, swapping, and setting up workstations so users can get back to work.'
       },
       {
-        title: 'Cryptographic Execution Audit Trails',
-        detail: 'Immutable state-machine transition logs with automated exception escalation queues.'
+        title: 'Permanent Help-Desk Placement',
+        detail: 'When the need is permanent, the same requirement can be filled as a long-term help-desk or desktop support role.'
       }
     ],
     benchmarks: [
-      { label: 'Workflow Latency', value: '< 15 ms', note: 'Event broker dispatch across clusters' },
-      { label: 'API Overhead Reduction', value: '92%', note: 'Verified via edge state processing' },
-      { label: 'Inference Sovereignty', value: '100% Local', note: 'Zero external third-party data egress' }
+      { label: 'Engagement Type', value: 'Dispatch or Permanent', note: 'Single visit, cover, or long-term role' },
+      { label: 'Setting', value: 'Onsite', note: 'At your site, with your users' },
+      { label: 'Contact', value: 'dispatch@mihora.tech', note: 'State the requirement and location' }
     ],
     comparisonRows: [
       {
-        capability: 'Data Privacy',
-        standardVendor: 'Sensitive prompts & logs sent to public third-party APIs',
-        mihoraStandard: 'Private on-premise or VPC model containment'
+        capability: 'Problem Type',
+        standardVendor: 'Remote-only replies for hands-on problems',
+        mihoraStandard: 'An engineer dispatched onsite for work that needs hands on the desk'
       },
       {
-        capability: 'Industrial Compatibility',
-        standardVendor: 'Unsupported legacy PLC & serial bus protocols',
-        mihoraStandard: 'Native Modbus, OPC-UA & optical diode hardware bridges'
+        capability: 'Matching',
+        standardVendor: 'Whoever is free, regardless of the task',
+        mihoraStandard: 'A related engineer matched to the stated desktop or help-desk requirement'
       },
       {
-        capability: 'Failure Handling',
-        standardVendor: 'Silent webhook drops during downstream outages',
-        mihoraStandard: 'Idempotent replay queues & deterministic state recovery'
+        capability: 'If the Need Grows',
+        standardVendor: 'Start again with a separate hiring process',
+        mihoraStandard: 'The requirement can move to permanent placement through MIHORA'
       }
     ],
     faqs: [
       {
-        question: 'Can MIHORA deploy AI and OCR workflows without sending data to public clouds?',
-        answer: 'Yes. We engineer localized inference clusters running directly on sovereign on-premise GPU nodes or isolated private VPCs with hardware-enforced network isolation.'
+        question: 'How do we request a desktop support engineer?',
+        answer: 'Email dispatch@mihora.tech with the site location, the support requirement, and when help is needed. We check for a related engineer available in the area and confirm next steps.'
       },
       {
-        question: 'How do you connect legacy industrial PLCs to modern telemetry dashboards?',
-        answer: 'We install custom edge gateway appliances with unidirectional optical isolation diodes supporting Modbus RTU/TCP, OPC-UA, RS-485, and CAN-Bus.'
+        question: 'Is this only for one-off visits?',
+        answer: 'No. Help-desk and desktop support can be a single dispatched visit, cover for a period, project staffing, or a permanent role — state which you need.'
       }
     ],
-    relatedSlugs: ['digital-engineering', 'physical-infrastructure']
+    relatedSlugs: ['field-engineering', 'digital-engineering']
   },
   {
     slug: 'physical-infrastructure',
     id: 'infra',
     num: '03',
-    name: 'Physical Datacenter Infrastructure',
-    shortTitle: 'Physical Infrastructure',
-    tagline: 'Server rack engineering, SAN storage fabrics, core-alignment fiber splicing, and 2N power topology.',
+    name: 'Network Support Staffing',
+    shortTitle: 'Network Support',
+    tagline: 'Network support engineers dispatched onsite for connectivity and site network tasks.',
     summary:
-      'End-to-end physical facility construction: seismically braced 42U/48U server racks, hot/cold aisle containment, non-blocking EVPN-VXLAN spine-leaf switching, and TIA-568 certified optical cabling.',
+      'Onsite network support staffing for the hands-on side of connectivity: checking site network equipment, patching and port tasks, connectivity troubleshooting, and supporting your network team at the location.',
     overview:
-      'Digital sovereignty collapses without physical control over silicon, optics, and electrical rails. MIHORA engineers physical server halls and enterprise network cores with measurable optical precision—eliminating chromatic dispersion, thermal throttling, and single-point power failures.',
-    heroImage: VISUAL_ASSETS.heroDatacenterHall,
-    heroAlt: 'Sovereign enterprise datacenter hall with obsidian server racks and structured fiber raceways',
+      'When a site connectivity issue needs someone physically present, state the requirement and location. MIHORA dispatches a related network support engineer available in the area, or helps fill the network support role permanently.',
+    heroImage: VISUAL_ASSETS.fieldEngineeringEdge,
+    heroAlt: 'Network support engineer working onsite at a client site',
     iconKey: 'server',
-    responseSla: 'Insertion loss ≤ 0.03–0.05 dB',
-    availabilityTarget: 'Tier III / Tier IV 2(N+1)',
-    deliveryHubs: 'US, global, US Hub & Global Dispatch',
-    techStack: ['Arista / Cisco', 'EVPN-VXLAN', 'NVMe-oF SAN', 'Single-Mode OS2', 'Cat6A STP', 'Proxmox / KVM', 'FIPS 140-3 HSM'],
+    responseSla: 'Confirmed per request',
+    availabilityTarget: 'Engineer available in the area',
+    deliveryHubs: 'United States — confirmed per request',
+    techStack: ['Network Support', 'Connectivity Troubleshooting', 'Switch & Port Tasks', 'Patching Support', 'Site Network Checks', 'Smart-Hands Tasks'],
     deliverables: [
       {
-        title: 'Precision Server Rack & Power Topology',
-        detail: 'Balanced 3-phase PDU distribution, dual Automatic Transfer Switches (ATS), and hot/cold aisle containment.'
+        title: 'Onsite Connectivity Troubleshooting',
+        detail: 'A dispatched engineer attends site to check connections, ports, and local network equipment with your team guiding the task.'
       },
       {
-        title: 'Core-Alignment Optical Fiber Splicing',
-        detail: 'Single-mode and OM4 multi-mode termination verified bidirectionally via OTDR at 1310nm and 1550nm.'
+        title: 'Smart-Hands Network Tasks',
+        detail: 'Hands-on tasks at the site — reseating, swapping, labelling, and checking equipment under your direction.'
       },
       {
-        title: 'Spine-Leaf Switching & BGP Anycast',
-        detail: 'High-density 100G/400G/800G optical backbones with multi-carrier BGP diversity and sub-second failover.'
+        title: 'Site Network Support Cover',
+        detail: 'Network support staffing for projects, office changes, or periods when your own team cannot be onsite.'
       },
       {
-        title: 'Out-of-Band Lights-Out Management',
-        detail: 'Air-gapped IPMI/iDRAC management planes secured behind dedicated hardware firewalls.'
+        title: 'Permanent Network Support Placement',
+        detail: 'Long-term network support roles filled on a permanent basis when the need is ongoing.'
       }
     ],
     benchmarks: [
-      { label: 'Mean Splice Loss', value: '≤ 0.03 dB', note: 'Core-alignment fusion certified' },
-      { label: 'Design Facility PUE', value: '1.14', note: 'Precision cold-aisle thermal containment' },
-      { label: 'Cable Plant Verified', value: '250,000+ m', note: 'Certified across enterprise facilities' }
+      { label: 'Engagement Type', value: 'Dispatch or Permanent', note: 'Site visit, project cover, or long-term role' },
+      { label: 'Setting', value: 'Onsite', note: 'At the site where the issue is' },
+      { label: 'Contact', value: 'dispatch@mihora.tech', note: 'State the requirement and location' }
     ],
     comparisonRows: [
       {
-        capability: 'Optical Verification',
-        standardVendor: 'Basic visual continuity check without trace reports',
-        mihoraStandard: 'Bidirectional Fluke OTDR loss certification per strand'
+        capability: 'Site Presence',
+        standardVendor: 'Your own team travels to every site issue',
+        mihoraStandard: 'A related engineer available in the area is dispatched to the site'
       },
       {
-        capability: 'Power Redundancy',
-        standardVendor: 'Single UPS chain prone to maintenance blackouts',
-        mihoraStandard: 'True A+B 2N power feeds with ATS load balancing'
+        capability: 'Task Direction',
+        standardVendor: 'Unclear scope once someone arrives',
+        mihoraStandard: 'The requirement is stated up front, so the engineer arrives matched to the task'
       },
       {
-        capability: 'Security Boundary',
-        standardVendor: 'Shared multi-tenant colocation network switches',
-        mihoraStandard: 'Physically isolated cages, hardware HSMs & biometric locks'
+        capability: 'Ongoing Need',
+        standardVendor: 'Repeat ad-hoc arrangements',
+        mihoraStandard: 'Permanent network support placement is available through MIHORA'
       }
     ],
     faqs: [
       {
-        question: 'What optical fiber testing certification does MIHORA provide?',
-        answer: 'Every single-mode and multi-mode fiber termination undergoes bidirectional OTDR testing (1310nm/1550nm and 850nm/1300nm) with full trace documentation guaranteeing insertion loss ≤ 0.05 dB.'
+        question: 'What network tasks can a dispatched engineer help with?',
+        answer: 'Hands-on site tasks such as connectivity checks, port and patching tasks, equipment swaps, and smart-hands work under your team\u2019s direction. State the exact requirement when you contact dispatch@mihora.tech.'
       },
       {
-        question: 'Can MIHORA transition banking or regulated workloads back from public cloud to on-premise?',
-        answer: 'Yes. We design sovereign repatriation architectures using active-active on-premise Tier IV datacenter rings, hardware HSMs, and protected dark fiber interconnects.'
+        question: 'Do you guarantee an engineer in every location?',
+        answer: 'No coverage claim is made in advance. Availability depends on a related engineer being available in the area, and we confirm that per request before anything is agreed.'
       }
     ],
     relatedSlugs: ['field-engineering', 'managed-sre']
@@ -247,141 +253,141 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     slug: 'field-engineering',
     id: 'field',
     num: '04',
-    name: 'Tactical Field Engineering Rigs',
-    shortTitle: 'Field Engineering',
-    tagline: 'On-site 4-hour emergency dispatch, Fluke network certification, RF surveys, and physical security.',
+    name: 'Field Engineer Dispatch',
+    shortTitle: 'Dispatch Roles',
+    tagline: 'State the IT support requirement; a related engineer available in the area attends onsite.',
     summary:
-      'Boots-on-the-ground engineering units equipped with calibrated fusion splicers, Fluke DSX-8000 certifiers, industrial surveillance rigs, and emergency break-fix hardware.',
+      'The core MIHORA service: service-based B2B field engineer dispatch across the United States, backed by 180 dispatch employees. Break-fix visits, smart-hands tasks, and onsite IT support matched to your stated requirement.',
     overview:
-      'When submarine cables, metropolitan conduits, or warehouse edge switches physically fail, remote software tickets cannot solder a circuit or splice sheared glass. MIHORA deploys certified field engineers directly to client sites for rapid commissioning and emergency restoration.',
-    heroImage: VISUAL_ASSETS.fiberOpticsHardware,
-    heroAlt: 'High-density fiber optic patch cabling and optical switch transceivers certified by MIHORA field teams',
+      'You state the IT support requirement and the site location. MIHORA checks for a related engineer available in the area and dispatches them onsite to carry out the work — desktop, network, or general IT support tasks that need a person present.',
+    heroImage: VISUAL_ASSETS.fieldEngineeringEdge,
+    heroAlt: 'MIHORA field engineer dispatched to a client site',
     iconKey: 'wrench',
-    responseSla: '4-Hour Emergency On-Site Dispatch',
-    availabilityTarget: 'Zero-Gap Regional Rig Readiness',
-    deliveryHubs: 'US and global Field Corridors',
-    techStack: ['Fujikura 90S+', 'EXFO OTDR', 'Fluke DSX-8000', 'NDAA IP CCTV', 'CBRS Private 5G', 'NEMA-4X Enclosures'],
+    responseSla: 'Confirmed per request',
+    availabilityTarget: 'Engineer available in the area',
+    deliveryHubs: 'United States — confirmed per request',
+    techStack: ['Field Engineering', 'Break-Fix Visits', 'Smart-Hands Tasks', 'Desktop Support', 'Network Support', 'Onsite IT Support'],
     deliverables: [
       {
-        title: 'Emergency Break-Fix Truck Rolls',
-        detail: 'Rapid dispatch within 4 hours across active coverage corridors with pre-staged hot-swap hardware.'
+        title: 'Break-Fix Dispatch Visits',
+        detail: 'An engineer attends site to diagnose and work on the reported IT issue with your users or your support team.'
       },
       {
-        title: 'Structured Copper & Fiber Commissioning',
-        detail: 'TIA-568-D compliant Cat6A cable dressing, patch panel termination, and full serialization labeling.'
+        title: 'Smart-Hands Onsite Tasks',
+        detail: 'Physical tasks at the site carried out under your direction — checking, swapping, reconnecting, and reporting back.'
       },
       {
-        title: 'Industrial Surveillance & Biometric Access',
-        detail: 'Solar-buffered NEMA perimeter arrays, NVR failover recording, and physical turnstile controllers.'
+        title: 'Multi-Site Requirement Handling',
+        detail: 'Requirements covering more than one site are handled location by location, checking engineer availability in each area.'
       },
       {
-        title: 'RF Spectrum & Wi-Fi 6/Private 5G Surveys',
-        detail: 'Active spectrum heatmapping for high-density warehouses, hospitals, and multi-building campuses.'
+        title: 'Path to Permanent Placement',
+        detail: 'If dispatched support becomes a recurring need, the role can be discussed as a permanent placement instead.'
       }
     ],
     benchmarks: [
-      { label: 'Emergency Dispatch SLA', value: '4 Hours', note: 'Active metropolitan engineering rigs' },
-      { label: 'Racks Commissioned', value: '1,200+', note: 'Production enterprise & edge sites' },
-      { label: 'Copper Cert Standard', value: '500 MHz', note: 'Full Cat6A STP Fluke DSX verification' }
+      { label: 'Dispatch Team', value: '180', note: 'Dispatch employees' },
+      { label: 'Engagement Type', value: 'Dispatch', note: 'Engineer attends your site' },
+      { label: 'Contact', value: 'dispatch@mihora.tech', note: 'State the requirement and location' }
     ],
     comparisonRows: [
       {
-        capability: 'Contractor Accountability',
-        standardVendor: 'Subcontracted unvetted gig cabling installers',
-        mihoraStandard: 'In-house BICSI-trained MIHORA field engineers'
+        capability: 'How It Starts',
+        standardVendor: 'A fixed package that may not fit the issue',
+        mihoraStandard: 'You state the IT support requirement; the engineer is matched to it'
       },
       {
-        capability: 'Diagnostic Tooling',
-        standardVendor: 'Basic tone testers without attenuation metrics',
-        mihoraStandard: 'Calibrated EXFO OTDR & Fluke DSX-8000 certification'
+        capability: 'Who Attends',
+        standardVendor: 'An unnamed contractor with unknown fit',
+        mihoraStandard: 'A related engineer available in the area, confirmed before dispatch'
       },
       {
-        capability: 'Software Integration',
-        standardVendor: 'Hardware handed over unconfigured to IT teams',
-        mihoraStandard: 'Switch OS provisioning & NOC telemetry sync included'
+        capability: 'Availability Claims',
+        standardVendor: 'Blanket coverage promises',
+        mihoraStandard: 'Availability confirmed per request — no invented coverage or response promises'
       }
     ],
     faqs: [
       {
-        question: 'How fast can MIHORA field teams respond to a physical fiber cut or hardware failure?',
-        answer: 'Within active North America and global corridorsn service corridors, our contracted 4-hour SLA guarantees an equipped field rig and splicing engineer mobilized on-site.'
+        question: 'How does field engineer dispatch work?',
+        answer: 'Email dispatch@mihora.tech with the IT support requirement, site location, and timing. We check for a related engineer available in the area and confirm whether we can dispatch before anything is agreed.'
       },
       {
-        question: 'Do field teams coordinate directly with software SREs?',
-        answer: 'Yes. Every field deployment is coordinated in real time with our US Command Hub NOC watchdesks so physical rack handoffs are immediately verified in live telemetry.'
+        question: 'What kinds of tasks can dispatched engineers handle?',
+        answer: 'Onsite IT support tasks such as break-fix visits, desktop and workstation issues, connectivity and port checks, equipment swaps, and smart-hands work under your direction.'
       }
     ],
-    relatedSlugs: ['physical-infrastructure', 'managed-sre']
+    relatedSlugs: ['automation-intelligence', 'physical-infrastructure']
   },
   {
     slug: 'managed-sre',
     id: 'managed',
     num: '05',
-    name: 'Managed Technology & 24/7 SRE',
-    shortTitle: 'Managed SRE',
-    tagline: 'Follow-the-sun NOC/SOC oversight, automated anomaly remediation, and zero-downtime lifecycle management.',
+    name: 'IT Support & Project Staffing',
+    shortTitle: 'IT Support',
+    tagline: 'IT support staffing for projects, cover periods, and recurring onsite needs.',
     summary:
-      'Continuous operational custody synchronized from our US Command Hub and US Hub (UTC-5)—monitoring network thermals, P99 latency, CVE patches, and multi-region disaster recovery.',
+      'Project staffing and recurring IT support cover: engineers for rollouts, office moves, refresh projects, and busy periods — dispatched onsite in the United States or placed permanently when the need continues.',
     overview:
-      'Systems reliability is maintained after launch, not during a sales pitch. Under the operational governance of Co-Founder Omema Iqbal and Principal Architect M. Matti ul Hasnain, MIHORA’s US Command Hub watchdesks monitor every physical sensor and software pod around the clock.',
-    heroImage: VISUAL_ASSETS.sovereignCommandHub,
-    heroAlt: 'Synchronized our US Command Hub network operations console monitoring 24/7 telemetry',
+      'Projects create support work that a permanent team cannot always absorb. State the project, the sites, and the skills needed, and MIHORA matches engineers for the duration — then, if the need becomes permanent, helps fill the role long-term.',
+    heroImage: VISUAL_ASSETS.commandStudio,
+    heroAlt: 'MIHORA coordinating IT support and project staffing',
     iconKey: 'headset',
-    responseSla: 'Sub-15 Minute P1 Containment',
-    availabilityTarget: '99.999% Service Level Objective',
-    deliveryHubs: 'Synchronized US Command Hub Watchdesk (LON + SYS)',
-    techStack: ['Prometheus', 'OpenTelemetry', 'Grafana', 'Thanos', 'Wazuh SIEM', 'BGP Flowspec', 'Vault'],
+    responseSla: 'Confirmed per request',
+    availabilityTarget: 'Matched to project requirement',
+    deliveryHubs: 'United States — confirmed per request',
+    techStack: ['Project Staffing', 'IT Support Cover', 'Workstation Rollouts', 'Office Move Support', 'Desktop Support', 'Help Desk'],
     deliverables: [
       {
-        title: 'Follow-the-Sun Tier-3 SRE Rotation',
-        detail: 'Active engineering oversight rotating seamlessly between our US Command Hub command desks.'
+        title: 'Project Support Staffing',
+        detail: 'Engineers matched to a defined project — rollout, refresh, move, or upgrade support — for the period stated.'
       },
       {
-        title: 'Continuous Thermal, Optical & App Telemetry',
-        detail: 'Unified alerting linking environmental PDU thermals and OTDR loss directly with microservice traces.'
+        title: 'Recurring Onsite Cover',
+        detail: 'Regular onsite support presence for sites that need hands-on help on a recurring basis.'
       },
       {
-        title: 'Zero-Downtime CVE & Firmware Patching',
-        detail: 'Rolling kernel updates with pre-patch immutable snapshots and automated canary verification.'
+        title: 'Busy-Period Help-Desk Support',
+        detail: 'Extra desktop and help-desk capacity when ticket volume or new-starter numbers spike.'
       },
       {
-        title: 'Blameless Post-Mortems & Error Budgets',
-        detail: 'Monthly reliability reviews, chaos-engineering drills, and capacity growth forecasting.'
+        title: 'Convert to Permanent',
+        detail: 'Where project support turns into a permanent need, placement can be arranged through hr@mihora.tech.'
       }
     ],
     benchmarks: [
-      { label: 'Mean Time to Detect', value: '42 sec', note: 'Continuous 500ms synthetic probing' },
-      { label: 'Incident Containment', value: '< 15 min', note: 'Direct L3 engineer escalation' },
-      { label: 'Hub Quorum Failover', value: '< 120 ms', note: 'US Command Hub active telemetry sync' }
+      { label: 'Engagement Type', value: 'Project or Recurring', note: 'Defined period or ongoing cover' },
+      { label: 'Setting', value: 'Onsite', note: 'At your sites, matched per location' },
+      { label: 'Contact', value: 'support@mihora.tech', note: 'IT support and project staffing enquiries' }
     ],
     comparisonRows: [
       {
-        capability: 'Support Tiering',
-        standardVendor: 'Scripted Tier-1 helpdesk escalating over days',
-        mihoraStandard: 'Direct L3 systems & network engineers on first response'
+        capability: 'Staffing Basis',
+        standardVendor: 'Headcount without regard to the project tasks',
+        mihoraStandard: 'Engineers matched to the stated project requirement and sites'
       },
       {
-        capability: 'Observability Scope',
-        standardVendor: 'Simple HTTP ping checks masking hardware faults',
-        mihoraStandard: 'Full Layer 1 optical/thermal through Layer 9 API tracing'
+        capability: 'Duration Fit',
+        standardVendor: 'Permanent hiring for temporary project work',
+        mihoraStandard: 'Project staffing for the period needed, permanent placement if it continues'
       },
       {
-        capability: 'Global Coverage',
-        standardVendor: 'Single-timezone staffed office hours',
-        mihoraStandard: 'Synchronized US Command Hub & US Hub 24/7 rotation'
+        capability: 'Availability Claims',
+        standardVendor: 'Blanket promises for every site and date',
+        mihoraStandard: 'Availability checked and confirmed per request and location'
       }
     ],
     faqs: [
       {
-        question: 'How do the our US Command Hub coordinate 24/7 Managed SRE?',
-        answer: 'Both hubs run synchronized telemetry ingestion pipelines on a follow-the-sun shift handover. If either hub experiences regional carrier disruption, the secondary node retains full operational custody within 120 milliseconds.'
+        question: 'What project staffing can MIHORA support?',
+        answer: 'IT support projects such as workstation rollouts and refreshes, office move support, and help-desk cover. Email support@mihora.tech with the project, sites, and timing.'
       },
       {
-        question: 'What is included in a MIHORA Managed SRE SLA?',
-        answer: 'Contracted agreements include 24/7 observability instrumentation, sub-15-minute P1 incident escalation, automated CVE vulnerability remediation, hardware lifecycle tracking, and quarterly disaster recovery rehearsals.'
+        question: 'Can project staffing become a permanent role?',
+        answer: 'Yes. If the need continues beyond the project, permanent placement can be discussed through hr@mihora.tech.'
       }
     ],
-    relatedSlugs: ['digital-engineering', 'physical-infrastructure']
+    relatedSlugs: ['digital-engineering', 'field-engineering']
   }
 ];
 

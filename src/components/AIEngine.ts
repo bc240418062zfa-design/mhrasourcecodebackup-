@@ -16,240 +16,257 @@ const KNOWLEDGE_BASE: Array<{
     keywords: ['founder', 'founders', 'hasnain', 'matti', 'omema', 'iqbal', 'who founded', 'owner', 'ceo', 'leadership'],
     response: {
       summary:
-        'MIHORA.TECH was co-founded by M. Matti ul Hasnain (Co-Founder & Principal Systems Architect) and Omema Iqbal (Co-Founder & Operations Director) to deliver sovereign full-stack engineering, physical datacenter infrastructure, and 24/7 global telemetry operations.',
+        'MIHORA.TECH was co-founded by M. Matti ul Hasnain and Omema Iqbal. MIHORA is a service-based B2B company focused on field engineer dispatch, permanent IT role placement, and IT support staffing in the United States.',
       architecturePoints: [
-        'M. Matti ul Hasnain leads systems architecture, distributed backend design, and physical datacenter infrastructure.',
-        'Omema Iqbal directs international operations, US Command Hub governance, and enterprise delivery execution.',
-        'Synchronized engineering command hubs operate continuously in our US Command Hub.'
+        'Dispatch Roles: a client states an IT support requirement and a related engineer available in the area attends onsite.',
+        'Permanent Roles: long-term IT support and field engineering positions filled on a permanent basis.',
+        'IT Support: desktop, help-desk, network support, and project staffing.',
       ],
       recommendedAction: {
-        label: 'View Company & Founders Profile',
+        label: 'View Company & Founders',
         path: '/company#leadership'
       },
-      telemetryCode: '[VERIFIED] · FOUNDERS: M. MATTI UL HASNAIN & OMEMA IQBAL · LONDON & US HUB'
+      telemetryCode: 'COMPANY · CO-FOUNDERS M. MATTI UL HASNAIN & OMEMA IQBAL'
     }
   },
   {
-    keywords: ['infra', 'physical', 'cable', 'cabling', 'fiber', 'switch', 'rack', 'hardware', 'datacenter', 'server'],
+    keywords: ['dispatch', 'field engineer', 'onsite', 'on-site', 'break-fix', 'break fix', 'smart hands', 'smart-hands', 'send an engineer', 'technician'],
     response: {
       summary:
-        'MIHORA Physical Infrastructure engineers sovereign hardware topologies including seismically braced server racks, core-alignment single-mode OS2 fiber splicing, NVMe SAN arrays, and EVPN-VXLAN spine-leaf switching.',
+        'Field engineer dispatch is the core MIHORA service. You state the IT support requirement and site location, and MIHORA dispatches a related engineer who is available in the area to attend onsite. The dispatch team has 180 dispatch employees.',
       architecturePoints: [
-        'Bidirectional OTDR optical certification guaranteeing splice loss <= 0.03–0.05 dB at 1310nm/1550nm.',
-        'Hot/cold aisle thermal containment (1.14 design PUE) with balanced 3-phase A+B 2N ATS power rails.',
-        'Air-gapped out-of-band IPMI/iDRAC hardware telemetry streaming into unified NOC dashboards.'
+        'Break-fix visits, desktop issues, connectivity checks, equipment swaps, and smart-hands tasks under your direction.',
+        'Availability is checked and confirmed per request — no blanket coverage or response-time promises are made in advance.',
+        'Start by emailing dispatch@mihora.tech with the requirement, location, and timing.',
       ],
       recommendedAction: {
-        label: 'Inspect Physical Infrastructure Spec',
-        path: '/services/physical-infrastructure'
-      },
-      telemetryCode: '[VERIFIED] · DIVISION 03 · OPTICAL & DATACENTER PHYSICAL LAYER'
-    }
-  },
-  {
-    keywords: ['digital', 'web', 'backend', 'api', 'software', 'microservice', 'cloud', 'platform'],
-    response: {
-      summary:
-        'MIHORA Digital Systems Engineering constructs high-concurrency Go and TypeScript microservices, partitioned PostgreSQL/Kafka stores, and zero-trust mTLS v1.3 gateways with full source code ownership.',
-      architecturePoints: [
-        'Typed gRPC service meshes targeting sub-2ms P99 core routing overhead.',
-        'Shadow-rehearsed database migrations eliminating maintenance downtime during rollouts.',
-        'Full Git repository & Infrastructure-as-Code custody without vendor lock-in.'
-      ],
-      recommendedAction: {
-        label: 'Inspect Digital Systems Engineering',
-        path: '/services/digital-engineering'
-      },
-      telemetryCode: '[VERIFIED] · DIVISION 01 · DISTRIBUTED CLOUD & SOFTWARE ARCHITECTURE'
-    }
-  },
-  {
-    keywords: ['layer', '9-layer', 'stack', 'architecture', 'silicon', 'axioms', 'sovereign'],
-    response: {
-      summary:
-        'The MIHORA 9-Layer Engineering Stack spans from bare-metal silicon substrates to distributed operational intelligence, preventing fragile black-box vendor dependencies.',
-      architecturePoints: [
-        'Layers 1–3: Silicon compute, structured OS2 optical fiber, and hardware-software firmware bridges.',
-        'Layers 4–6: Zero-trust kernel networks, container orchestration, and partitioned data stores.',
-        'Layers 7–9: Deterministic automation buses, private inference routing, and enterprise interfaces.'
-      ],
-      recommendedAction: {
-        label: 'Explore 9-Layer Engineering Stack',
-        path: '/engineering#architecture'
-      },
-      telemetryCode: '[VERIFIED] · ARCHITECTURE CODEX · 9-LAYER SOVEREIGN STACK'
-    }
-  },
-  {
-    keywords: ['how', 'process', 'methodology', 'phases', 'workflow', 'deploy', 'deliver'],
-    response: {
-      summary:
-        'MIHORA executes engagements through a 5-phase sovereign engineering methodology: Telemetry Discovery, Nine-Layer Blueprinting, Hardware & Software Fabrication, Zero-Downtime Cutover, and 24/7 US Command Hub SRE.',
-      architecturePoints: [
-        'Complete architectural bill of materials (BOM) and threat modeling prior to hardware procurement.',
-        'Parallel shadow environment validation and Fluke/OTDR certification before live traffic cutover.',
-        'Seamless handover into follow-the-sun US Command Hub operational custody.'
-      ],
-      recommendedAction: {
-        label: 'View 5-Phase Delivery Methodology',
-        path: '/how-it-works'
-      },
-      telemetryCode: '[VERIFIED] · DELIVERY METHODOLOGY · ZERO-DOWNTIME CUTOVER PROTOCOL'
-    }
-  },
-  {
-    keywords: ['case', 'study', 'studies', 'portfolio', 'deployment', 'rtgs', 'dwdm', 'benchmark'],
-    response: {
-      summary:
-        'MIHORA field case studies document verifiable production engineering outcomes across interbank RTGS repatriation, 1,400 km 800G DWDM fiber re-splicing, defense SCADA air-gapping, and private 5G healthcare cores.',
-      architecturePoints: [
-        'National Interbank Settlement: Sub-2ms tail latency under Tier IV 2(N+1) on-premise hardware.',
-        '1,400 km Long-Haul DWDM Corridor: 0.03 dB mean splice loss reducing chromatic dispersion by 41%.',
-        'Substation SCADA Air-Gap: 92% API egress overhead reduction with unidirectional optical diodes.'
-      ],
-      recommendedAction: {
-        label: 'Inspect Enterprise Case Studies',
-        path: '/case-studies'
-      },
-      telemetryCode: '[VERIFIED] · PRODUCTION DEPLOYMENT TELEMETRY & BENCHMARKS'
-    }
-  },
-  {
-    keywords: ['ai', 'intelligence', 'automation', 'agent', 'pipeline', 'llm', 'orchestration', 'scada'],
-    response: {
-      summary:
-        'MIHORA Automation & Applied Intelligence replaces brittle manual processes with idempotent Kafka/Temporal orchestration pipelines, Modbus/OPC-UA industrial bridges, and private air-gapped inference.',
-      architecturePoints: [
-        'Event-driven Change Data Capture synchronizing ERP, inventory, and edge telemetry in real time.',
-        'Local private model containment guaranteeing zero sensitive enterprise data egress.',
-        'Deterministic replay queues and cryptographic transition audit trails.'
-      ],
-      recommendedAction: {
-        label: 'Review Automation & Applied Intelligence',
-        path: '/services/automation-intelligence'
-      },
-      telemetryCode: '[VERIFIED] · DIVISION 02 · EVENT ORCHESTRATION & PRIVATE INFERENCE'
-    }
-  },
-  {
-    keywords: ['field', 'fluke', 'splicing', 'cctv', 'surveillance', 'dispatch', 'break-fix'],
-    response: {
-      summary:
-        'MIHORA Field Engineering mobilizes certified engineers equipped with Fujikura fusion splicers, EXFO OTDRs, and Fluke DSX-8000 certifiers for site commissioning and 4-hour emergency restoration.',
-      architecturePoints: [
-        '4-hour emergency SLA dispatch across active metropolitan service corridors.',
-        'Bidirectional OTDR optical trace reporting and 500 MHz Cat6A copper certification.',
-        'Solar-buffered NEMA industrial surveillance, private 5G, and biometric access hardware.'
-      ],
-      recommendedAction: {
-        label: 'View Field Engineering Rigs Spec',
+        label: 'View Dispatch Roles',
         path: '/services/field-engineering'
       },
-      telemetryCode: '[VERIFIED] · DIVISION 04 · 4-HOUR SLA FIELD DISPATCH'
+      telemetryCode: 'DISPATCH ROLES · FIELD ENGINEER DISPATCH'
     }
   },
   {
-    keywords: ['sre', 'managed', '24/7', 'monitoring', 'telemetry', 'noc', 'uptime', 'maintenance', 'status'],
+    keywords: ['permanent', 'placement', 'hire', 'hiring', 'full-time', 'full time', 'long-term role', 'recruit'],
     response: {
       summary:
-        '24/7 Managed Technology & SRE operates out of synchronized watchdesks at our US Command Hub and US Hub (UTC-5), delivering sub-15-minute P1 containment and 99.999% uptime orchestration.',
+        'Permanent Roles is MIHORA\'s permanent placement service for IT support and field engineering positions — desktop support, help-desk, network support, IT technician, and field engineering roles in the United States.',
       architecturePoints: [
-        'Unified Prometheus/OpenTelemetry observability across Layer 1 optical sensors through Layer 9 APIs.',
-        'Zero-downtime CVE firmware patching with pre-patch snapshots and canary verification.',
-        'Live hub status and 90-day uptime telemetry available publicly on the Status portal.'
+        'Matching starts from your stated role: duties, location, working pattern, and must-have skills.',
+        'Dispatched engineer cover can be discussed while a permanent hire is arranged, subject to availability in the area.',
+        'Email hr@mihora.tech with the role and location to start.',
       ],
       recommendedAction: {
-        label: 'Discover 24/7 Managed SRE Spec',
+        label: 'View Permanent Roles',
+        path: '/services/digital-engineering'
+      },
+      telemetryCode: 'PERMANENT ROLES · IT PLACEMENT'
+    }
+  },
+  {
+    keywords: ['help desk', 'help-desk', 'desktop', 'workstation', 'end-user', 'end user', 'peripheral'],
+    response: {
+      summary:
+        'MIHORA provides help-desk and desktop support staffing: an engineer dispatched onsite for workstation and end-user issues, cover for busy periods, or a permanent help-desk role.',
+      architecturePoints: [
+        'Onsite desktop troubleshooting, workstation setup and refresh support, account and access help, and peripheral issues.',
+        'Single visit, cover period, project staffing, or permanent placement — state which you need.',
+        'Email dispatch@mihora.tech with the site location and requirement.',
+      ],
+      recommendedAction: {
+        label: 'View Help Desk & Desktop Support',
+        path: '/services/automation-intelligence'
+      },
+      telemetryCode: 'IT SUPPORT · HELP DESK & DESKTOP'
+    }
+  },
+  {
+    keywords: ['network', 'connectivity', 'switch', 'port', 'patching', 'wi-fi', 'wifi', 'internet down'],
+    response: {
+      summary:
+        'Network support staffing covers the hands-on side of site connectivity: connectivity troubleshooting, port and patching tasks, equipment checks and swaps, and smart-hands work under your team\'s direction.',
+      architecturePoints: [
+        'A related network support engineer available in the area is dispatched to the site.',
+        'Availability is confirmed per request before anything is agreed.',
+        'Long-term network support roles can also be filled permanently via hr@mihora.tech.',
+      ],
+      recommendedAction: {
+        label: 'View Network Support Staffing',
+        path: '/services/physical-infrastructure'
+      },
+      telemetryCode: 'IT SUPPORT · NETWORK SUPPORT'
+    }
+  },
+  {
+    keywords: ['project', 'rollout', 'refresh', 'office move', 'cover', 'temporary', 'contract staffing', 'busy period'],
+    response: {
+      summary:
+        'IT Support & Project Staffing matches engineers to defined projects and cover periods — workstation rollouts and refreshes, office move support, and busy-period help-desk capacity in the United States.',
+      architecturePoints: [
+        'Engineers are matched to the stated project, sites, and skills for the period needed.',
+        'If the need continues beyond the project, permanent placement can be discussed.',
+        'Email support@mihora.tech with the project, sites, and timing.',
+      ],
+      recommendedAction: {
+        label: 'View IT Support & Project Staffing',
         path: '/services/managed-sre'
       },
-      telemetryCode: '[VERIFIED] · DIVISION 05 · FOLLOW-THE-SUN LONDON & US HUB SRE'
+      telemetryCode: 'IT SUPPORT · PROJECT STAFFING'
     }
   },
   {
-    keywords: ['partner', 'partnership', 'peering', 'colocation', 'alliance', 'oem', 'carrier'],
+    keywords: ['how', 'process', 'methodology', 'steps', 'workflow', 'work with', 'get started', 'request'],
     response: {
       summary:
-        'MIHORA.TECH collaborates with Tier-1 optical carriers, Internet Exchange Points (IXPs), sovereign colocation operators, and industrial hardware OEMs across North America and global corridors.',
+        'Working with MIHORA is requirement-led: you state the IT support requirement and location, MIHORA checks for a related engineer available in the area, confirms availability, and dispatches them onsite — or matches candidates for a permanent role.',
       architecturePoints: [
-        'BGP peering, dark fiber cross-connect provisioning, and submarine cable terrestrial backhaul.',
-        'Joint enterprise delivery alliances for multi-jurisdiction infrastructure turnkeys.',
-        'Direct engineering review for hardware qualification and colocation cage deployments.'
+        'Step 1: State the requirement, site location, and timing (dispatch@mihora.tech, or hr@mihora.tech for permanent roles).',
+        'Step 2: MIHORA checks engineer availability in the area and confirms next steps.',
+        'Step 3: The engineer attends onsite, or permanent-role introductions are coordinated.',
       ],
       recommendedAction: {
-        label: 'Explore Strategic Partnerships',
+        label: 'View How It Works',
+        path: '/how-it-works'
+      },
+      telemetryCode: 'PROCESS · REQUIREMENT-LED DISPATCH'
+    }
+  },
+  {
+    keywords: ['case', 'scenario', 'example', 'examples', 'engagement', 'illustrative'],
+    response: {
+      summary:
+        'The engagement scenarios on this site are illustrative examples of how dispatch, permanent placement, and project staffing work. They are not named clients, testimonials, or measured results.',
+      architecturePoints: [
+        'Illustrative dispatch scenario: a site states a desktop support requirement and an engineer in the area attends onsite.',
+        'Illustrative permanent scenario: a recurring help-desk need is filled as a long-term role.',
+        'Illustrative project scenario: engineers support a workstation refresh across stated sites.',
+      ],
+      recommendedAction: {
+        label: 'View Engagement Scenarios',
+        path: '/case-studies'
+      },
+      telemetryCode: 'SCENARIOS · ILLUSTRATIVE EXAMPLES'
+    }
+  },
+  {
+    keywords: ['contact', 'email', 'reach', 'phone', 'talk', 'enquiry', 'inquiry'],
+    response: {
+      summary:
+        'MIHORA publishes three email addresses: dispatch@mihora.tech for field engineer dispatch and staffing requirements, support@mihora.tech for IT support enquiries, and hr@mihora.tech for permanent roles and applications.',
+      architecturePoints: [
+        'Dispatch requirements: dispatch@mihora.tech — include the requirement, site location, and timing.',
+        'IT support and project staffing: support@mihora.tech.',
+        'Permanent roles and applications: hr@mihora.tech.',
+      ],
+      recommendedAction: {
+        label: 'Contact MIHORA',
+        path: '/contact'
+      },
+      telemetryCode: 'CONTACT · DISPATCH / SUPPORT / HR'
+    }
+  },
+  {
+    keywords: ['career', 'careers', 'job', 'jobs', 'apply', 'application', 'work for', 'join'],
+    response: {
+      summary:
+        'Engineers interested in dispatch or permanent IT support roles can contact hr@mihora.tech. MIHORA\'s work is field engineer dispatch, permanent IT placement, and IT support staffing in the United States.',
+      architecturePoints: [
+        'Dispatch roles attend client sites for stated IT support requirements.',
+        'Permanent roles cover desktop, help-desk, network support, and field engineering positions.',
+        'Email hr@mihora.tech to apply or ask about current roles.',
+      ],
+      recommendedAction: {
+        label: 'View Careers',
+        path: '/careers'
+      },
+      telemetryCode: 'CAREERS · DISPATCH & PERMANENT ROLES'
+    }
+  },
+  {
+    keywords: ['partner', 'partnership', 'partnerships', 'collaborate', 'alliance'],
+    response: {
+      summary:
+        'Partnership enquiries related to IT support staffing, field engineer dispatch, or permanent placement can be sent to dispatch@mihora.tech with a short description of the requirement.',
+      architecturePoints: [
+        'Staffing and dispatch partnerships start from a stated requirement and location.',
+        'Permanent placement enquiries go to hr@mihora.tech.',
+        'No partnership is claimed on this site unless it is confirmed directly with MIHORA.',
+      ],
+      recommendedAction: {
+        label: 'View Partnerships',
         path: '/partnerships'
       },
-      telemetryCode: '[VERIFIED] · ECOSYSTEM ALLIANCES · CARRIER & COLOCATION PEERING'
+      telemetryCode: 'PARTNERSHIPS · STAFFING & DISPATCH'
     }
   },
   {
-    keywords: ['resource', 'resources', 'docs', 'documentation', 'manual', 'specification', 'codex', 'standards'],
+    keywords: ['resource', 'resources', 'docs', 'documentation', 'guide', 'guides', 'faq', 'question'],
     response: {
       summary:
-        'The MIHORA Knowledge Hub & Systems Codex publishes verified fiber optical loss standards (TIA-568-D), Uptime Tier downtime calculations, whitepaper citations, and full 9-Layer engineering manuals.',
+        'MIHORA resources explain how dispatch roles, permanent placement, and IT support staffing work, what to include in a requirement, and how availability is confirmed per request.',
       architecturePoints: [
-        'Complete OTDR splice loss reference tables and power/cooling PUE sizing benchmarks.',
-        'Downloadable Architecture Spec Sheets and formal BibTeX/DOI technical paper citations.',
-        'Direct links to the interactive RFP Specifier and Subsea Optical Fiber Explorer.'
+        'Dispatch guide: what to state — requirement, site location, timing, and site access details.',
+        'Permanent roles guide: duties, location, working pattern, and must-have skills.',
+        'Contact dispatch@mihora.tech, support@mihora.tech, or hr@mihora.tech for anything not covered.',
       ],
       recommendedAction: {
-        label: 'Open Engineering Knowledge Hub',
+        label: 'Open Resources',
         path: '/resources'
       },
-      telemetryCode: '[VERIFIED] · OPEN STANDARDS & ARCHITECTURAL REFERENCE HUB'
+      telemetryCode: 'RESOURCES · DISPATCH & PLACEMENT GUIDES'
     }
   },
   {
-    keywords: ['faq', 'question', 'questions', 'what is mihora', 'about mihora', 'info', 'help'],
+    keywords: ['security', 'privacy', 'confidential', 'site access', 'trust', 'data'],
     response: {
       summary:
-        'MIHORA.TECH (Private) Limited is a sovereign systems engineering and physical infrastructure company founded by M. Matti ul Hasnain and Omema Iqbal, headquartered across our US Command Hub.',
+        'For dispatched and placed engineers, site access and confidentiality expectations are agreed as part of the stated requirement before an engineer attends. Share only the access details needed for the task.',
       architecturePoints: [
-        'Founded by M. Matti ul Hasnain (Principal Systems Architect) & Omema Iqbal (Operations Director).',
-        'Dual command centers providing 24/7 follow-the-sun SRE and physical field dispatch.',
-        'Unified accountability across bare-metal datacenters, optical networks, and enterprise software.'
+        'State site access requirements when you send the dispatch requirement.',
+        'Engineers work to the task and access scope agreed for the visit or role.',
+        'Questions about handling of your information: support@mihora.tech.',
       ],
       recommendedAction: {
-        label: 'View Verified Entity FAQs',
-        path: '/faq'
-      },
-      telemetryCode: '[VERIFIED] · OFFICIAL ENTITY KNOWLEDGE BASE'
-    }
-  },
-  {
-    keywords: ['security', 'zero trust', 'hsm', 'iso', 'gdpr', 'diode', 'encryption', 'compliance'],
-    response: {
-      summary:
-        'MIHORA Security enforces zero-trust isolation across every layer: biometric cabinet access, FIPS 140-3 client-owned HSM key custody, TPM 2.0 measured boot, unidirectional optical SCADA diodes, and ISO 27001 / GDPR residency governance.',
-      architecturePoints: [
-        '100% client cryptographic custody of root TLS, Git repos, and Terraform infrastructure state.',
-        'Unidirectional optical diodes isolate critical telemetry zones from inbound IP attacks.',
-        'Air-gapped on-premise LLM inference guarantees zero proprietary data egress.'
-      ],
-      recommendedAction: {
-        label: 'Inspect Zero-Trust Security Center',
+        label: 'View Security & Trust',
         path: '/security'
       },
-      telemetryCode: '[VERIFIED] · ZERO-TRUST SECURITY & COMPLIANCE CENTER'
+      telemetryCode: 'TRUST · SITE ACCESS & CONFIDENTIALITY'
     }
   },
   {
-    keywords: ['calculator', 'tool', 'tools', 'sla math', 'loss budget', 'tco', 'compare', 'vs cloud'],
+    keywords: ['tool', 'tools', 'builder', 'calculator', 'estimate', 'compare', 'comparison'],
     response: {
       summary:
-        'The MIHORA Engineering Workbench provides live interactive calculators for 99.999% SLA downtime budgets, TIA-568-D optical fiber link attenuation, and 5-year sovereign hardware vs. hyperscale cloud egress TCO.',
+        'The dispatch request builder on the Solutions page helps you set out a requirement — engagement type, sites, engineers, and skill focus — and prepare an email to dispatch@mihora.tech. It does not confirm availability or pricing.',
       architecturePoints: [
-        'Compute permitted annual/monthly minutes and outage risk down to 99.999%.',
-        'Estimate total optical dB budgets at 1310nm/1550nm across splices and connectors.',
-        'Evaluate trade-offs across custody models on our Sovereign vs. Hyperscale Comparison guide.'
+        'Availability of a related engineer in the area is confirmed per request after you send the requirement.',
+        'Permanent role requirements go to hr@mihora.tech.',
+        'IT support and project staffing enquiries go to support@mihora.tech.',
       ],
       recommendedAction: {
-        label: 'Open Engineering Calculators',
-        path: '/tools'
+        label: 'Open Dispatch Request Builder',
+        path: '/solutions/#requirement-builder'
       },
-      telemetryCode: '[VERIFIED] · OPEN ENGINEERING WORKBENCH & CALCULATORS'
+      telemetryCode: 'TOOLS · DISPATCH REQUEST BUILDER'
     }
-  }
+  },
+  {
+    keywords: ['faq', 'what is mihora', 'about mihora', 'about', 'info', 'help', 'company'],
+    response: {
+      summary:
+        'MIHORA.TECH is a service-based B2B company in the United States focused on field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees. Engineers are people dispatched to stated requirements, not a product.',
+      architecturePoints: [
+        'Dispatch Roles: state the requirement; a related engineer available in the area attends onsite.',
+        'Permanent Roles: long-term IT support and field engineering placement.',
+        'IT Support: desktop, help-desk, network support, and project staffing.',
+      ],
+      recommendedAction: {
+        label: 'View FAQs',
+        path: '/faq'
+      },
+      telemetryCode: 'COMPANY · DISPATCH, PERMANENT & IT SUPPORT'
+    }
+  },
 ];
 
 export function queryAIEngine(prompt: string): AIResponse {
@@ -262,16 +279,17 @@ export function queryAIEngine(prompt: string): AIResponse {
   }
 
   return {
-    summary: `MIHORA.TECH—co-founded by M. Matti ul Hasnain and Omema Iqbal—engineers bespoke software systems, physical datacenter backbones, and 24/7 telemetry pipelines tailored to your operational constraints.`,
+    summary:
+      'MIHORA.TECH is a service-based B2B company focused on field engineer dispatch, permanent IT role placement, and IT support staffing in the United States, with 180 dispatch employees. State your IT support requirement and location, and MIHORA checks for a related engineer available in the area.',
     architecturePoints: [
-      'Full 9-Layer stack accountability spanning physical optics through distributed cloud APIs.',
-      'Reproducible Infrastructure-as-Code, Fluke/OTDR hardware certification, and source custody.',
-      'Dual-hub operational oversight from our US Command Hub.'
+      'Dispatch Roles: break-fix visits, smart-hands tasks, desktop and network support onsite — dispatch@mihora.tech.',
+      'Permanent Roles: long-term IT support and field engineering placement — hr@mihora.tech.',
+      'IT Support: help-desk, desktop, network support, and project staffing — support@mihora.tech.',
     ],
     recommendedAction: {
-      label: 'Schedule Architecture Consultation',
-      path: '/contact'
+      label: 'Contact MIHORA',
+      path: '/contact',
     },
-    telemetryCode: '[VERIFIED] · ARCHITECTURE SEARCH ENGINE · MIHORA.TECH'
+    telemetryCode: 'MIHORA.TECH · DISPATCH, PERMANENT & IT SUPPORT',
   };
 }

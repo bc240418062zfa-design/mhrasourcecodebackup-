@@ -10,13 +10,14 @@ import {
 } from '../components/MotionPrimitives';
 import { playUiChime } from '../utils/audio';
 import { VISUAL_ASSETS } from '../assets/visuals';
-import { CONTACT_EMAILS } from '../config/contact';
 
 interface ContactFormData {
   fullName: string;
   email: string;
   organization: string;
   discipline: string;
+  skill: string;
+  locationArea: string;
   budget: string;
   message: string;
 }
@@ -25,8 +26,10 @@ const INITIAL_FORM: ContactFormData = {
   fullName: '',
   email: '',
   organization: '',
-  discipline: 'Digital Engineering',
-  budget: '$25,000 - $100,000',
+  discipline: 'Dispatch Role',
+  skill: '',
+  locationArea: '',
+  budget: 'Planned',
   message: '',
 };
 
@@ -63,7 +66,7 @@ export default function Contact() {
     <div className="flex flex-col w-full">
       <SEOHead canonicalPath="/contact" />
 
-      {/* Obsidian Dispatch Hero Header */}
+      {/* Dispatch & Staffing Hero Header */}
       <section className="w-full obsidian-band obsidian-grid border-b border-white/10 py-14 lg:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-6">
           <Breadcrumbs items={[{ label: 'Contact & Dispatch' }]} />
@@ -73,32 +76,32 @@ export default function Contact() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Shield size={14} />
-                  <span>US Command Hub Architectural Dispatch</span>
+                  <span>Dispatch &amp; Staffing · United States</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline text-3xl sm:text-5xl text-white tracking-tight leading-[1.08] font-extrabold">
-                  Initiate Sovereign Engineering Contact
+                  Request a Dispatch Engineer or IT Support
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  Submit architectural RFPs, schedule physical infrastructure audits, or engage our US Command Hub US Command Hub engineering leads for mission-critical systems deployment.
+                  Tell us the IT support requirement, the skill needed, and the location area. MIHORA dispatches a related engineer available in the area onsite, and also supports permanent placement and IT support roles.
                 </p>
               </Reveal>
             </div>
 
             <div className="lg:col-span-4 grid grid-cols-2 divide-x divide-white/15 border border-white/15 bg-black/35 rounded-xl overflow-hidden">
               <div className="p-4">
-                <div className="text-[11px] font-mono uppercase text-slate-400">Intake Response</div>
+                <div className="text-[11px] font-mono uppercase text-slate-400">Dispatch Employees</div>
                 <div className="font-headline text-2xl font-extrabold text-amber-400 mt-0.5 tabular-nums">
-                  &lt; 2 Hours
+                  180
                 </div>
               </div>
               <div className="p-4">
-                <div className="text-[11px] font-mono uppercase text-slate-400">Emergency Rig</div>
+                <div className="text-[11px] font-mono uppercase text-slate-400">Service Focus</div>
                 <div className="font-headline text-2xl font-extrabold text-white mt-0.5 tabular-nums">
-                  4 Hours
+                  United States
                 </div>
               </div>
             </div>
@@ -115,13 +118,13 @@ export default function Contact() {
                 <div className="relative h-28 w-full overflow-hidden border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.commandStudio}
-                    alt="MIHORA.TECH US Command Hub global headquarters"
+                    alt="MIHORA dispatch field engineer supporting a client onsite in the United States"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                     <span className="absolute bottom-2 left-5 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                      US-EAST-01 &middot; US Command Headquarters
+                      United States &middot; Onsite at Client Sites
                     </span>
                   </div>
                 </div>
@@ -129,13 +132,13 @@ export default function Contact() {
                   <MapPin className="text-primary mt-0.5 shrink-0" size={22} />
                   <div className="space-y-1">
                     <div className="font-mono text-[11px] text-primary uppercase tracking-wider font-semibold">
-                      US Command Headquarters · US Eastern Time
+                      Dispatch Roles · United States
                     </div>
                     <h2 className="font-headline text-base text-on-surface font-bold">
-                      United States Command Hub
+                      Field Engineer Dispatch
                     </h2>
                     <p className="text-sm text-on-surface-variant">
-                      the US Command Hub — Strategic Delivery, Enterprise Architecture &amp; global Operations
+                      A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite at the client site.
                     </p>
                     <p className="font-mono text-[11px] text-on-surface-variant pt-0.5 tabular-nums">
                       United States
@@ -148,13 +151,13 @@ export default function Contact() {
                 <div className="relative h-28 w-full overflow-hidden border-b border-outline/15">
                   <img
                     src={VISUAL_ASSETS.systemsEngineeringHub}
-                    alt="MIHORA.TECH US Hub Systems Architecture and Optical Hub"
+                    alt="MIHORA IT support engineer assisting a client onsite in the United States"
                     className="w-full h-full object-cover"
                   />
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                     <span className="absolute bottom-2 left-5 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                      US-01 &middot; Core US Hub
+                      United States &middot; Permanent &amp; IT Support
                     </span>
                   </div>
                 </div>
@@ -162,16 +165,16 @@ export default function Contact() {
                   <MapPin className="text-primary mt-0.5 shrink-0" size={22} />
                   <div className="space-y-1">
                     <div className="font-mono text-[11px] text-primary uppercase tracking-wider font-semibold">
-                      United States (US) &amp; R&amp;D Center · UTC-5
+                      Permanent Roles &amp; IT Support · United States
                     </div>
                     <h2 className="font-headline text-base text-on-surface font-bold">
-                      US Hub
+                      Permanent Placement &amp; IT Support
                     </h2>
                     <p className="text-sm text-on-surface-variant">
-                      Core Systems Architecture, Simulation Labs &amp; 24/7 SRE Telemetry
+                      Permanent placement for IT roles, plus help desk, desktop support, and network support matched to the stated requirement.
                     </p>
                     <p className="font-mono text-[11px] text-on-surface-variant pt-0.5 tabular-nums">
-                      Systems Architecture & Optical Labs
+                      United States
                     </p>
                   </div>
                 </div>
@@ -180,9 +183,9 @@ export default function Contact() {
               <SpotlightSurface className="surface-card p-6 rounded-2xl flex gap-4 items-start">
                 <Globe className="text-primary mt-0.5 shrink-0" size={22} />
                 <div className="space-y-1">
-                  <h2 className="font-headline text-base text-on-surface font-bold">Global Field Deployments</h2>
+                  <h2 className="font-headline text-base text-on-surface font-bold">How Dispatch Works</h2>
                   <p className="text-sm text-on-surface-variant">
-                    Active field engineering teams operating across the APAC, North America, and global corridors.
+                    State the role type, skill, location area, and urgency in the brief, and MIHORA reviews the requirement against engineers available in the area.
                   </p>
                 </div>
               </SpotlightSurface>
@@ -192,23 +195,27 @@ export default function Contact() {
                 <div className="space-y-1">
                   <h2 className="font-headline text-base text-on-surface font-bold">Direct Contact Directory</h2>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 font-mono text-sm pt-1">
-                    {CONTACT_EMAILS.map((entry) => (
-                      <li key={entry.address}>
-                        <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">{entry.label} · {entry.purpose}</span>
-                        <a href={`mailto:${entry.address}`} className="text-primary hover:underline font-semibold break-all">
-                          {entry.address}
-                        </a>
-                      </li>
-                    ))}
                     <li>
-                      <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">Dispatch · Emergency field SLA</span>
-                      <a href="mailto:dispatch@mihora.tech" className="text-secondary hover:underline font-semibold break-all">
+                      <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">Dispatch · Dispatch &amp; staffing requests</span>
+                      <a href="mailto:dispatch@mihora.tech" className="text-primary hover:underline font-semibold break-all">
                         dispatch@mihora.tech
+                      </a>
+                    </li>
+                    <li>
+                      <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">Support · IT support enquiries</span>
+                      <a href="mailto:support@mihora.tech" className="text-primary hover:underline font-semibold break-all">
+                        support@mihora.tech
+                      </a>
+                    </li>
+                    <li>
+                      <span className="block text-[11px] uppercase tracking-wider text-on-surface-variant">HR · Careers &amp; HR</span>
+                      <a href="mailto:dispatch@mihora.tech" className="text-primary hover:underline font-semibold break-all">
+                        hr@mihora.tech
                       </a>
                     </li>
                   </ul>
                   <p className="font-mono text-[11px] text-on-surface-variant pt-0.5">
-                    Encrypted intake · P99 response window &lt; 2 business hours
+                    Dispatch requests: dispatch@mihora.tech · Support: support@mihora.tech · Careers: hr@mihora.tech
                   </p>
                 </div>
               </SpotlightSurface>
@@ -223,32 +230,40 @@ export default function Contact() {
                     </div>
                     <div className="space-y-2">
                       <span className="font-mono text-xs text-primary font-semibold tracking-widest uppercase">
-                        Transmission Acknowledged
+                        Request Brief Noted
                       </span>
                       <h2 className="font-headline text-2xl sm:text-3xl text-on-surface font-extrabold">
-                        Dispatch Logged Successfully
+                        Thank You — Brief Received
                       </h2>
                       <p className="text-sm sm:text-base text-on-surface-variant max-w-md">
-                        Your inquiry has been registered with our central architecture queue. An engineering lead will review your requirements directly.
+                        Your dispatch and staffing brief has been noted. For a dispatch request, you can also email the same details to dispatch@mihora.tech so the dispatch team receives them directly.
                       </p>
                     </div>
 
                     <div className="w-full max-w-md bg-surface-container-low p-5 rounded-xl font-mono text-xs text-left space-y-2 border border-outline/20">
                       <div className="flex justify-between">
-                        <span className="text-on-surface-variant">Ticket Reference:</span>
+                        <span className="text-on-surface-variant">Reference:</span>
                         <span className="text-primary font-bold">{ticketId}</span>
                       </div>
                       <div className="flex justify-between">
                         <span className="text-on-surface-variant">Organization:</span>
-                        <span className="text-on-surface">{formData.organization || 'Proprietary'}</span>
+                        <span className="text-on-surface">{formData.organization || 'Not provided'}</span>
                       </div>
                       <div className="flex justify-between">
-                        <span className="text-on-surface-variant">Discipline:</span>
+                        <span className="text-on-surface-variant">Role Type:</span>
                         <span className="text-secondary font-semibold">{formData.discipline}</span>
                       </div>
                       <div className="flex justify-between">
-                        <span className="text-on-surface-variant">SLA Status:</span>
-                        <span className="text-emerald-600 dark:text-emerald-400 font-semibold">Queued · Active Review</span>
+                        <span className="text-on-surface-variant">Skill:</span>
+                        <span className="text-on-surface">{formData.skill || 'Not provided'}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-on-surface-variant">Location Area:</span>
+                        <span className="text-on-surface">{formData.locationArea || 'Not provided'}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-on-surface-variant">Urgency:</span>
+                        <span className="text-emerald-600 dark:text-emerald-400 font-semibold">{formData.budget}</span>
                       </div>
                     </div>
 
@@ -259,14 +274,14 @@ export default function Contact() {
                         type="button"
                       >
                         <RefreshCw size={15} />
-                        <span>Transmit Another Brief</span>
+                        <span>Submit Another Brief</span>
                       </button>
                       <a
                         href="mailto:hr@mihora.tech"
                         className="inline-flex items-center gap-2 px-5 py-2.5 btn-primary-gradient text-xs font-semibold uppercase tracking-wider rounded-lg transition-all"
                       >
                         <Terminal size={15} />
-                        <span>Email HQ Directly</span>
+                        <span>Email Dispatch Directly</span>
                       </a>
                     </div>
                   </div>
@@ -275,10 +290,10 @@ export default function Contact() {
                     <div className="border-b border-outline/20 pb-4 flex items-center justify-between">
                       <div>
                         <span className="font-mono text-xs text-primary tracking-wider uppercase font-semibold">
-                          Engineering Intake Protocol
+                          Dispatch &amp; Staffing Intake
                         </span>
                         <h2 className="font-headline text-xl sm:text-2xl text-on-surface font-extrabold mt-0.5">
-                          Dispatch Architectural Brief
+                          Dispatch &amp; Staffing Request Brief
                         </h2>
                       </div>
                       <Shield className="text-primary w-6 h-6 hidden sm:block shrink-0" />
@@ -296,14 +311,14 @@ export default function Contact() {
                           required
                           value={formData.fullName}
                           onChange={handleChange}
-                          placeholder="Lead Engineer or Executive"
+                          placeholder="Your name"
                           className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
                         />
                       </div>
 
                       <div className="space-y-1.5">
                         <label htmlFor="contact-email" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
-                          Corporate / Work Email *
+                          Work Email *
                         </label>
                         <input
                           id="contact-email"
@@ -321,7 +336,7 @@ export default function Contact() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div className="space-y-1.5">
                         <label htmlFor="contact-organization" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
-                          Enterprise / Organization
+                          Company / Organization
                         </label>
                         <input
                           id="contact-organization"
@@ -329,14 +344,14 @@ export default function Contact() {
                           name="organization"
                           value={formData.organization}
                           onChange={handleChange}
-                          placeholder="Entity or Project Name"
+                          placeholder="Company or organization name"
                           className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
                         />
                       </div>
 
                       <div className="space-y-1.5">
                         <label htmlFor="discipline-select" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
-                          Primary Discipline
+                          Role Type
                         </label>
                         <select
                           id="discipline-select"
@@ -345,19 +360,50 @@ export default function Contact() {
                           onChange={handleChange}
                           className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
                         >
-                          <option value="Digital Engineering">Digital Engineering &amp; Microservices</option>
-                          <option value="Automation & AI">Automation &amp; AI Workflows</option>
-                          <option value="Physical Infrastructure">Physical Infrastructure &amp; Servers</option>
-                          <option value="Field Engineering">Field Engineering &amp; Cabling</option>
-                          <option value="Managed Tech">Managed Tech &amp; 24/7 SRE</option>
-                          <option value="Bespoke R&D">Bespoke Protocol / R&amp;D Rig</option>
+                          <option value="Dispatch Role">Dispatch Role — field engineer onsite</option>
+                          <option value="Permanent Role">Permanent Role — permanent placement</option>
+                          <option value="IT Support">IT Support — help desk / desktop / network</option>
                         </select>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div className="space-y-1.5">
+                        <label htmlFor="contact-skill" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
+                          Skill Required *
+                        </label>
+                        <input
+                          id="contact-skill"
+                          type="text"
+                          name="skill"
+                          required
+                          value={formData.skill}
+                          onChange={handleChange}
+                          placeholder="e.g. Desktop support, network support"
+                          className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
+                        />
+                      </div>
+
+                      <div className="space-y-1.5">
+                        <label htmlFor="contact-locationArea" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
+                          Location Area *
+                        </label>
+                        <input
+                          id="contact-locationArea"
+                          type="text"
+                          name="locationArea"
+                          required
+                          value={formData.locationArea}
+                          onChange={handleChange}
+                          placeholder="City / area in the United States"
+                          className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
+                        />
                       </div>
                     </div>
 
                     <div className="space-y-1.5">
                       <label htmlFor="budget-select" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
-                        Target Investment / Scope Scale
+                        Urgency
                       </label>
                       <select
                         id="budget-select"
@@ -366,16 +412,16 @@ export default function Contact() {
                         onChange={handleChange}
                         className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors"
                       >
-                        <option value="< $25,000">&lt; $25,000 (Targeted Module / Audit)</option>
-                        <option value="$25,000 - $100,000">$25,000 - $100,000 (Core Subsystem)</option>
-                        <option value="$100,000 - $500,000">$100,000 - $500,000 (Multi-Site Rollout)</option>
-                        <option value="$500,000+">$500,000+ (Sovereign Infrastructure Overhaul)</option>
+                        <option value="Urgent">Urgent — support needed as soon as possible</option>
+                        <option value="Soon">Soon — support needed in the near term</option>
+                        <option value="Planned">Planned — upcoming requirement</option>
+                        <option value="Exploring">Exploring — discussing options first</option>
                       </select>
                     </div>
 
                     <div className="space-y-1.5">
                       <label htmlFor="contact-message" className="text-xs uppercase font-mono font-semibold text-on-surface-variant block">
-                        Technical Architecture Requirements / Scope *
+                        Requirement Description *
                       </label>
                       <textarea
                         id="contact-message"
@@ -384,14 +430,14 @@ export default function Contact() {
                         rows={4}
                         value={formData.message}
                         onChange={handleChange}
-                        placeholder="Outline technical bottlenecks, data volume, physical site locations, existing stack, and operational timeline constraints..."
+                        placeholder="Describe the IT support requirement, the client site, the tasks involved, and any timing details..."
                         className="w-full bg-surface-container-low border border-outline/25 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none transition-colors resize-none"
                       />
                     </div>
 
                     <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
                       <div className="font-mono text-xs text-on-surface-variant">
-                        Dispatch SLA: <span className="text-primary font-semibold">P99 &lt; 2 Business Hours</span>
+                        Dispatch requests: <span className="text-primary font-semibold">dispatch@mihora.tech</span>
                       </div>
                       <MagneticWrapper className="w-full sm:w-auto">
                         <button
@@ -402,12 +448,12 @@ export default function Contact() {
                           {formStatus === 'submitting' ? (
                             <>
                               <RefreshCw size={15} className="animate-spin" />
-                              <span>Transmitting...</span>
+                              <span>Sending...</span>
                             </>
                           ) : (
                             <>
                               <Send size={15} />
-                              <span>Transmit Dispatch</span>
+                              <span>Submit Request</span>
                             </>
                           )}
                         </button>

@@ -8,14 +8,14 @@ import { VISUAL_ASSETS } from '../assets/visuals';
 
 const OFFICIAL_CITATIONS = [
   {
-    id: 'entity-bio',
-    title: 'Standard Corporate Boilerplate (For Directories & Press)',
-    text: 'MIHORA.TECH (MIHORA.TECH (PRIVATE) LIMITED) is an international sovereign systems engineering and physical datacenter infrastructure firm co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). Operating synchronized command hubs at our US Command Hub (the US Command Hub, ) and our US Hub, MIHORA delivers full-lifecycle Go/TypeScript software platforms, OS2 optical fiber construction, industrial SCADA automation, and 24/7 SRE operations.',
+    id: 'company-description',
+    title: 'Standard Company Description (For Directories & Press)',
+    text: 'MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States, co-founded by M. Matti ul Hasnain and Omema Iqbal. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, including help desk, desktop, and network support, with 180 dispatch employees. Dispatch requests: dispatch@mihora.tech. Support: support@mihora.tech. HR: hr@mihora.tech.',
   },
   {
-    id: 'optical-bibtex',
-    title: 'BibTeX Citation · TIA-568-D & Core-Alignment Optical Tolerances',
-    text: `@techreport{mihora2026optical,\n  author = {M. Matti ul Hasnain and Omema Iqbal},\n  title = {Empirical Optical Link Budgeting and Sub-0.03 dB Fusion Splicing Standards},\n  institution = {MIHORA.TECH R\\&D Labs},\n  year = {2026},\n  url = {https://mihora.tech/resources/}\n}`,
+    id: 'company-focus',
+    title: 'Short Company Focus Summary',
+    text: 'MIHORA — dispatch roles, permanent placement, and IT support for business clients in the United States. Field engineers are dispatched onsite to client sites based on the stated requirement, skill, location area, and urgency. Website: https://mihora.tech',
   },
 ];
 
@@ -32,8 +32,8 @@ export default function Press() {
   return (
     <div className="flex flex-col w-full">
       <SEOHead
-        title="Press Kit, Verified Factsheet & Technical Citations | MIHORA.TECH"
-        description="Official brand assets, verified company factsheet, executive biographies for M. Matti ul Hasnain and Omema Iqbal, and technical reference citations for press and industry directories."
+        title="Press & Company Information | MIHORA"
+        description="Company information for MIHORA, a service-based B2B dispatch, staffing, and IT support company in the United States: company focus, leadership, and contact details for press and directories."
         canonicalPath="/press"
       />
 
@@ -44,21 +44,20 @@ export default function Press() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-primary font-semibold">
                   <Newspaper size={14} />
-                  <span>Press, Media &amp; Directory Reference</span>
+                  <span>Press &amp; Company Information</span>
                 </div>
               </Reveal>
 
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-4xl sm:text-5xl text-on-surface tracking-tight leading-[1.08]">
-                  Verified Entity Factsheet, Brand Assets &amp; Reference Citations
+                  Company Focus &amp; Contact Information
                 </h1>
               </MaskTextReveal>
 
               <Reveal delay={0.12}>
                 <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
-                  Canonical corporate profile, leadership portraits, SVG vector marks, and citable open
-                  standards documentation for journalists, engineering researchers, and enterprise
-                  procurement registries.
+                  A plain summary of what MIHORA does, who leads it, and how to reach the right team —
+                  for journalists, directories, and anyone checking the company focus.
                 </p>
               </Reveal>
             </div>
@@ -66,13 +65,13 @@ export default function Press() {
               <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-outline/25 shadow-lg">
                 <img
                   src={VISUAL_ASSETS.commandStudio}
-                  alt="MIHORA.TECH US Command Hub Engineering Headquarters"
+                  alt="MIHORA dispatch field engineer supporting a client onsite in the United States"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                   <span className="absolute bottom-3 left-4 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                    Official Brand &amp; Entity Press Kit
+                    Company Information
                   </span>
                 </div>
               </div>
@@ -81,23 +80,26 @@ export default function Press() {
         </div>
       </section>
 
-      {/* Corporate Verification Grid */}
+      {/* Company Information Grid */}
       <section className="w-full bg-surface py-14 lg:py-20 border-b border-outline/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-5 surface-card rounded-2xl p-7 space-y-4">
               <div className="font-mono text-xs font-bold uppercase text-primary">
-                Canonical Entity Record
+                Company Record
               </div>
               <dl className="divide-y divide-outline/15 text-sm">
                 {[
-                  { k: 'Legal Entity', v: 'MIHORA.TECH (PRIVATE) LIMITED' },
-                  { k: 'Canonical Domain', v: 'https://mihora.tech' },
-                  { k: 'Co-Founder & Principal Architect', v: 'M. Matti ul Hasnain' },
+                  { k: 'Company', v: 'MIHORA' },
+                  { k: 'Website', v: 'https://mihora.tech' },
+                  { k: 'Co-Founder', v: 'M. Matti ul Hasnain' },
                   { k: 'Co-Founder & Operations Director', v: 'Omema Iqbal' },
-                  { k: 'US Command Hub', v: 'United States' },
-                  { k: 'US Hub', v: 'Systems Architecture & Optical Labs' },
-                  { k: 'Press & Executive Contact', v: 'hr@mihora.tech' },
+                  { k: 'Focus', v: 'Dispatch Roles, Permanent Placement & IT Support' },
+                  { k: 'Service Area', v: 'United States' },
+                  { k: 'Dispatch Employees', v: '180' },
+                  { k: 'Dispatch Contact', v: 'dispatch@mihora.tech' },
+                  { k: 'Support Contact', v: 'support@mihora.tech' },
+                  { k: 'HR Contact', v: 'hr@mihora.tech' },
                 ].map((row) => (
                   <div key={row.k} className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1">
                     <dt className="font-mono text-xs text-on-surface-variant">{row.k}</dt>
@@ -120,7 +122,7 @@ export default function Press() {
                   onClick={() => playUiChime('click')}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline px-2 py-2.5"
                 >
-                  <span>Full Leadership Bios</span>
+                  <span>Leadership Profiles</span>
                   <ArrowRight size={13} />
                 </Link>
               </div>

@@ -13,160 +13,160 @@ interface SEOProps {
 const ROUTE_SEO: Record<string, { label: string; title: string; description: string; keywords?: string }> = {
   '/': {
     label: 'Home',
-    title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'MIHORA Tech is the engineering company at mihora.tech, co-founded by M. Matti ul Hasnain & Omema Iqbal. Custom software, datacenter infrastructure, optical fiber, and 24/7 SRE from our US Command Hub. VU study material is at study.mihora.tech.',
-    keywords: 'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure, fiber optic fusion splicing, US Command Hub',
+    title: 'MIHORA.TECH — Field Engineer Dispatch, Permanent IT Roles & IT Support',
+    description: 'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees. State your IT support requirement and a related engineer available in the area attends onsite.',
+    keywords: 'MIHORA, MIHORA.TECH, field engineer dispatch, permanent IT roles, IT support staffing, desktop support, help desk, network support',
   },
   '/company': {
     label: 'Company & Founders',
-    title: 'Company & Founders | M. Matti ul Hasnain & Omema Iqbal',
-    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director) in our US Command Hub.',
-    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA leadership, MIHORA.TECH, US Command Hub',
+    title: 'Company & Founders | M. Matti ul Hasnain & Omema Iqbal | MIHORA.TECH',
+    description: 'About MIHORA.TECH, co-founded by M. Matti ul Hasnain and Omema Iqbal — a service-based B2B company for field engineer dispatch, permanent IT placement, and IT support staffing in the United States.',
+    keywords: 'M. Matti ul Hasnain, Omema Iqbal, MIHORA founders, MIHORA.TECH, field engineer dispatch',
   },
   '/our-story': {
     label: 'Our Story',
-    title: 'Our Story | Founding Thesis & US Command Hub Continuity | MIHORA',
-    description: 'Why M. Matti ul Hasnain and Omema Iqbal founded MIHORA.TECH to unify software platforms, physical datacenter optics, and 24/7 SRE custody.',
+    title: 'Our Story | MIHORA.TECH',
+    description: 'How MIHORA.TECH, co-founded by M. Matti ul Hasnain and Omema Iqbal, came to focus on dispatching related engineers to stated IT support requirements and filling permanent IT roles.',
   },
   '/security': {
-    label: 'Security & Trust Center',
-    title: 'Zero-Trust Security, HSM Custody & ISO 27001 | MIHORA.TECH',
-    description: 'Client-owned FIPS 140-3 HSM key custody, optical SCADA data diodes, TPM 2.0 attestation, ISO 27001 controls, and GDPR governance.',
+    label: 'Security & Trust',
+    title: 'Security, Site Access & Confidentiality | MIHORA.TECH',
+    description: 'How site access and confidentiality expectations are agreed as part of a dispatch or permanent placement requirement before an engineer attends.',
   },
   '/tools': {
-    label: 'Engineering Calculators',
-    title: 'SLA Downtime, Optical Fiber Loss & TCO Calculators | MIHORA',
-    description: 'Interactive engineering tools for 99.999% SLA downtime budgets, TIA-568-D OS2 optical link attenuation, and 5-year sovereign cloud TCO.',
+    label: 'Tools',
+    title: 'Dispatch Request Builder & Role Tools | MIHORA.TECH',
+    description: 'Tools to set out a dispatch, permanent placement, or IT support staffing requirement before emailing MIHORA. Availability is confirmed per request.',
   },
   '/glossary': {
-    label: 'Engineering Glossary',
-    title: 'Sovereign Systems & Optical Fiber Glossary | MIHORA.TECH',
-    description: 'Authoritative engineering definitions for OTDR testing, OS2 single-mode fiber, EVPN-VXLAN, optical data diodes, 2N power, and sovereign custody.',
+    label: 'Glossary',
+    title: 'Dispatch, Permanent Roles & IT Support Glossary | MIHORA.TECH',
+    description: 'Plain definitions for field engineer dispatch, break-fix visits, smart-hands tasks, permanent placement, help-desk, desktop, and network support staffing.',
   },
   '/compare': {
-    label: 'Architecture Comparison',
-    title: 'Sovereign Custody vs. Hyperscale Cloud Matrix | MIHORA.TECH',
-    description: 'Technical comparison matrix weighing MIHORA full-span engineering custody against hyperscale public cloud lock-in and fragmented agencies.',
+    label: 'Compare Engagement Types',
+    title: 'Dispatch vs. Permanent Placement vs. Project Staffing | MIHORA.TECH',
+    description: 'Compare engagement types: dispatched engineer visits, permanent IT role placement, and project staffing — and which fits your stated IT support requirement.',
   },
   '/press': {
     label: 'Press Kit',
-    title: 'Press Kit, Verified Factsheet & Citations | MIHORA.TECH',
-    description: 'Canonical boilerplate, founder biographies for M. Matti ul Hasnain & Omema Iqbal, SVG marks, and BibTeX technical monograph citations.',
+    title: 'Press Kit & Company Facts | MIHORA.TECH',
+    description: 'Company boilerplate and founder information for MIHORA.TECH, a service-based B2B field engineer dispatch, permanent IT placement, and IT support staffing company.',
   },
   '/engineering': {
-    label: 'Engineering Stack',
-    title: '9-Layer Sovereign Engineering Stack & Hardware | MIHORA.TECH',
-    description: 'Explore MIHORA’s 9-Layer Sovereign Stack spanning bare-metal silicon, OS2 optical backbones, EVPN-VXLAN fabrics, SCADA diodes, and 24/7 SRE.',
+    label: 'Roles & Support Areas',
+    title: 'Dispatch Roles, Permanent Roles & IT Support Areas | MIHORA.TECH',
+    description: 'Explore MIHORA role and support areas: field engineer dispatch, permanent IT placement, desktop and help-desk support, network support, and project staffing in the United States.',
   },
   '/services': {
-    label: 'Services',
-    title: 'Engineering & Datacenter Infrastructure Services | MIHORA',
-    description: 'Five integrated divisions: Digital Engineering, Automation & AI, Physical Datacenters, Field Engineering Rigs, and 24/7 Managed SRE.',
+    label: 'Dispatch Roles',
+    title: 'Dispatch Roles, Permanent Roles & IT Support | MIHORA.TECH',
+    description: 'Five role and support areas: permanent IT placement, help-desk and desktop support staffing, network support staffing, field engineer dispatch, and IT support project staffing.',
   },
   '/services/digital-engineering': {
-    label: 'Digital Systems Engineering',
-    title: 'Digital Systems Engineering & Sovereign Cloud | MIHORA.TECH',
-    description: 'High-concurrency Go & TypeScript microservices, partitioned PostgreSQL, and zero-trust API meshes built with 100% client source ownership.',
+    label: 'Permanent Roles',
+    title: 'Permanent IT Roles & Placement | MIHORA.TECH',
+    description: 'Permanent placement for desktop support, help-desk, network support, IT technician, and field engineering roles in the United States. Contact hr@mihora.tech.',
   },
   '/services/automation-intelligence': {
-    label: 'Automation & Intelligence',
-    title: 'Automation & Applied Intelligence | SCADA & AI | MIHORA',
-    description: 'Deterministic Kafka/Temporal orchestration, optically isolated industrial SCADA bridges, and air-gapped on-premise inference systems.',
+    label: 'Help Desk & Desktop',
+    title: 'Help Desk & Desktop Support Staffing | MIHORA.TECH',
+    description: 'Desktop and help-desk support engineers dispatched onsite, cover for busy periods, or permanent help-desk placement. Contact dispatch@mihora.tech.',
   },
   '/services/physical-infrastructure': {
-    label: 'Physical Infrastructure',
-    title: 'Physical Datacenter Racks & Optical Fiber | MIHORA.TECH',
-    description: 'Tier III/IV 42U server racks, core-alignment optical fiber splicing (<=0.03 dB), EVPN-VXLAN spine-leaf fabrics, and 2N power topology.',
+    label: 'Network Support',
+    title: 'Network Support Staffing & Onsite Connectivity Help | MIHORA.TECH',
+    description: 'Network support engineers dispatched onsite for connectivity troubleshooting, port and patching tasks, and smart-hands work, or placed permanently.',
   },
   '/services/field-engineering': {
-    label: 'Field Engineering',
-    title: 'Tactical Field Engineering & 4-Hour Dispatch | MIHORA.TECH',
-    description: 'Certified on-site engineering teams with Fujikura fusion splicers, EXFO OTDRs, Fluke DSX-8000 analyzers, and 4-hour emergency SLA dispatch.',
+    label: 'Dispatch Roles',
+    title: 'Field Engineer Dispatch — Onsite IT Support | MIHORA.TECH',
+    description: 'State the IT support requirement and site location; MIHORA dispatches a related engineer available in the area onsite. 180 dispatch employees. Contact dispatch@mihora.tech.',
   },
   '/services/managed-sre': {
-    label: '24/7 Managed SRE',
-    title: '24/7 Managed SRE & Follow-the-Sun Telemetry | MIHORA.TECH',
-    description: 'Continuous NOC/SOC observability rotating across our US Command Hub with <15m P1 containment and 99.999% uptime SLAs.',
+    label: 'IT Support',
+    title: 'IT Support & Project Staffing | MIHORA.TECH',
+    description: 'IT support staffing for rollouts, office moves, refresh projects, cover periods, and recurring onsite needs, with permanent placement when the need continues.',
   },
   '/solutions': {
-    label: 'Enterprise Solutions',
-    title: 'Enterprise Sovereign Solutions & RFP Specifier | MIHORA',
-    description: 'Operational bottleneck diagnostics, 6 core architectural pillars, and interactive Sovereign Infrastructure RFP Builder.',
+    label: 'Permanent Roles',
+    title: 'Permanent Roles, Dispatch & Staffing Solutions | MIHORA.TECH',
+    description: 'Choose the engagement that fits the requirement: field engineer dispatch, permanent IT placement, or IT support project staffing, with a dispatch request builder.',
   },
   '/how-it-works': {
     label: 'How It Works',
-    title: 'How It Works — 5-Phase Engineering Methodology | MIHORA',
-    description: 'Discover how MIHORA.TECH designs, builds, certifies with OTDR, cuts over without downtime, and operates sovereign systems 24/7.',
+    title: 'How It Works — Requirement-Led Dispatch & Placement | MIHORA.TECH',
+    description: 'State the IT support requirement and location, MIHORA checks for a related engineer available in the area, confirms availability, and dispatches them onsite or coordinates permanent placement.',
   },
   '/case-studies': {
-    label: 'Case Studies',
-    title: 'Enterprise Case Studies & Field Benchmarks | MIHORA.TECH',
-    description: 'Verified deployment metrics across sovereign banking RTGS repatriation, 1,200-site SD-WAN rollouts, and industrial SCADA isolation.',
+    label: 'Engagement Scenarios',
+    title: 'Illustrative Engagement Scenarios | MIHORA.TECH',
+    description: 'Illustrative scenarios showing how field engineer dispatch, permanent placement, and project staffing work. Examples only — not named clients or measured results.',
   },
   '/industries': {
-    label: 'Industries Served',
-    title: 'Industries & Mission-Critical Sectors Served | MIHORA.TECH',
-    description: 'Sovereign digital and physical infrastructure for Financial Settlement, Healthcare Diagnostics, Energy Grids, Logistics, Telecom, and SaaS.',
+    label: 'Sectors We Support',
+    title: 'Sectors & Sites We Support | MIHORA.TECH',
+    description: 'Onsite IT support staffing for business sites in the United States that need desktop, help-desk, network support, or field engineers dispatched to a stated requirement.',
   },
   '/insights': {
-    label: 'Insights & Research',
-    title: 'Engineering Papers & Field Insights | MIHORA.TECH',
-    description: 'Technical whitepapers, empirical optical jitter benchmarks, and live Google Search-grounded infrastructure intelligence from MIHORA Labs.',
+    label: 'Insights',
+    title: 'IT Staffing & Support Insights | MIHORA.TECH',
+    description: 'Notes and guides on field engineer dispatch, permanent IT hiring, help-desk and desktop support, and planning onsite IT support requirements.',
   },
   '/resources': {
-    label: 'Resources Hub',
-    title: 'Engineering Knowledge Hub & Open Standards | MIHORA.TECH',
-    description: 'Reference tables for TIA-568-D fiber attenuation, Uptime Tier downtime math, Architecture Codex, and sovereign sizing calculators.',
+    label: 'Resources',
+    title: 'Dispatch & Permanent Placement Resources | MIHORA.TECH',
+    description: 'Guides on stating a dispatch requirement, planning permanent IT roles, and preparing site access details for an engineer visit.',
   },
   '/partnerships': {
     label: 'Partnerships',
-    title: 'Strategic Partnerships, Peering & Colocation | MIHORA.TECH',
-    description: 'Partner with MIHORA.TECH on Tier-1 carrier BGP peering, sovereign colocation suites, hardware OEM integrations, and enterprise delivery.',
+    title: 'Staffing & Dispatch Partnerships | MIHORA.TECH',
+    description: 'Partnership enquiries for IT support staffing, field engineer dispatch, and permanent placement. Contact dispatch@mihora.tech with the requirement.',
   },
   '/careers': {
     label: 'Careers',
-    title: 'Engineering Careers & US Command Hub Relocation | MIHORA.TECH',
-    description: 'Join MIHORA.TECH as a distributed systems engineer, field fiber specialist, automation architect, or 24/7 SRE operator.',
+    title: 'Dispatch & Permanent IT Support Careers | MIHORA.TECH',
+    description: 'Field engineer dispatch and permanent desktop, help-desk, network support, and IT technician roles in the United States. Contact hr@mihora.tech.',
   },
   '/contact': {
-    label: 'Contact & Dispatch',
-    title: 'Contact & Architectural Dispatch | US Command Hub',
-    description: 'Schedule an architectural consultation or initiate urgent dispatch directly with MIHORA.TECH hubs in our US Command Hub.',
+    label: 'Contact',
+    title: 'Contact MIHORA — Dispatch, Support & HR',
+    description: 'Email dispatch@mihora.tech for field engineer dispatch, support@mihora.tech for IT support enquiries, and hr@mihora.tech for permanent roles and applications.',
   },
   '/docs': {
-    label: 'Technical Docs',
-    title: 'Systems Architecture Codex & Technical Docs | MIHORA.TECH',
-    description: 'Official MIHORA.TECH engineering documentation: 9-Layer Sovereign Stack, optical splice tolerances, and US Command Hub quorum schemas.',
+    label: 'Guides',
+    title: 'Dispatch & Placement Guides | MIHORA.TECH',
+    description: 'Guides covering what to include in a dispatch requirement, how availability is confirmed, and how permanent IT placement works.',
   },
   '/faq': {
-    label: 'Verified Entity FAQ',
-    title: 'Verified Entity FAQ & Knowledge Base | MIHORA.TECH',
-    description: 'Direct answers on MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, US Command Hub, physical infrastructure, and SLAs.',
+    label: 'FAQ',
+    title: 'Frequently Asked Questions | MIHORA.TECH',
+    description: 'Answers on field engineer dispatch, permanent IT placement, IT support staffing, availability confirmation, and how to contact MIHORA.',
   },
   '/status': {
-    label: 'System Status',
-    title: 'Live Infrastructure Status (99.999% SLA) | MIHORA.TECH',
-    description: 'Real-time operational telemetry, 90-day uptime records, US Command Hub corridor latency, and incident journal for MIHORA.TECH.',
+    label: 'Status',
+    title: 'Service Status | MIHORA.TECH',
+    description: 'Current status information for MIHORA.TECH dispatch, permanent placement, and IT support staffing enquiries.',
   },
   '/legal': {
-    label: 'Legal & Compliance',
-    title: 'Legal Governance, Security & ISO Compliance | MIHORA.TECH',
-    description: 'Corporate governance, GDPR / EU-GDPR sovereignty frameworks, ISO 27001 controls, privacy, and engineering terms.',
+    label: 'Legal',
+    title: 'Legal Information | MIHORA.TECH',
+    description: 'Legal information for MIHORA.TECH field engineer dispatch, permanent IT placement, and IT support staffing services.',
   },
   '/privacy': {
     label: 'Privacy Policy',
-    title: 'Privacy Policy & Sovereign Data Custody | MIHORA.TECH',
-    description: 'MIHORA.TECH privacy policy detailing zero-leakage telemetry governance, GDPR alignment, and client cryptographic custody.',
+    title: 'Privacy Policy | MIHORA.TECH',
+    description: 'How MIHORA.TECH handles information shared in dispatch, support, and permanent placement enquiries.',
   },
   '/terms': {
     label: 'Terms of Service',
-    title: 'Terms of Service & IP Ownership Terms | MIHORA.TECH',
-    description: 'Master commercial terms governing MIHORA.TECH platforms, source IP custody, 99.999% SLA schedules, and engineering consultations.',
+    title: 'Terms of Service | MIHORA.TECH',
+    description: 'Terms governing use of the MIHORA.TECH website and dispatch, permanent placement, and IT support staffing enquiries.',
   },
   '/disclaimer': {
-    label: 'Technical Disclaimer',
-    title: 'Technical Disclaimer & Benchmark Scope | MIHORA.TECH',
-    description: 'Scope and warranty boundaries governing published optical specifications, latency measurements, and reference diagrams.',
+    label: 'Disclaimer',
+    title: 'Disclaimer | MIHORA.TECH',
+    description: 'Scope and limits of information published on MIHORA.TECH, including illustrative engagement scenarios and per-request availability confirmation.',
   },
 };
 
@@ -175,9 +175,10 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
   const currentPath = location.pathname;
   const normalizedPath = currentPath.length > 1 && currentPath.endsWith('/') ? currentPath.slice(0, -1) : currentPath;
   const config = ROUTE_SEO[normalizedPath] || {
-    label: 'Engineering',
-    title: 'MIHORA.TECH — Sovereign Engineering & Datacenter Systems',
-    description: 'Co-founded by M. Matti ul Hasnain and Omema Iqbal. Custom digital systems, physical datacenter infrastructure, and 24/7 telemetry across our US Command Hub.',
+    label: 'Dispatch Roles',
+    title: 'MIHORA.TECH — Field Engineer Dispatch, Permanent IT Roles & IT Support',
+    description:
+      'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees.',
   };
 
   const finalTitle = title || config.title;
@@ -185,7 +186,7 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
   const finalKeywords =
     keywords ||
     config.keywords ||
-    'MIHORA, MIHORA.TECH, M. Matti ul Hasnain, Omema Iqbal, sovereign engineering, datacenter infrastructure';
+    'MIHORA, MIHORA.TECH, field engineer dispatch, permanent IT roles, IT support staffing';
 
   const cleanPath = canonicalPath || normalizedPath;
   let formattedPath = cleanPath.startsWith('/') ? cleanPath : '/' + cleanPath;
@@ -216,12 +217,12 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
     setMeta('meta[property="og:title"]', 'property', 'og:title', finalTitle);
     setMeta('meta[property="og:description"]', 'property', 'og:description', finalDescription);
     setMeta('meta[property="og:url"]', 'property', 'og:url', finalCanonical);
-    setMeta('meta[property="og:image"]', 'property', 'og:image', 'https://mihora.tech/og-image.jpg');
+    setMeta('meta[property="og:image"]', 'property', 'og:image', 'https://mihora.tech/og-image.svg');
 
     setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', finalTitle);
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', finalDescription);
     setMeta('meta[name="twitter:url"]', 'name', 'twitter:url', finalCanonical);
-    setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', 'https://mihora.tech/og-image.jpg');
+    setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', 'https://mihora.tech/og-image.svg');
 
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
     if (!canonical) {

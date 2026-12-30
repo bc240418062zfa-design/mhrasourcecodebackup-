@@ -1,49 +1,53 @@
 import React, { useState } from 'react';
-import { 
-  Calculator, CheckCircle2, ShieldCheck, Server, Cpu, Zap, 
-  Layers, ArrowRight, Printer, Download, Sparkles, Send, Building
+import {
+  Calculator, CheckCircle2,
+  ArrowRight, Printer, Send
 } from 'lucide-react';
 import { playUiChime } from '../utils/audio';
 
-interface RfpState {
-  sector: 'Banking & Financial Core' | 'Defense & National Air-Gap' | 'AI Accelerated Compute' | 'Telco DWDM Core';
-  hubLocation: 'US Command Hub' | 'US Sovereign Cluster' | 'US Hub Sovereign Cluster';
-  rackCount: number;
-  powerKwPerRack: number;
-  tierLevel: 'Tier IV 2(N+1) Fault-Tolerant' | 'Tier III 2N Concurrently Maintainable';
-  fiberSpec: 'Core-Alignment Fusion (≤0.03 dB)' | 'Ultra-Low Loss Single-Mode (≤0.05 dB)';
-  supportSla: '24/7 Dedicated L3 SRE (Sub-15m Kinetic Dispatch)' | '24/7 NOC Active Telemetry (Sub-30m SLA)';
-  hsmRequired: boolean;
+interface RequestState {
+  engagement: 'Field Engineer Dispatch' | 'Permanent IT Placement' | 'Desktop & Help Desk Support' | 'Network Support Staffing';
+  setting: 'Onsite at Client Site (US)' | 'Permanent Role at Client Site (US)' | 'Project-Based Onsite Support (US)';
+  siteCount: number;
+  engineersPerSite: number;
+  duration: 'Single Visit' | 'Short-Term Project' | 'Recurring Cover' | 'Permanent Role';
+  skillFocus: 'Desktop & End-User Support' | 'Network & Connectivity Support' | 'General IT Support' | 'Help Desk Support';
+  siteAccessReady: boolean;
 }
 
-export function SovereignRfpBuilder() {
-  const [rfp, setRfp] = useState<RfpState>({
-    sector: 'Banking & Financial Core',
-    hubLocation: 'US Command Hub',
-    rackCount: 16,
-    powerKwPerRack: 12,
-    tierLevel: 'Tier IV 2(N+1) Fault-Tolerant',
-    fiberSpec: 'Core-Alignment Fusion (≤0.03 dB)',
-    supportSla: '24/7 Dedicated L3 SRE (Sub-15m Kinetic Dispatch)',
-    hsmRequired: true
+/**
+ * Dispatch request builder. It helps a client set out a requirement and
+ * prepares an email to dispatch@mihora.tech. It does not confirm engineer
+ * availability, pricing, or response times — availability of a related
+ * engineer in the area is confirmed per request after the email is sent.
+ * The section id is kept so existing links to this anchor keep working.
+ */
+export function DispatchRequestBuilder() {
+  const [request, setRequest] = useState<RequestState>({
+    engagement: 'Field Engineer Dispatch',
+    setting: 'Onsite at Client Site (US)',
+    siteCount: 1,
+    engineersPerSite: 1,
+    duration: 'Single Visit',
+    skillFocus: 'General IT Support',
+    siteAccessReady: false
   });
 
   const [activeStep, setActiveStep] = useState<number>(1);
-  const [generatedRefId, setGeneratedRefId] = useState<string>('MHR-RFP-2026-7914');
+  const [generatedRefId, setGeneratedRefId] = useState<string>('MHR-DISPATCH-DRAFT');
   const [submitted, setSubmitted] = useState<boolean>(false);
   const [clientContact, setClientContact] = useState({ name: '', organization: '', email: '' });
 
-  const totalKw = rfp.rackCount * rfp.powerKwPerRack;
-  const estimatedPue = rfp.powerKwPerRack > 20 ? 1.12 : 1.15;
-  const totalFacilityMw = ((totalKw * estimatedPue) / 1000).toFixed(2);
-  const estimatedFiberCores = rfp.rackCount * 24;
+  const totalEngineers = request.siteCount * request.engineersPerSite;
+  const contactEmail = request.engagement === 'Permanent IT Placement' || request.duration === 'Permanent Role'
+    ? 'hr@mihora.tech'
+    : 'dispatch@mihora.tech';
 
   const handleNextStep = () => {
     playUiChime('click');
     if (activeStep === 3) {
-      // Generate new reference ID
       const randomCode = Math.floor(1000 + Math.random() * 9000);
-      setGeneratedRefId(`MHR-RFP-2026-${randomCode}`);
+      setGeneratedRefId(`MHR-DISPATCH-${randomCode}`);
     }
     setActiveStep(prev => Math.min(prev + 1, 4));
   };
@@ -53,9 +57,27 @@ export function SovereignRfpBuilder() {
     setActiveStep(prev => Math.max(prev - 1, 1));
   };
 
-  const handleSubmitRfp = (e: React.FormEvent) => {
+  const handleSubmitRequest = (e: React.FormEvent) => {
     e.preventDefault();
     playUiChime('success');
+    const subject = encodeURIComponent(`MIHORA requirement ${generatedRefId}: ${request.engagement}`);
+    const body = encodeURIComponent([
+      `Name: ${clientContact.name}`,
+      `Organization: ${clientContact.organization}`,
+      `Email: ${clientContact.email}`,
+      '',
+      `Engagement: ${request.engagement}`,
+      `Setting: ${request.setting}`,
+      `Sites: ${request.siteCount}`,
+      `Engineers per site: ${request.engineersPerSite} (total ${totalEngineers})`,
+      `Duration: ${request.duration}`,
+      `Skill focus: ${request.skillFocus}`,
+      `Site access details ready to share: ${request.siteAccessReady ? 'Yes' : 'Not yet'}`,
+      '',
+      'Site location(s) and IT support requirement:',
+      '(Please add the site location and describe the requirement here.)',
+    ].join('\n'));
+    window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -65,30 +87,30 @@ export function SovereignRfpBuilder() {
   };
 
   return (
-    <section id="sovereign-rfp-builder" className="w-full bg-surface px-margin-mobile lg:px-margin py-space-xl border-b border-outline/20">
+    <section id="requirement-builder" className="w-full bg-surface px-margin-mobile lg:px-margin py-space-xl border-b border-outline/20">
       <div className="max-w-7xl mx-auto space-y-space-lg">
-        
+
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-lg text-primary font-mono text-xs font-bold uppercase tracking-widest border border-outline/30">
             <Calculator size={13} className="text-secondary" />
-            <span>ENTERPRISE PROCUREMENT • INSTANT ARCHITECTURAL RFP GENERATOR</span>
+            <span>DISPATCH &amp; PERMANENT ROLES • REQUIREMENT BUILDER</span>
           </div>
           <h2 className="font-headline-lg text-headline-lg font-black uppercase text-on-surface tracking-tight">
-            Sovereign Infrastructure Proposal Specifier
+            Dispatch Request Builder
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
-            Configure your enterprise rack density, optical transit, and sovereign security parameters to generate an official technical specification and dispatch quotation.
+            Set out your IT support requirement — engagement type, sites, engineers, and skill focus — then send it to MIHORA. Availability of a related engineer in the area is confirmed per request.
           </p>
         </div>
 
         {/* Step Indicator Bar */}
         <div className="max-w-3xl mx-auto grid grid-cols-4 gap-2 font-mono text-xs">
           {[
-            { step: 1, label: 'Sector & Hub' },
-            { step: 2, label: 'Scale & Power' },
-            { step: 3, label: 'Tier & Optics' },
-            { step: 4, label: 'Official Spec' }
+            { step: 1, label: 'Engagement' },
+            { step: 2, label: 'Sites & Engineers' },
+            { step: 3, label: 'Duration & Skills' },
+            { step: 4, label: 'Request Summary' }
           ].map((s) => (
             <button
               key={s.step}
@@ -112,69 +134,69 @@ export function SovereignRfpBuilder() {
 
         {/* Wizard Container */}
         <div className="max-w-4xl mx-auto p-space-lg bg-surface-container-lowest rounded-2xl border border-outline/30 shadow-md">
-          
-          {/* STEP 1: SECTOR & DUAL-HUB PREFERENCE */}
+
+          {/* STEP 1: ENGAGEMENT & SETTING */}
           {activeStep === 1 && (
             <div className="space-y-space-md">
               <div className="space-y-1 border-b border-outline/20 pb-space-xs">
                 <h3 className="font-headline-sm text-headline-sm text-on-surface font-extrabold">
-                  Step 1: Select Enterprise Mission &amp; Deployment Topology
+                  Step 1: Select Engagement Type &amp; Setting
                 </h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  Define your regulatory compliance profile and geographic sovereign residency.
+                  Dispatch sends a related engineer available in the area to your site. Permanent placement fills a long-term role.
                 </p>
               </div>
 
-              {/* Sector Selection */}
+              {/* Engagement Selection */}
               <div className="space-y-2">
                 <label className="font-mono text-xs text-outline font-bold uppercase">
-                  Primary Enterprise Sector:
+                  Engagement Type:
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
                   {[
-                    'Banking & Financial Core',
-                    'Defense & National Air-Gap',
-                    'AI Accelerated Compute',
-                    'Telco DWDM Core'
-                  ].map((sec) => (
+                    'Field Engineer Dispatch',
+                    'Permanent IT Placement',
+                    'Desktop & Help Desk Support',
+                    'Network Support Staffing'
+                  ].map((eng) => (
                     <button
-                      key={sec}
+                      key={eng}
                       type="button"
-                      onClick={() => setRfp({ ...rfp, sector: sec as any })}
+                      onClick={() => setRequest({ ...request, engagement: eng as RequestState['engagement'] })}
                       className={`p-space-sm rounded-xl border text-left transition-all cursor-pointer ${
-                        rfp.sector === sec
+                        request.engagement === eng
                           ? 'bg-surface-container-highest border-primary text-primary font-bold shadow-sm'
                           : 'bg-surface-container-low border-outline/20 text-on-surface hover:border-outline/40'
                       }`}
                     >
-                      <div className="font-headline-sm text-sm">{sec}</div>
+                      <div className="font-headline-sm text-sm">{eng}</div>
                     </button>
                   ))}
                 </div>
               </div>
 
-              {/* Command Hub Selection */}
+              {/* Setting Selection */}
               <div className="space-y-2">
                 <label className="font-mono text-xs text-outline font-bold uppercase">
-                  Deployment Command Hub:
+                  Work Setting:
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-space-xs">
                   {[
-                    'US Command Hub',
-                    'US Sovereign Cluster',
-                    'US Hub Sovereign Cluster'
-                  ].map((hub) => (
+                    'Onsite at Client Site (US)',
+                    'Permanent Role at Client Site (US)',
+                    'Project-Based Onsite Support (US)'
+                  ].map((setting) => (
                     <button
-                      key={hub}
+                      key={setting}
                       type="button"
-                      onClick={() => setRfp({ ...rfp, hubLocation: hub as any })}
+                      onClick={() => setRequest({ ...request, setting: setting as RequestState['setting'] })}
                       className={`p-space-sm rounded-xl border text-left transition-all cursor-pointer ${
-                        rfp.hubLocation === hub
+                        request.setting === setting
                           ? 'bg-surface-container-highest border-primary text-primary font-bold shadow-sm'
                           : 'bg-surface-container-low border-outline/20 text-on-surface hover:border-outline/40'
                       }`}
                     >
-                      <div className="font-headline-sm text-xs">{hub}</div>
+                      <div className="font-headline-sm text-xs">{setting}</div>
                     </button>
                   ))}
                 </div>
@@ -182,227 +204,235 @@ export function SovereignRfpBuilder() {
             </div>
           )}
 
-          {/* STEP 2: SCALE & POWER */}
+          {/* STEP 2: SITES & ENGINEERS */}
           {activeStep === 2 && (
             <div className="space-y-space-md">
               <div className="space-y-1 border-b border-outline/20 pb-space-xs">
                 <h3 className="font-headline-sm text-headline-sm text-on-surface font-extrabold">
-                  Step 2: Scale, Rack Capacity &amp; Thermal Power Density
+                  Step 2: Sites &amp; Engineers Needed
                 </h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  Slide to select your physical server rack elevation and power feed parameters.
+                  Availability is checked per site location, so the number of sites and engineers per site shapes the requirement.
                 </p>
               </div>
 
-              {/* Rack Count Slider */}
+              {/* Site Count Slider */}
               <div className="space-y-2 p-space-sm bg-surface-container-low rounded-xl border border-outline/20">
                 <div className="flex items-center justify-between font-mono text-xs">
-                  <span className="text-outline font-bold uppercase">Server Rack Elevation Count:</span>
-                  <span className="text-base font-black text-primary">{rfp.rackCount} Standard 42U Cabinets</span>
+                  <span className="text-outline font-bold uppercase">Number of Sites:</span>
+                  <span className="text-base font-black text-primary">{request.siteCount} {request.siteCount === 1 ? 'Site' : 'Sites'}</span>
                 </div>
                 <input
                   type="range"
-                  min="2"
-                  max="64"
-                  step="2"
-                  value={rfp.rackCount}
-                  onChange={(e) => setRfp({ ...rfp, rackCount: parseInt(e.target.value) })}
+                  min="1"
+                  max="20"
+                  step="1"
+                  value={request.siteCount}
+                  onChange={(e) => setRequest({ ...request, siteCount: parseInt(e.target.value) })}
                   className="w-full accent-primary cursor-pointer"
                 />
                 <div className="flex justify-between font-mono text-[10px] text-outline">
-                  <span>2 Cabinets (Edge Pod)</span>
-                  <span>16 Cabinets (Enterprise Suite)</span>
-                  <span>64 Cabinets (Sovereign Hall)</span>
+                  <span>1 Site</span>
+                  <span>5 Sites</span>
+                  <span>20 Sites</span>
                 </div>
               </div>
 
-              {/* Power Density Per Rack */}
+              {/* Engineers Per Site Slider */}
               <div className="space-y-2 p-space-sm bg-surface-container-low rounded-xl border border-outline/20">
                 <div className="flex items-center justify-between font-mono text-xs">
-                  <span className="text-outline font-bold uppercase">Power Density per Cabinet:</span>
-                  <span className="text-base font-black text-secondary">{rfp.powerKwPerRack} kW / Cabinet</span>
+                  <span className="text-outline font-bold uppercase">Engineers per Site:</span>
+                  <span className="text-base font-black text-secondary">{request.engineersPerSite} {request.engineersPerSite === 1 ? 'Engineer' : 'Engineers'}</span>
                 </div>
                 <input
                   type="range"
-                  min="5"
-                  max="40"
+                  min="1"
+                  max="10"
                   step="1"
-                  value={rfp.powerKwPerRack}
-                  onChange={(e) => setRfp({ ...rfp, powerKwPerRack: parseInt(e.target.value) })}
+                  value={request.engineersPerSite}
+                  onChange={(e) => setRequest({ ...request, engineersPerSite: parseInt(e.target.value) })}
                   className="w-full accent-secondary cursor-pointer"
                 />
                 <div className="flex justify-between font-mono text-[10px] text-outline">
-                  <span>5 kW (Standard Compute)</span>
-                  <span>15 kW (High Density SAN)</span>
-                  <span>40 kW (Liquid Cooled GPU Pod)</span>
+                  <span>1 Engineer</span>
+                  <span>5 Engineers</span>
+                  <span>10 Engineers</span>
                 </div>
               </div>
 
-              {/* Real-time Calculation Box */}
+              {/* Summary Box */}
               <div className="grid grid-cols-3 gap-space-xs font-mono text-xs text-center">
                 <div className="p-3 bg-surface-container rounded-xl border border-outline/20">
-                  <div className="text-[10px] text-outline uppercase font-bold">Total IT Power</div>
-                  <div className="text-base font-black text-on-surface">{totalKw} kW</div>
+                  <div className="text-[10px] text-outline uppercase font-bold">Sites</div>
+                  <div className="text-base font-black text-on-surface">{request.siteCount}</div>
                 </div>
                 <div className="p-3 bg-surface-container rounded-xl border border-outline/20">
-                  <div className="text-[10px] text-outline uppercase font-bold">Facility Total</div>
-                  <div className="text-base font-black text-emerald-500">{totalFacilityMw} MW</div>
+                  <div className="text-[10px] text-outline uppercase font-bold">Engineers / Site</div>
+                  <div className="text-base font-black text-emerald-500">{request.engineersPerSite}</div>
                 </div>
                 <div className="p-3 bg-surface-container rounded-xl border border-outline/20">
-                  <div className="text-[10px] text-outline uppercase font-bold">Design PUE</div>
-                  <div className="text-base font-black text-primary">{estimatedPue}</div>
+                  <div className="text-[10px] text-outline uppercase font-bold">Total Engineers</div>
+                  <div className="text-base font-black text-primary">{totalEngineers}</div>
                 </div>
               </div>
             </div>
           )}
 
-          {/* STEP 3: TIER & ZERO-TRUST HARDWARE */}
+          {/* STEP 3: DURATION & SKILLS */}
           {activeStep === 3 && (
             <div className="space-y-space-md">
               <div className="space-y-1 border-b border-outline/20 pb-space-xs">
                 <h3 className="font-headline-sm text-headline-sm text-on-surface font-extrabold">
-                  Step 3: Redundancy Tier &amp; Optical Fiber Criteria
+                  Step 3: Duration &amp; Skill Focus
                 </h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  Select datacenter fault-tolerance certifications and physical optical loss standards.
+                  How long is support needed, and which skills should the engineer bring to the stated requirement?
                 </p>
               </div>
 
-              {/* Tier Selection */}
+              {/* Duration Selection */}
               <div className="space-y-2">
                 <label className="font-mono text-xs text-outline font-bold uppercase">
-                  Datacenter Tier &amp; Electrical Architecture:
+                  Duration:
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
                   {[
-                    'Tier IV 2(N+1) Fault-Tolerant',
-                    'Tier III 2N Concurrently Maintainable'
-                  ].map((t) => (
+                    'Single Visit',
+                    'Short-Term Project',
+                    'Recurring Cover',
+                    'Permanent Role'
+                  ].map((d) => (
                     <button
-                      key={t}
+                      key={d}
                       type="button"
-                      onClick={() => setRfp({ ...rfp, tierLevel: t as any })}
+                      onClick={() => setRequest({ ...request, duration: d as RequestState['duration'] })}
                       className={`p-space-sm rounded-xl border text-left transition-all cursor-pointer ${
-                        rfp.tierLevel === t
+                        request.duration === d
                           ? 'bg-surface-container-highest border-primary text-primary font-bold shadow-sm'
                           : 'bg-surface-container-low border-outline/20 text-on-surface hover:border-outline/40'
                       }`}
                     >
-                      <div className="font-headline-sm text-sm">{t}</div>
+                      <div className="font-headline-sm text-sm">{d}</div>
                     </button>
                   ))}
                 </div>
               </div>
 
-              {/* Optical Fiber Specification */}
+              {/* Skill Focus Selection */}
               <div className="space-y-2">
                 <label className="font-mono text-xs text-outline font-bold uppercase">
-                  Optical Fusion Splice &amp; OTDR Standard:
+                  Skill Focus:
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
                   {[
-                    'Core-Alignment Fusion (≤0.03 dB)',
-                    'Ultra-Low Loss Single-Mode (≤0.05 dB)'
-                  ].map((f) => (
+                    'Desktop & End-User Support',
+                    'Network & Connectivity Support',
+                    'General IT Support',
+                    'Help Desk Support'
+                  ].map((s) => (
                     <button
-                      key={f}
+                      key={s}
                       type="button"
-                      onClick={() => setRfp({ ...rfp, fiberSpec: f as any })}
+                      onClick={() => setRequest({ ...request, skillFocus: s as RequestState['skillFocus'] })}
                       className={`p-space-sm rounded-xl border text-left transition-all cursor-pointer ${
-                        rfp.fiberSpec === f
+                        request.skillFocus === s
                           ? 'bg-surface-container-highest border-primary text-primary font-bold shadow-sm'
                           : 'bg-surface-container-low border-outline/20 text-on-surface hover:border-outline/40'
                       }`}
                     >
-                      <div className="font-headline-sm text-sm">{f}</div>
+                      <div className="font-headline-sm text-sm">{s}</div>
                     </button>
                   ))}
                 </div>
               </div>
 
-              {/* Physical HSM Root of Trust Checkbox */}
+              {/* Site Access Checkbox */}
               <div className="p-space-sm bg-surface-container-low rounded-xl border border-outline/20 flex items-center justify-between cursor-pointer"
-                   onClick={() => setRfp({ ...rfp, hsmRequired: !rfp.hsmRequired })}>
+                   onClick={() => setRequest({ ...request, siteAccessReady: !request.siteAccessReady })}>
                 <div className="space-y-0.5">
                   <div className="font-headline-sm text-sm font-bold text-on-surface">
-                    Deploy Dedicated Physical Hardware Security Module (HSM)
+                    Site access details are ready to share
                   </div>
                   <div className="font-body-sm text-xs text-on-surface-variant">
-                    FIPS 140-3 Level 4 tamper-evident cryptographic root-of-trust for air-gapped PKI.
+                    Access and confidentiality expectations are agreed as part of the requirement before an engineer attends.
                   </div>
                 </div>
                 <div className={`w-5 h-5 rounded border flex items-center justify-center transition-all ${
-                  rfp.hsmRequired ? 'bg-primary border-primary text-on-primary' : 'border-outline/40'
+                  request.siteAccessReady ? 'bg-primary border-primary text-on-primary' : 'border-outline/40'
                 }`}>
-                  {rfp.hsmRequired && <CheckCircle2 size={14} />}
+                  {request.siteAccessReady && <CheckCircle2 size={14} />}
                 </div>
               </div>
             </div>
           )}
 
-          {/* STEP 4: OFFICIAL PROPOSAL SPECIFICATION */}
+          {/* STEP 4: REQUEST SUMMARY */}
           {activeStep === 4 && (
             <div className="space-y-space-md print:space-y-2">
-              
+
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs border-b border-outline/20 pb-space-xs">
                 <div>
                   <span className="text-[11px] font-mono text-primary font-bold tracking-widest uppercase">
-                    Official Architecture Specification
+                    Requirement Summary
                   </span>
                   <h3 className="font-headline-md text-headline-md text-on-surface font-black">
-                    Sovereign Infrastructure Bill of Materials
+                    Dispatch / Placement Request
                   </h3>
                 </div>
                 <div className="font-mono text-xs px-3 py-1.5 bg-surface-container rounded-lg border border-outline/30 text-on-surface font-bold">
-                  REF: <span className="text-secondary">{generatedRefId}</span>
+                  DRAFT REF: <span className="text-secondary">{generatedRefId}</span>
                 </div>
               </div>
 
-              {/* Generated Spec Grid */}
+              {/* Summary Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-space-sm font-mono text-xs">
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Sector Workload</div>
-                  <div className="font-bold text-on-surface">{rfp.sector}</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Engagement</div>
+                  <div className="font-bold text-on-surface">{request.engagement}</div>
                 </div>
 
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Command Hub Location</div>
-                  <div className="font-bold text-on-surface">{rfp.hubLocation}</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Setting</div>
+                  <div className="font-bold text-on-surface">{request.setting}</div>
                 </div>
 
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Cabinet Elevation</div>
-                  <div className="font-bold text-primary">{rfp.rackCount} Racks (42U) • {rfp.powerKwPerRack} kW / Rack</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Sites &amp; Engineers</div>
+                  <div className="font-bold text-primary">{request.siteCount} {request.siteCount === 1 ? 'site' : 'sites'} • {totalEngineers} {totalEngineers === 1 ? 'engineer' : 'engineers'} total</div>
                 </div>
 
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Facility Power Total</div>
-                  <div className="font-bold text-emerald-500">{totalFacilityMw} MW (PUE {estimatedPue})</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Send To</div>
+                  <div className="font-bold text-emerald-500">{contactEmail}</div>
                 </div>
 
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Electrical Topology</div>
-                  <div className="font-bold text-on-surface">{rfp.tierLevel}</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Duration</div>
+                  <div className="font-bold text-on-surface">{request.duration}</div>
                 </div>
 
                 <div className="p-3 bg-surface-container-low rounded-xl border border-outline/20 space-y-1">
-                  <div className="text-outline uppercase text-[10px] font-bold">Fiber Splicing Standard</div>
-                  <div className="font-bold text-secondary">{rfp.fiberSpec}</div>
+                  <div className="text-outline uppercase text-[10px] font-bold">Skill Focus</div>
+                  <div className="font-bold text-secondary">{request.skillFocus}</div>
                 </div>
               </div>
 
-              {/* Submission / Contact Dispatch */}
+              <p className="font-body-sm text-xs text-on-surface-variant">
+                This builder prepares an email only. It does not confirm engineer availability, pricing, or response times — MIHORA checks for a related engineer available in the area and confirms per request.
+              </p>
+
+              {/* Email Preparation */}
               {!submitted ? (
-                <form onSubmit={handleSubmitRfp} className="p-space-md bg-surface-container rounded-xl border border-outline/20 space-y-space-sm">
+                <form onSubmit={handleSubmitRequest} className="p-space-md bg-surface-container rounded-xl border border-outline/20 space-y-space-sm">
                   <div className="font-mono text-xs text-on-surface font-bold uppercase">
-                    Dispatch Proposal to MIHORA US Command Desks:
+                    Prepare Email to {contactEmail}:
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-space-xs font-mono text-xs">
                     <input
                       type="text"
                       required
-                      placeholder="Lead Engineer / Officer Name"
+                      placeholder="Your Name"
                       value={clientContact.name}
                       onChange={(e) => setClientContact({ ...clientContact, name: e.target.value })}
                       className="px-3 py-2 bg-surface-container-highest rounded-lg border border-outline/30 text-on-surface focus:outline-none focus:border-primary"
@@ -410,7 +440,7 @@ export function SovereignRfpBuilder() {
                     <input
                       type="text"
                       required
-                      placeholder="Organization / Enterprise"
+                      placeholder="Organization"
                       value={clientContact.organization}
                       onChange={(e) => setClientContact({ ...clientContact, organization: e.target.value })}
                       className="px-3 py-2 bg-surface-container-highest rounded-lg border border-outline/30 text-on-surface focus:outline-none focus:border-primary"
@@ -418,7 +448,7 @@ export function SovereignRfpBuilder() {
                     <input
                       type="email"
                       required
-                      placeholder="Official Corporate Email"
+                      placeholder="Work Email"
                       value={clientContact.email}
                       onChange={(e) => setClientContact({ ...clientContact, email: e.target.value })}
                       className="px-3 py-2 bg-surface-container-highest rounded-lg border border-outline/30 text-on-surface focus:outline-none focus:border-primary"
@@ -432,7 +462,7 @@ export function SovereignRfpBuilder() {
                       className="inline-flex items-center gap-1.5 px-3 py-2 bg-surface-container-low hover:bg-surface-container-high border border-outline/30 rounded-lg font-mono text-xs font-bold text-on-surface cursor-pointer"
                     >
                       <Printer size={14} />
-                      <span>PRINT / SAVE SPEC SHEET</span>
+                      <span>PRINT / SAVE SUMMARY</span>
                     </button>
 
                     <button
@@ -440,7 +470,7 @@ export function SovereignRfpBuilder() {
                       className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary/90 text-on-primary font-mono text-xs font-bold rounded-xl transition-all cursor-pointer shadow-md active:scale-95"
                     >
                       <Send size={14} />
-                      <span>SUBMIT RFP FOR PRINCIPAL REVIEW</span>
+                      <span>OPEN EMAIL TO {contactEmail.toUpperCase()}</span>
                     </button>
                   </div>
                 </form>
@@ -450,10 +480,10 @@ export function SovereignRfpBuilder() {
                     <CheckCircle2 size={24} />
                   </div>
                   <h4 className="text-base font-bold text-emerald-600 dark:text-emerald-400">
-                    RFP DISPATCHED SUCCESSFULLY: {generatedRefId}
+                    EMAIL DRAFT PREPARED: {generatedRefId}
                   </h4>
                   <p className="text-xs text-on-surface-variant max-w-lg mx-auto font-sans">
-                    Your architecture specification has been received at the our US Command Hub command desks. A designated Principal Systems Architect will reach out within 4 business hours.
+                    Your email app should have opened with the requirement addressed to {contactEmail}. Add the site location and requirement details, then send it. Nothing is confirmed until MIHORA replies and checks engineer availability in the area.
                   </p>
                 </div>
               )}
@@ -478,7 +508,7 @@ export function SovereignRfpBuilder() {
                 onClick={handleNextStep}
                 className="inline-flex items-center gap-2 px-5 py-2 bg-primary hover:bg-primary/90 text-on-primary rounded-xl font-mono text-xs font-bold transition-all shadow-md active:scale-95 cursor-pointer"
               >
-                <span>{activeStep === 3 ? 'GENERATE OFFICIAL SPECIFICATION' : 'NEXT STEP'}</span>
+                <span>{activeStep === 3 ? 'VIEW REQUEST SUMMARY' : 'NEXT STEP'}</span>
                 <ArrowRight size={14} />
               </button>
             </div>

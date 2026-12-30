@@ -300,7 +300,7 @@ export function playUiChime(type: SoundType = 'click', bypassMuteCheck = false) 
           osc.start(now);
           osc.stop(now + 0.045);
         } else if (timbre === 2) {
-          // Timbre 2: Optical glass micro-tick (ultra-crisp, high transient)
+          // Timbre 2: Glass micro-tick (ultra-crisp, high transient)
           const osc = ctx.createOscillator();
           const gain = ctx.createGain();
 

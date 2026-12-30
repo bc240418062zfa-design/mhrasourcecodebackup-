@@ -21,153 +21,127 @@ interface Chapter {
 const DOC_CHAPTERS: Chapter[] = [
   {
     id: 'overview',
-    title: 'MIHORA Sovereign Architecture Overview',
-    category: 'Architecture',
-    readTime: '4 min',
+    title: 'What MIHORA.TECH Does',
+    category: 'Overview',
+    readTime: '3 min',
     summary:
-      'Executive architecture codex defining the sovereign engineering principles established by co-founders M. Matti ul Hasnain and Omema Iqbal.',
+      'A plain-language overview of MIHORA.TECH as a service-based B2B staffing and IT support provider in the United States.',
     content: [
-      'MIHORA.TECH is an international sovereign systems engineering organization established by M. Matti ul Hasnain (Principal Systems Architect) and Omema Iqbal (Operations Director). The firm operates US command nodes across our US Command Hub with global physical and digital deployment capabilities.',
-      'Unlike conventional software development shops or outsourcers, MIHORA engineers across the complete vertical spectrum—from silicon, optical transceivers, structured server racks, and SCADA automation to distributed microservices, low-latency APIs, and 24/7 autonomous SRE telemetry.',
-      'Every system engineered by MIHORA adheres to the Sovereign Computing Axiom: zero unvetted dependencies, verifiable hardware topologies, mathematical SLA guarantees, and strict jurisdictional data sovereignty.',
+      'MIHORA.TECH is a service-based B2B provider focused on three closely related services: dispatch roles (field engineer dispatch), permanent roles (permanent placement), and IT support with related staffing.',
+      'The model is simple. A client states an IT support requirement, and MIHORA dispatches a related engineer who is available in the area to attend the client site onsite. Our engineers are people providing a service, and every arrangement is scoped and confirmed for the specific request.',
+      'MIHORA has 180 dispatch employees. Availability for a particular site, date, and skill set is always checked and confirmed before a visit is agreed — it is never assumed.',
     ],
     specs: [
-      { label: 'Global Founders', value: 'M. Matti ul Hasnain & Omema Iqbal' },
-      { label: 'Command Nodes', value: 'US Command Hub & US Hub' },
-      { label: 'Primary Focus', value: 'Physical Datacenter & Digital Systems Engineering' },
-      { label: 'Production SLA', value: '99.999% High-Availability Quorum' },
+      { label: 'Services', value: 'Dispatch Roles · Permanent Roles · IT Support' },
+      { label: 'Service Area', value: 'United States' },
+      { label: 'Dispatch Employees', value: '180' },
+      { label: 'Dispatch Requests', value: 'dispatch@mihora.tech' },
     ],
     codeSnippet: {
-      title: 'Global Hub Quorum Protocol Schema',
-      language: 'json',
-      code: `{
-  "system": "MIHORA.TECH",
-  "commandNodes": [
-    { "id": "US-EAST-01", "region": "US", "timezone": "US Eastern Time", "status": "ACTIVE_PRIMARY" },
-    { "id": "US-01", "region": "US", "timezone": "UTC-5", "status": "ACTIVE_REDUNDANT" }
-  ],
-  "latencyTarget": "<25ms inter-hub quorum",
-  "governance": "Dual-Stewardship (Hasnain / Iqbal)"
-}`,
+      title: 'Dispatch Request Template',
+      language: 'text',
+      code: `To: dispatch@mihora.tech
+Subject: Onsite dispatch request — [city, state]
+
+Requirement: [what IT support task is needed]
+Site area: [city and state of the site]
+Preferred timing: [date and time window]
+Site contact: [name and how to reach them]
+Access notes: [check-in, escort, or site rules]
+Task details: [equipment, tools, or preparation needed]`,
     },
   },
   {
-    id: 'nine-layer-stack',
-    title: 'The 9-Layer Sovereign Stack',
-    category: 'Architecture',
-    readTime: '6 min',
+    id: 'dispatch-process',
+    title: 'How a Dispatch Request Works',
+    category: 'Dispatch Roles',
+    readTime: '4 min',
     summary:
-      'Comprehensive breakdown of MIHORA’s full-span architectural layers spanning Layer 0 (Physical Substrate) to Layer 8 (Autonomous Orchestration).',
+      'The step-by-step process from stating a requirement to an engineer attending your site onsite.',
     content: [
-      'Layer 0: Physical Substrate & Power Distribution (3-Phase PDU, N+2 Generator redundant rails, environmental heat management).',
-      'Layer 1: Structured Fiber & Copper Cabling (OM4 MPO/MTP multifiber trunks, Cat6A shielded, OTDR laser interferometry testing).',
-      'Layer 2: Silicon & Bare-Metal Compute (Enterprise compute nodes, ECC memory, IPMI/iLO out-of-band management).',
-      'Layer 3: Network Topologies & Spine-Leaf Fabrics (EVPN-VXLAN, BGP peering, air-gapped management VLANs).',
-      'Layer 4: Storage Area Networks & Distributed Storage (NVMe-over-Fabrics, Ceph, ZFS zpools with automated scrubbing).',
-      'Layer 5: Sovereign Container & VM Runtime (Bare-metal Kubernetes, microVM isolation, immutable host kernels).',
-      'Layer 6: Distributed Microservices & Event Streams (gRPC binary protocols, Kafka clusters, sub-millisecond serialization).',
-      'Layer 7: Identity, Cryptography & Sovereign Access (Hardware HSM, mTLS zero-trust tokens, biometric PAM).',
-      'Layer 8: Autonomous Orchestration & SRE Telemetry (Real-time telemetry pipelines, anomaly triggers, automated self-healing).',
+      'Step 1 — State the requirement. Email dispatch@mihora.tech with the IT support task, the site area, your preferred timing, and a site contact. The clearer the requirement, the easier it is to match the right engineer.',
+      'Step 2 — Availability is checked. MIHORA checks for a related engineer available in the area for the timing you need. If the timing or scope needs adjustment, that is discussed with you openly.',
+      'Step 3 — The visit is confirmed. Scope, timing, site access instructions, and any preparation are agreed before travel. Nothing is left to assumption on the day.',
+      'Step 4 — Onsite attendance and report-back. The engineer attends site, works to your instructions and site rules, and findings or next steps are reported back to your contact.',
     ],
     specs: [
-      { label: 'Fabric Topology', value: 'Non-blocking Spine-Leaf Clos (400Gbps)' },
-      { label: 'Zero-Trust Standard', value: 'mTLS v1.3 with Hardware HSM' },
-      { label: 'Verification Protocol', value: 'Fluke Networks Certified OTDR' },
+      { label: 'Start a Request', value: 'dispatch@mihora.tech' },
+      { label: 'You Provide', value: 'Requirement, site area, timing, site contact' },
+      { label: 'MIHORA Confirms', value: 'Engineer availability, scope, and visit details' },
     ],
   },
   {
-    id: 'datacenter-hardware',
-    title: 'Physical Datacenter & Fiber Infrastructure',
-    category: 'Hardware',
-    readTime: '5 min',
+    id: 'permanent-roles',
+    title: 'Permanent Roles and Placement',
+    category: 'Permanent Roles',
+    readTime: '3 min',
     summary:
-      'Standards and methodologies for enterprise server rack deployments, cable dress, and optical splice tolerances.',
+      'How permanent placement works when you want a long-term member of your own team rather than a dispatched engineer.',
     content: [
-      'Physical infrastructure is the bedrock of sovereign digital independence. MIHORA field engineering teams execute physical datacenter rack build-outs with millimeter precision.',
-      'Optical fiber splicing standards require core-alignment fusion with insertion loss strictly ≤ 0.05 dB per splice. Every fiber run is verified via dual-wavelength optical time-domain reflectometry (OTDR 850nm/1300nm multi-mode and 1310nm/1550nm single-mode).',
-      'Structured copper cabling utilizes Cat6A STP shielded solid copper certified to 500 MHz, terminated to TIA-568-B specifications with continuous shield bond verification.',
+      'Permanent placement is for roles you intend to fill long-term. You share the role profile — responsibilities, required experience, location, and how your hiring process works — and MIHORA discusses suitable candidates with you.',
+      'Interviews and the final selection decision remain with your organization. Placement terms are confirmed in writing before the start date, so expectations are clear on both sides.',
+      'To discuss a permanent role, email hr@mihora.tech with the role profile. Candidates interested in roles can also reach the team at the same address.',
     ],
     codeSnippet: {
-      title: 'Fiber Splice Loss Tolerance Matrix',
-      language: 'yaml',
-      code: `standards:
-  single_mode_9_125:
-    max_attenuation_1310nm: 0.35 dB/km
-    max_attenuation_1550nm: 0.22 dB/km
-    max_splice_loss: 0.05 dB
-    min_return_loss: 55.0 dB
-  multimode_om4:
-    max_attenuation_850nm: 2.8 dB/km
-    max_splice_loss: 0.10 dB`,
+      title: 'Permanent Role Brief Template',
+      language: 'text',
+      code: `To: hr@mihora.tech
+Subject: Permanent role — [role title, city, state]
+
+Role responsibilities: [what the person will do]
+Required experience: [skills and background needed]
+Location: [site or working pattern]
+Hiring process: [interview steps and decision makers]
+Preferred start: [timing]`,
     },
   },
   {
-    id: 'US command-telemetry',
-    title: 'US Command Hub Synchronous Telemetry',
-    category: 'Operations',
-    readTime: '4 min',
+    id: 'it-support',
+    title: 'IT Support and Related Staffing',
+    category: 'IT Support',
+    readTime: '3 min',
     summary:
-      'Detailed mechanics of the our US Command Hub command telemetry loop and follow-the-sun SRE operations.',
+      'How IT support requests are scoped, and how contract staffing fits alongside dispatch and permanent roles.',
     content: [
-      'MIHORA.TECH maintains continuous operational resilience via a US Command Hub located in our US Command Hub.',
-      'The hubs operate on an asynchronous dual-write quorum model. Telemetry heartbeats from customer infrastructures are collected simultaneously at both nodes via encrypted UDP/gRPC streaming.',
-      'If either node experiences regional internet exchange disruption, the alternate node assumes primary active dispatch within 120 milliseconds with zero dropped state.',
+      'IT support requests start with the requirement: what is not working, what needs to change, or what hands-on help the site needs. Where a task can be prepared remotely, that preparation helps the onsite visit go smoothly.',
+      'When the need is added capacity for a defined period rather than a single visit or a permanent hire, contract staffing can be discussed. The assignment scope, working pattern, location, and duration are agreed upfront.',
+      'General IT support inquiries can be sent to support@mihora.tech. If the need is specifically an onsite engineer, dispatch@mihora.tech is the direct route.',
     ],
     specs: [
-      { label: 'Failover Window', value: '< 120 milliseconds' },
-      { label: 'Telemetry Stream', value: 'gRPC over TLS 1.3' },
-      { label: 'Heartbeat Frequency', value: '500ms intervals' },
+      { label: 'General Support', value: 'support@mihora.tech' },
+      { label: 'Onsite Dispatch', value: 'dispatch@mihora.tech' },
+      { label: 'Permanent & Contract Roles', value: 'hr@mihora.tech' },
     ],
   },
   {
-    id: 'scada-automation',
-    title: 'Industrial Automation & SCADA Edge Bridges',
-    category: 'Automation',
-    readTime: '5 min',
+    id: 'preparing-your-site',
+    title: 'Preparing Your Site for an Engineer Visit',
+    category: 'Dispatch Roles',
+    readTime: '3 min',
     summary:
-      'Field-proven edge architectures connecting industrial PLC hardware, sensors, and Modbus/CAN networks to secure telemetry backends.',
+      'What to have ready so an onsite visit is effective: access, contacts, task details, and site rules.',
     content: [
-      'In critical industrial environments (energy distribution, manufacturing, building automation), legacy PLC controllers cannot be exposed to the public internet.',
-      'MIHORA deploys ruggedized edge gateways with dual air-gapped network interfaces. The southbound interface communicates via RS-485, Modbus TCP, OPC-UA, or CAN bus.',
-      'The northbound interface transmits one-way cryptographically signed telemetry over optical isolation diodes to the cloud control plane, eliminating attack vectors.',
+      'Name a site contact who can meet the engineer, confirm the task, and answer questions during the visit. Share check-in procedures, escort requirements, parking or entry instructions, and any site safety rules in advance.',
+      'Describe the task in practical terms: what equipment is involved, what outcome you need, and anything the engineer should bring or be aware of. Photos or notes about the setup, where appropriate, help preparation.',
+      'If anything changes — timing, access, or scope — tell us as early as possible so the arrangement can be updated and reconfirmed rather than improvised on arrival.',
     ],
-    codeSnippet: {
-      title: 'Modbus TCP Telemetry Poller Configuration',
-      language: 'json',
-      code: `{
-  "edgeNode": "MIHORA-EDGE-IND-04",
-  "southbound": {
-    "protocol": "MODBUS_TCP",
-    "port": 502,
-    "pollIntervalMs": 1000,
-    "registers": [
-      { "addr": 40001, "name": "generator_phase1_voltage", "unit": "V" },
-      { "addr": 40002, "name": "chiller_exhaust_temp", "unit": "C" }
-    ]
-  },
-  "northbound": {
-    "encryption": "AES-256-GCM",
-    "tunnel": "WireGuard Airgap Diode"
-  }
-}`,
-    },
   },
   {
-    id: 'governance-sovereignty',
-    title: 'Data Sovereignty, Compliance & Governance',
-    category: 'Governance',
-    readTime: '4 min',
+    id: 'working-together',
+    title: 'Expectations, Conduct, and Communication',
+    category: 'Working Together',
+    readTime: '3 min',
     summary:
-      'Legal policies, SOC 2 Type II, ISO 27001 compliance standards, and sovereign data boundary enforcement.',
+      'General expectations for engineer conduct onsite, client responsibilities, and how changes are handled.',
     content: [
-      'Data sovereignty dictates that digital data is subject to the laws and governance structures of the nation in which it is collected and processed.',
-      'MIHORA engineers architectures where encryption keys remain strictly under sovereign client control via dedicated Hardware Security Modules (HSMs). Neither cloud vendors nor intermediate proxies hold custody of decryption certificates.',
-      'All personnel are vetted under strict non-disclosure and security clearance protocols managed directly by Operations Director Omema Iqbal.',
+      'Engineers attending your site work to your instructions and your site rules. Access to systems, areas, and information is limited to what the agreed task requires, and anything site-specific — such as additional checks or paperwork — is agreed in writing before the visit.',
+      'In return, the client provides accurate requirement details, safe site access, and a contact who can confirm the task and accept the completed work.',
+      'If a requirement changes or a concern arises during an assignment, raise it promptly with MIHORA so it can be addressed directly. Clear communication on both sides is what makes dispatch and staffing arrangements work well.',
     ],
     specs: [
-      { label: 'Compliance Standards', value: 'ISO 27001, SOC 2 Type II, GDPR, HIPAA' },
-      { label: 'Key Custody', value: 'Zero-Knowledge Client HSM' },
-      { label: 'Executive Governance', value: 'Omema Iqbal (Operations Director)' },
+      { label: 'Onsite Conduct', value: 'Follows client instructions and site rules' },
+      { label: 'Access', value: 'Limited to the agreed task' },
+      { label: 'Changes', value: 'Discussed and reconfirmed, never assumed' },
     ],
   },
 ];
@@ -187,41 +161,42 @@ export default function Docs() {
   return (
     <div className="w-full pb-20 bg-surface">
       <SEOHead
-        title="Technical Documentation & Systems Architecture Codex | MIHORA.TECH"
-        description="Official technical documentation, 9-layer engineering specifications, fiber splicing standards, SCADA bridges, and US Command Hub telemetry protocols of MIHORA.TECH."
-        keywords="MIHORA documentation, systems architecture codex, 9-layer stack, datacenter standards, fiber optic splicing, SRE telemetry, M. Matti ul Hasnain, Omema Iqbal"
+        title="Documentation: Dispatch, Permanent Roles & IT Support | MIHORA.TECH"
+        description="How MIHORA.TECH dispatch requests, permanent placement, and IT support staffing work, with request templates and site preparation guidance."
+        keywords="MIHORA documentation, field engineer dispatch, permanent placement, IT support staffing, dispatch request process"
         canonicalPath="/docs"
       />
 
       {/* Hero Banner */}
       <section className="w-full border-b border-outline/20 bg-surface-container-lowest py-14 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-5">
-          <Breadcrumbs items={[{ label: 'Resources', path: '/resources' }, { label: 'Documentation Codex' }]} />
+          <Breadcrumbs items={[{ label: 'Resources', path: '/resources' }, { label: 'Documentation' }]} />
           <Reveal>
             <div className="flex items-center gap-2 text-primary font-mono text-xs tracking-wider uppercase font-semibold">
               <Terminal size={14} />
-              <span>MIHORA Systems Specification · Codex 2025</span>
+              <span>MIHORA Service Guide</span>
             </div>
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="font-headline text-3xl sm:text-5xl font-extrabold text-on-surface tracking-tight leading-tight">
-              Systems Architecture &amp; Engineering Codex
+              Dispatch, Permanent Roles &amp; IT Support — How It Works
             </h1>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="text-on-surface-variant max-w-3xl leading-relaxed text-base sm:text-lg">
-              Authoritative technical documentation covering physical datacenter build-outs, fiber optics standards, synchronous US Command Hub telemetry between our US Command Hub, and sovereign distributed architectures.
+              Practical documentation for stating a requirement, preparing your site, and working
+              with a dispatched engineer or a permanent placement.
             </p>
           </Reveal>
           <div className="flex flex-wrap items-center gap-3 pt-1 text-xs font-mono text-on-surface-variant">
             <span className="px-2.5 py-1 bg-surface-container rounded-md border border-outline/25 font-semibold text-secondary">
-              Founders: M. Matti ul Hasnain &amp; Omema Iqbal
+              180 Dispatch Employees
             </span>
             <span className="px-2.5 py-1 bg-surface-container rounded-md border border-outline/25">
-              Hub Nodes: LON (US) &amp; SYS
+              United States
             </span>
             <span className="px-2.5 py-1 bg-primary/10 text-primary font-semibold rounded-md border border-primary/25">
-              Production Verified
+              dispatch@mihora.tech
             </span>
           </div>
         </div>
@@ -235,7 +210,7 @@ export default function Docs() {
             <div className="flex items-center justify-between pb-4 border-b border-outline/15 mb-4">
               <div className="flex items-center gap-2 font-mono text-xs uppercase font-bold text-on-surface">
                 <BookOpen size={14} className="text-primary" />
-                <span>Documentation Codex</span>
+                <span>Service Guide Chapters</span>
               </div>
               <span className="text-[11px] font-mono text-on-surface-variant">
                 {DOC_CHAPTERS.length} Chapters
@@ -273,16 +248,17 @@ export default function Docs() {
 
             <div className="mt-6 pt-5 border-t border-outline/15 space-y-3">
               <div className="text-[11px] font-mono text-on-surface-variant uppercase tracking-wider font-bold">
-                Direct Engineering Dispatch
+                Start a Dispatch Request
               </div>
               <p className="text-xs text-on-surface-variant">
-                Need bespoke hardware specs, datacenter build-outs, or sovereign RFPs?
+                State your IT support requirement and site area, and we will check engineer
+                availability in the area.
               </p>
               <Link
                 to="/contact/"
                 className="w-full flex items-center justify-center gap-2 py-2.5 px-3 bg-surface-container hover:bg-surface-container-high border border-outline/25 rounded-lg text-xs font-semibold text-primary transition-all"
               >
-                <span>Request Architectural Consultation</span>
+                <span>Contact MIHORA</span>
                 <ChevronRight size={12} />
               </Link>
             </div>
@@ -316,7 +292,7 @@ export default function Docs() {
               <div className="p-5 bg-surface-container rounded-xl border border-outline/20 space-y-3">
                 <div className="font-mono text-xs uppercase font-bold text-primary tracking-wider flex items-center gap-2">
                   <CheckCircle2 size={14} />
-                  <span>Verified Architectural Parameters</span>
+                  <span>Key Details</span>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                   {activeChapter.specs.map((spec, i) => (
@@ -337,7 +313,7 @@ export default function Docs() {
                     type="button"
                     onClick={() => handleCopyCode(activeChapter.codeSnippet!.code)}
                     className="flex items-center gap-1.5 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded text-[11px] transition-all cursor-pointer"
-                    title="Copy code"
+                    title="Copy template"
                   >
                     {copiedCode ? <Check size={12} className="text-emerald-400" /> : <Copy size={12} />}
                     <span>{copiedCode ? 'Copied' : 'Copy'}</span>
@@ -351,12 +327,14 @@ export default function Docs() {
 
             <div className="pt-6 border-t border-outline/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-on-surface-variant">
               <div>
-                <span>Architectural Authority: </span>
-                <strong className="text-on-surface">M. Matti ul Hasnain &amp; Omema Iqbal</strong>
+                <span>Questions: </span>
+                <a href="mailto:support@mihora.tech" className="text-primary font-semibold hover:underline">
+                  support@mihora.tech
+                </a>
               </div>
               <div className="flex items-center gap-3">
                 <Link to="/faq/" className="text-primary hover:underline flex items-center gap-1">
-                  <span>View Entity FAQ</span>
+                  <span>View FAQ</span>
                   <ChevronRight size={12} />
                 </Link>
               </div>

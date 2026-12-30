@@ -1,4 +1,6 @@
 # RFC 9309 & GEO AI Crawler Specification for MIHORA.TECH
+# MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support
+# Service-based B2B IT support in the United States. State your requirement and MIHORA dispatches a related engineer available in your area to work onsite.
 # https://mihora.tech/
 
 User-agent: *

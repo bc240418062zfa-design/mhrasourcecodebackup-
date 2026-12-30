@@ -7,34 +7,41 @@ import { VISUAL_ASSETS } from '../assets/visuals';
 
 const COMPARISON_ROWS = [
   {
-    criterion: 'Scope of Accountability',
-    mihora: 'Unified Layers 1–9: bare-metal, OS2 optics, software, & 24/7 SRE',
-    hyperscale: 'Shared cloud abstractions only; no physical plant or premise custody',
-    agency: 'Fragmented app code + outsourced electrical subcontractors',
+    criterion: 'What it is',
+    dispatch:
+      'A field engineer is dispatched onsite for a defined IT support requirement at your US site',
+    permanent: 'A candidate is placed into a long-term role on your own team',
+    contract: 'An engineer supports your team for an agreed assignment period',
   },
   {
-    criterion: 'Data & Key Sovereignty',
-    mihora: '100% client-owned HSM keys, Git repos & Terraform state',
-    hyperscale: 'Platform IAM coupling & proprietary PaaS runtime dependencies',
-    agency: 'Often retained inside agency-managed vendor accounts',
+    criterion: 'Best suited to',
+    dispatch: 'Specific onsite tasks, site visits, and hands-on support needs as they arise',
+    permanent: 'Ongoing roles where continuity and team membership matter most',
+    contract: 'Defined projects, cover, or added capacity for a set period',
   },
   {
-    criterion: 'Physical Optical Verification',
-    mihora: 'Signed bidirectional EXFO OTDR traces (<= 0.03 dB splice target)',
-    hyperscale: 'Abstract virtual VPCs; invisible physical transport topology',
-    agency: 'No calibrated optical or Fluke copper field instrumentation',
+    criterion: 'How it starts',
+    dispatch: 'You state the requirement, site location, and timing; availability in the area is checked',
+    permanent: 'You share the role profile; suitable candidates are discussed with you',
+    contract: 'You share the assignment scope, skills needed, and expected duration',
   },
   {
-    criterion: 'Bandwidth & Data Egress Economics',
-    mihora: 'Predictable flat bare-metal & direct carrier peering rates',
-    hyperscale: 'Escalating per-GB egress & cross-AZ transfer surcharges',
-    agency: 'Unoptimized third-party SaaS API token overhead',
+    criterion: 'Who directs the work',
+    dispatch: 'Your team defines the task and site rules; the engineer works to your instructions onsite',
+    permanent: 'You employ and manage the person as part of your team',
+    contract: 'Day-to-day direction is agreed between you and MIHORA before the assignment starts',
   },
   {
-    criterion: 'Operational Response Structure',
-    mihora: 'Synchronized US Command Hub & US Hub (UTC-5) SRE watchdesks',
-    hyperscale: 'Tiered ticket queues without dedicated physical dispatch rigs',
-    agency: 'Business-hours support; no 4-hour emergency hardware break-fix',
+    criterion: 'Commitment',
+    dispatch: 'Per request — each dispatch is scoped and confirmed individually',
+    permanent: 'Long-term, as a permanent member of your organization',
+    contract: 'For the agreed assignment period, with any extension discussed in advance',
+  },
+  {
+    criterion: 'What to prepare',
+    dispatch: 'Site address area, access instructions, task details, and preferred timing',
+    permanent: 'Role responsibilities, required experience, location, and hiring process',
+    contract: 'Assignment goals, working pattern, location, and start and end expectations',
   },
 ];
 
@@ -42,8 +49,8 @@ export default function Compare() {
   return (
     <div className="flex flex-col w-full">
       <SEOHead
-        title="Architecture Comparison: Sovereign Custody vs. Cloud Lock-In | MIHORA.TECH"
-        description="Direct technical comparison matrix evaluating MIHORA Full-Span Sovereign Custody against hyperscale public cloud lock-in and fragmented software agencies."
+        title="Dispatch vs. Permanent vs. Contract Staffing | MIHORA.TECH"
+        description="Compare MIHORA.TECH dispatch roles, permanent placement, and contract IT staffing to choose the right model for your US site or team."
         canonicalPath="/compare"
       />
 
@@ -54,34 +61,36 @@ export default function Compare() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-primary font-semibold">
                   <Scale size={14} />
-                  <span>Decision &amp; Trade-Off Analysis</span>
+                  <span>Choosing an Engagement Model</span>
                 </div>
               </Reveal>
 
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-4xl sm:text-5xl text-on-surface tracking-tight leading-[1.08]">
-                  Sovereign Full-Span Engineering vs. Hyperscale &amp; Fragmented Vendors
+                  Dispatch, Permanent, or Contract: Which Fits Your Need?
                 </h1>
               </MaskTextReveal>
 
               <Reveal delay={0.12}>
                 <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
-                  An objective operational comparison for CTOs, infrastructure directors, and regulated
-                  institutions deciding how to own critical compute, networking, and software platforms.
+                  MIHORA.TECH is a service-based B2B staffing and support provider. Tell us the IT
+                  support requirement, and we can dispatch a related engineer available in the area
+                  to your site, help you hire permanently, or discuss contract support. This page
+                  compares the three models so you can choose with confidence.
                 </p>
               </Reveal>
             </div>
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-outline/25 shadow-lg">
                 <img
-                  src={VISUAL_ASSETS.heroDatacenterHall}
-                  alt="MIHORA.TECH dedicated bare-metal datacenter hall"
+                  src={VISUAL_ASSETS.fieldEngineeringEdge}
+                  alt="Field engineer providing onsite IT support"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                   <span className="absolute bottom-3 left-4 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                    Client-Owned Bare Metal &middot; Zero Egress Tax
+                    Onsite Dispatch &middot; Permanent Roles &middot; IT Support
                   </span>
                 </div>
               </div>
@@ -102,13 +111,13 @@ export default function Compare() {
                       Evaluation Dimension
                     </th>
                     <th className="p-5 font-headline text-base font-extrabold text-primary w-1/4 bg-primary/5">
-                      MIHORA.TECH Sovereign Model
+                      Dispatch Roles
                     </th>
                     <th className="p-5 font-headline text-sm font-bold text-on-surface w-1/4">
-                      Hyperscale Public Cloud
+                      Permanent Roles
                     </th>
                     <th className="p-5 font-headline text-sm font-bold text-on-surface w-1/4">
-                      Conventional Dev Agencies
+                      Contract Staffing
                     </th>
                   </tr>
                 </thead>
@@ -119,19 +128,19 @@ export default function Compare() {
                       <td className="p-5 text-on-surface bg-primary/[0.03] align-top">
                         <div className="flex items-start gap-2">
                           <Check size={16} className="text-primary mt-0.5 shrink-0" />
-                          <span className="font-medium leading-relaxed">{row.mihora}</span>
+                          <span className="font-medium leading-relaxed">{row.dispatch}</span>
                         </div>
                       </td>
                       <td className="p-5 text-on-surface-variant align-top">
                         <div className="flex items-start gap-2">
                           <Minus size={15} className="text-outline mt-0.5 shrink-0" />
-                          <span className="leading-relaxed">{row.hyperscale}</span>
+                          <span className="leading-relaxed">{row.permanent}</span>
                         </div>
                       </td>
                       <td className="p-5 text-on-surface-variant align-top">
                         <div className="flex items-start gap-2">
                           <Minus size={15} className="text-outline mt-0.5 shrink-0" />
-                          <span className="leading-relaxed">{row.agency}</span>
+                          <span className="leading-relaxed">{row.contract}</span>
                         </div>
                       </td>
                     </tr>
@@ -141,27 +150,31 @@ export default function Compare() {
             </div>
           </Reveal>
 
-          {/* When Hyperscale vs Sovereign fits */}
+          {/* When each model fits */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
             <Reveal>
               <div className="surface-card rounded-2xl p-7 space-y-3 h-full">
                 <div className="font-mono text-xs font-bold uppercase text-primary">
-                  Best Fit · MIHORA Full-Span Custody
+                  Best Fit · Dispatch Roles
                 </div>
                 <h2 className="font-headline text-xl font-bold text-on-surface">
-                  When Predictable Latency, Residency &amp; Physical Control Matter
+                  When You Need Hands Onsite for a Defined Requirement
                 </h2>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Ideal for interbank settlement platforms, industrial utilities requiring SCADA
-                  air-gapping, hospitals operating private 5G cores, and high-egress AI or media
-                  platforms escaping punitive cloud bandwidth fees.
+                  State the IT support requirement, the site location, and the timing you need.
+                  MIHORA checks for a related engineer available in the area and confirms the
+                  arrangement with you before anyone travels. Email{' '}
+                  <a href="mailto:dispatch@mihora.tech" className="text-primary font-semibold hover:underline">
+                    dispatch@mihora.tech
+                  </a>{' '}
+                  to start a request.
                 </p>
                 <Link
                   to="/tools/"
                   onClick={() => playUiChime('click')}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline pt-1"
                 >
-                  <span>Model 5-Year TCO Impact</span>
+                  <span>Prepare Your Dispatch Request</span>
                   <ArrowRight size={13} />
                 </Link>
               </div>
@@ -170,22 +183,26 @@ export default function Compare() {
             <Reveal delay={0.08}>
               <div className="surface-card rounded-2xl p-7 space-y-3 h-full">
                 <div className="font-mono text-xs font-bold uppercase text-secondary">
-                  Hybrid Interconnects
+                  Best Fit · Permanent &amp; Contract
                 </div>
                 <h2 className="font-headline text-xl font-bold text-on-surface">
-                  Need Hybrid Cloud-to-Premise Bursting?
+                  Building a Team, or Adding Capacity for a Period?
                 </h2>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  MIHORA also architects redundant BGP Direct Connect and optical cross-connect rings
-                  linking on-premise sovereign vaults seamlessly into AWS, GCP, or Azure burst zones
-                  without sacrificing primary key custody.
+                  For a long-term hire, permanent placement puts the person on your own team. For a
+                  defined assignment, contract staffing adds support for an agreed period. Share
+                  the role profile with{' '}
+                  <a href="mailto:hr@mihora.tech" className="text-primary font-semibold hover:underline">
+                    hr@mihora.tech
+                  </a>{' '}
+                  and we will discuss suitable next steps.
                 </p>
                 <Link
-                  to="/services/digital-engineering/"
+                  to="/services/"
                   onClick={() => playUiChime('click')}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline pt-1"
                 >
-                  <span>Inspect Hybrid Cloud Engineering</span>
+                  <span>Explore Staffing Services</span>
                   <ArrowRight size={13} />
                 </Link>
               </div>

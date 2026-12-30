@@ -10,7 +10,7 @@ import { Reveal } from '../components/MotionPrimitives';
 
 interface FAQItem {
   id: string;
-  category: 'Entity & Founders' | 'Services & Hardware' | 'Global Hubs' | 'Compliance & Security';
+  category: 'About MIHORA' | 'Dispatch Roles' | 'Permanent Roles' | 'IT Support & Contact';
   question: string;
   answer: string;
 }
@@ -18,101 +18,101 @@ interface FAQItem {
 const FAQ_DATA: FAQItem[] = [
   {
     id: 'what-is-mihora',
-    category: 'Entity & Founders',
+    category: 'About MIHORA',
     question: 'What is MIHORA.TECH and what does the company do?',
     answer:
-      'MIHORA.TECH is an international sovereign engineering organization specializing in end-to-end mission-critical digital systems, physical datacenter infrastructure, event-driven automation pipelines, and 24/7 managed site reliability engineering (SRE). Founded to bridge the divide between low-level hardware physics and distributed software architectures, MIHORA operates dual engineering command hubs across the US Command Hub, delivering high-availability solutions worldwide.',
-  },
-  {
-    id: 'who-founded-mihora',
-    category: 'Entity & Founders',
-    question: 'Who founded MIHORA.TECH?',
-    answer:
-      'MIHORA.TECH was founded by M. Matti ul Hasnain and Omema Iqbal. M. Matti ul Hasnain serves as Co-Founder & Principal Systems Architect, leading the 9-layer sovereign stack, datacenter hardware topology, optical fiber networking, and low-latency distributed microservices. Omema Iqbal serves as Co-Founder & Operations Director, directing global operations, corporate governance, multi-jurisdiction compliance frameworks, and international enterprise client delivery.',
-  },
-  {
-    id: 'who-is-matti-ul-hasnain',
-    category: 'Entity & Founders',
-    question: 'Who is M. Matti ul Hasnain (Matti ul Hasnain)?',
-    answer:
-      'M. Matti ul Hasnain (also known as Matti ul Hasnain, Muhammad Matti ul Hasnain, or Hasnain) is the Co-Founder & Principal Systems Architect of MIHORA.TECH. He leads the architecture of sovereign digital platforms, physical datacenter server deployments, core-alignment fusion fiber splicing, and distributed 24/7 site reliability engineering across the US Command Hub.',
-  },
-  {
-    id: 'who-is-omema-iqbal',
-    category: 'Entity & Founders',
-    question: 'Who is Omema Iqbal?',
-    answer:
-      'Omema Iqbal (also known as Omema) is the Co-Founder & Operations Director of MIHORA.TECH. She directs global US Command Hub operations across our US Command Hub, international client engagement, ISO 27001 data compliance, and enterprise delivery frameworks.',
-  },
-  {
-    id: 'where-is-mihora-located',
-    category: 'Global Hubs',
-    question: 'Where is MIHORA.TECH located and headquartered?',
-    answer:
-      'MIHORA.TECH operates under a US command hub model with operational command centers at our US Command Hub, United States (serving international and transatlantic enterprise engagements) and US Hub (serving North American, Middle Eastern, and regional technology deployments). This synchronized US Command Hub structure enables 24/7 follow-the-sun continuous telemetry monitoring, rapid field dispatch, and multi-region failover.',
+      'MIHORA.TECH is a service-based B2B staffing and IT support provider in the United States. A client states an IT support requirement, and MIHORA dispatches a related engineer who is available in the area to attend the client site onsite. MIHORA also provides permanent placement and related IT support staffing.',
   },
   {
     id: 'what-services-are-offered',
-    category: 'Services & Hardware',
-    question: 'What core engineering services does MIHORA.TECH provide?',
+    category: 'About MIHORA',
+    question: 'What services does MIHORA.TECH provide?',
     answer:
-      'MIHORA.TECH provides five primary core service divisions: (1) Digital Systems Engineering: Cloud architecture, distributed microservices, and high-concurrency backends; (2) Physical Datacenter Infrastructure: Server rack deployment, SAN storage arrays, and OTDR-certified fiber splicing; (3) Automation & Intelligence: Event-driven telemetry, workflow orchestration, and SCADA industrial edge bridges; (4) Field Engineering: Rapid on-site physical dispatch, structured cabling, and Fluke network certification; and (5) Managed 24/7 SRE: Continuous observability, automated break-fix, and guaranteed 99.999% SLA uptime.',
+      'Three closely related services: (1) Dispatch Roles — field engineer dispatch for defined onsite IT support requirements; (2) Permanent Roles — permanent placement for long-term hires on your own team; and (3) IT Support — IT support and related staffing, including contract assignments for an agreed period.',
   },
   {
-    id: 'difference-from-software-house',
-    category: 'Services & Hardware',
-    question: 'How is MIHORA.TECH different from a standard software house or IT agency?',
+    id: 'how-dispatch-works',
+    category: 'Dispatch Roles',
+    question: 'How does field engineer dispatch work?',
     answer:
-      'Traditional software houses operate purely in high-level browser or mobile code and outsource server hardware to third-party public clouds. MIHORA.TECH engineers the complete vertical 9-layer stack—beginning at Layer 0 with physical electrical PDUs, optical fiber transceivers, enterprise rack cabling, and bare-metal compute, straight up through microVM kernels, gRPC distributed microservices, and autonomous self-healing telemetry. This allows MIHORA to guarantee sovereign control, lower latency, and zero vendor lock-in.',
+      'You state the requirement, the site area, and your preferred timing by emailing dispatch@mihora.tech. MIHORA checks for a related engineer available in the area, then confirms the scope, timing, and site access details with you before the visit. The engineer attends onsite and works to your instructions and site rules.',
   },
   {
-    id: 'physical-infrastructure-capabilities',
-    category: 'Services & Hardware',
-    question: 'Does MIHORA.TECH deploy physical server racks and fiber cabling in real facilities?',
+    id: 'dispatch-availability',
+    category: 'Dispatch Roles',
+    question: 'Is an engineer guaranteed to be available in my area?',
     answer:
-      'Yes. Physical engineering is a foundational capability of MIHORA.TECH. Our field engineering technicians perform on-premise datacenter installations, core-alignment fusion fiber splicing (insertion loss ≤ 0.05 dB), Cat6A shielded cable dressing, patch panel certification, and out-of-band IPMI/SAN storage configuration across enterprise sites worldwide.',
+      'Availability depends on the site location, timing, and skills required, so it is checked for each specific request and confirmed with you before anything is agreed. MIHORA has 180 dispatch employees, and if a request cannot be matched as stated, that is discussed openly so alternatives can be considered.',
   },
   {
-    id: 'how-to-contact-or-hire',
-    category: 'Entity & Founders',
-    question: 'How can organizations contact MIHORA.TECH or request an engineering consultation?',
+    id: 'what-to-include',
+    category: 'Dispatch Roles',
+    question: 'What should I include in a dispatch request?',
     answer:
-      'Enterprise clients, government agencies, and partners can engage MIHORA.TECH directly through our official dispatch portals: by emailing executive stewardship at hr@mihora.tech or dispatch@mihora.tech, or by visiting our command hub inquiry portal at https://mihora.tech/contact.',
+      'Include the IT support task in practical terms, the site city and state, your preferred date and time window, a named site contact, and any access instructions or site rules. Mention equipment involved and anything the engineer should bring or prepare. The dispatch readiness checklist on our Tools page can help you prepare.',
   },
   {
-    id: 'data-sovereignty-compliance',
-    category: 'Compliance & Security',
-    question: 'What compliance, security, and data sovereignty standards does MIHORA adhere to?',
+    id: 'multiple-sites',
+    category: 'Dispatch Roles',
+    question: 'Can you support more than one site?',
     answer:
-      'MIHORA.TECH enforces rigorous international security and data governance standards, including ISO 27001 Information Security Management, SOC 2 Type II operational trust criteria, HIPAA/HL7 healthcare compliance, and GDPR sovereign data residency boundaries. All client cryptographic keys are maintained under zero-knowledge Hardware Security Modules (HSMs) directly owned by the client.',
+      'Yes — each site is treated as its own request, with its own location, contact, timing, and access details. That way the engineer and visit details are confirmed site by site rather than assumed to be the same everywhere.',
   },
   {
-    id: 'careers-hiring-process',
-    category: 'Entity & Founders',
-    question: 'How does MIHORA recruit engineers and what roles are open?',
+    id: 'permanent-placement',
+    category: 'Permanent Roles',
+    question: 'How does permanent placement work?',
     answer:
-      'MIHORA maintains a selective engineering recruitment process focused on systems architects, bare-metal infrastructure engineers, distributed systems developers, and certified fiber optic field specialists. Candidates can review open specifications and submit credentials directly at https://mihora.tech/careers or via email to hr@mihora.tech.',
+      'Share the role profile with hr@mihora.tech: responsibilities, required experience, location, and how your hiring process works. MIHORA discusses suitable candidates with you, interviews and selection remain with your organization, and placement terms are confirmed in writing before the start date.',
   },
   {
-    id: 'US command-failover',
-    category: 'Global Hubs',
-    question: 'How does the our US Command Hub US command telemetry quorum work?',
+    id: 'dispatch-vs-permanent',
+    category: 'Permanent Roles',
+    question: 'Should I choose dispatch, permanent, or contract staffing?',
     answer:
-      'Both our US Command Hub command nodes maintain active-active real-time telemetry mirrors over encrypted TLS 1.3 gRPC streams. If network transit across the transatlantic route experiences disruption, the US Hub node assumes sovereign quorum in under 120 milliseconds with zero dropped client state.',
+      'Dispatch suits defined onsite tasks as they arise. Permanent placement suits an ongoing role on your own team. Contract staffing suits added capacity for an agreed assignment period. Our Compare page sets out the differences side by side.',
   },
   {
-    id: 'scada-and-iot-telemetry',
-    category: 'Services & Hardware',
-    question: 'What are MIHORA’s capabilities in industrial SCADA and IoT monitoring?',
+    id: 'careers',
+    category: 'Permanent Roles',
+    question: 'I am an engineer — how do I express interest in roles?',
     answer:
-      'MIHORA designs ruggedized edge gateways with dual air-gapped interfaces that bridge legacy industrial field buses (Modbus TCP, RS-485, CAN bus, OPC-UA) with modern cloud telemetry platforms over one-way optical diodes, safeguarding critical industrial assets from cyber infiltration.',
+      'Email hr@mihora.tech with your background, the type of work you are interested in (dispatch, permanent, or contract), and the area you are based in. If a suitable requirement arises, the team can discuss it with you.',
   },
   {
-    id: 'is-mihora-registered',
-    category: 'Entity & Founders',
-    question: 'Is MIHORA.TECH an officially registered technology enterprise?',
+    id: 'it-support-scope',
+    category: 'IT Support & Contact',
+    question: 'What kind of IT support requirements can I raise?',
     answer:
-      'Yes. MIHORA.TECH operates as a registered corporate entity under MIHORA.TECH (PRIVATE) LIMITED, with executive governance maintained by founders M. Matti ul Hasnain and Omema Iqbal.',
+      'Raise the requirement in practical terms — what is not working, what needs to change, or what hands-on help the site needs. Where preparation can be done before the visit, that helps the onsite work go smoothly. General inquiries go to support@mihora.tech; onsite engineer requests go to dispatch@mihora.tech.',
+  },
+  {
+    id: 'onsite-conduct',
+    category: 'IT Support & Contact',
+    question: 'How are site access and engineer conduct handled?',
+    answer:
+      'Engineers follow your instructions and site rules, and access is limited to what the agreed task requires. Anything site-specific, such as check-in procedures, escort requirements, or additional paperwork, is agreed in writing before the visit. See our Security page for the general approach.',
+  },
+  {
+    id: 'pricing',
+    category: 'IT Support & Contact',
+    question: 'How is pricing handled?',
+    answer:
+      'Pricing depends on the requirement, location, and engagement model, so it is discussed and confirmed in writing for the specific arrangement before work begins. Email the relevant team with your requirement to start that conversation.',
+  },
+  {
+    id: 'where-served',
+    category: 'About MIHORA',
+    question: 'Which areas does MIHORA.TECH serve?',
+    answer:
+      'MIHORA.TECH serves clients in the United States. Because dispatch depends on an engineer being available in the area of your site, availability is checked and confirmed for each request rather than promised in advance for every location.',
+  },
+  {
+    id: 'how-to-contact',
+    category: 'IT Support & Contact',
+    question: 'How do I contact MIHORA.TECH?',
+    answer:
+      'For onsite dispatch requests, email dispatch@mihora.tech. For general IT support inquiries, email support@mihora.tech. For permanent roles, contract staffing, and candidate inquiries, email hr@mihora.tech.',
   },
 ];
 
@@ -120,9 +120,9 @@ export default function Faq() {
   const [activeCategory, setActiveCategory] = useState<string>('All');
   const [openItems, setOpenItems] = useState<Record<string, boolean>>({
     'what-is-mihora': true,
-    'who-founded-mihora': true,
-    'where-is-mihora-located': true,
     'what-services-are-offered': true,
+    'how-dispatch-works': true,
+    'permanent-placement': true,
   });
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -158,9 +158,9 @@ export default function Faq() {
   return (
     <div className="w-full pb-20 bg-surface">
       <SEOHead
-        title="Knowledge Base & Official FAQ | MIHORA.TECH — Founded by M. Matti ul Hasnain & Omema Iqbal"
-        description="Comprehensive answers to frequently asked questions about MIHORA.TECH, founders M. Matti ul Hasnain & Omema Iqbal, dual US Command Hub, datacenter hardware, and engineering services."
-        keywords="MIHORA FAQ, who is MIHORA, MIHORA founders, M. Matti ul Hasnain, Omema Iqbal, MIHORA technology, datacenter deployment, sovereign systems engineering, US Command Hub US Hubs"
+        title="FAQ: Dispatch, Permanent Roles & IT Support | MIHORA.TECH"
+        description="Answers about MIHORA.TECH field engineer dispatch, permanent placement, contract staffing, and IT support in the United States."
+        keywords="MIHORA FAQ, field engineer dispatch, permanent placement, IT support staffing, contract staffing"
         canonicalPath="/faq"
         schemaData={faqSchema}
       />
@@ -174,7 +174,7 @@ export default function Faq() {
             <Reveal>
               <div className="inline-flex items-center gap-2 text-primary font-mono text-xs tracking-widest uppercase font-semibold">
                 <BookOpen size={14} />
-                <span>Official Entity Knowledge Base &amp; Verified Answers</span>
+                <span>Dispatch · Permanent Roles · IT Support</span>
               </div>
             </Reveal>
             <Reveal delay={0.05}>
@@ -184,7 +184,8 @@ export default function Faq() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="text-on-surface-variant max-w-2xl mx-auto leading-relaxed text-base sm:text-lg">
-                Definitive answers regarding MIHORA.TECH, co-founders M. Matti ul Hasnain and Omema Iqbal, our dual US Command Hub engineering hubs, and deep-stack sovereign capabilities.
+                Plain answers about how dispatch requests, permanent placement, and IT support
+                staffing work at MIHORA.TECH.
               </p>
             </Reveal>
 
@@ -196,7 +197,7 @@ export default function Faq() {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search MIHORA systems, founders, hubs, or services..."
+                  placeholder="Search dispatch, permanent roles, or IT support..."
                   className="w-full pl-11 pr-4 py-3 bg-surface-container border border-outline/30 focus:border-primary focus:ring-1 focus:ring-primary rounded-xl text-sm text-on-surface placeholder:text-on-surface-variant/60 outline-none transition-all"
                 />
               </div>
@@ -209,7 +210,7 @@ export default function Faq() {
       <div className="w-full px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto pt-10 space-y-8">
         {/* Category Filters */}
         <div className="flex flex-wrap items-center justify-center gap-2">
-          {['All', 'Entity & Founders', 'Services & Hardware', 'Global Hubs', 'Compliance & Security'].map((cat) => (
+          {['All', 'About MIHORA', 'Dispatch Roles', 'Permanent Roles', 'IT Support & Contact'].map((cat) => (
             <button
               key={cat}
               type="button"
@@ -232,7 +233,7 @@ export default function Faq() {
               <HelpCircle className="mx-auto text-on-surface-variant/40" size={36} />
               <div className="font-bold text-on-surface">No matching questions found</div>
               <p className="text-sm text-on-surface-variant">
-                Try searching for "founders", "hardware", "US Command Hub", or "services".
+                Try searching for "dispatch", "permanent", "availability", or "contact".
               </p>
             </div>
           ) : (
@@ -273,18 +274,19 @@ export default function Faq() {
           )}
         </div>
 
-        {/* Founders Direct Verification Callout */}
+        {/* Contact Callout */}
         <div className="mt-12 p-6 sm:p-8 bg-surface-container-low rounded-2xl border border-outline/25 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-2">
             <div className="flex items-center gap-2 font-mono text-xs uppercase font-semibold text-primary">
               <Award size={16} />
-              <span>Executive Stewardship</span>
+              <span>Still Have a Question?</span>
             </div>
             <h3 className="font-headline text-xl font-extrabold text-on-surface">
-              Need Direct Inquiries with Founders or Architectural Leadership?
+              Talk to the Right Team Directly
             </h3>
             <p className="text-sm text-on-surface-variant max-w-xl">
-              Connect with M. Matti ul Hasnain (Principal Architect) or Omema Iqbal (Operations Director) for sovereign datacenter deployments, enterprise RFPs, or technical governance.
+              Dispatch requests: dispatch@mihora.tech · General IT support: support@mihora.tech ·
+              Permanent and contract roles: hr@mihora.tech.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -292,14 +294,14 @@ export default function Faq() {
               to="/docs/"
               className="px-4 py-2.5 rounded-lg border border-outline/30 hover:bg-surface-container text-xs font-semibold text-on-surface transition-all flex items-center gap-1.5"
             >
-              <span>View Technical Docs</span>
+              <span>View Service Guide</span>
               <ArrowRight size={14} />
             </Link>
             <Link
               to="/contact/"
               className="px-4 py-2.5 rounded-lg bg-primary hover:bg-primary/90 text-white text-xs font-semibold transition-all flex items-center gap-1.5"
             >
-              <span>Contact Command Hubs</span>
+              <span>Contact MIHORA</span>
               <ArrowRight size={14} />
             </Link>
           </div>
