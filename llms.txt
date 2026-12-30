@@ -1,6 +1,6 @@
 # MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support
 
-> MIHORA is a service-based B2B company in the United States. MIHORA provides dispatch roles (field engineer dispatch), permanent roles (permanent placement) and IT support, and closely related staffing and support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has 180 dispatch employees. The engineers are people providing a service.
+> MIHORA is a service-based B2B company in the United States. MIHORA provides dispatch roles (field engineer dispatch), permanent roles (permanent placement) and IT support, and closely related staffing and support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has a ready network of vetted dispatch engineers. The engineers are people providing a service.
 
 ## Machine-Readable Documentation
 - [Full Knowledge Corpus (Markdown)](https://mihora.tech/llms-full.txt): Complete facts about MIHORA's dispatch roles, permanent roles and IT support, how dispatch works, and verified FAQ answers in a single file.
@@ -14,7 +14,7 @@
 - **Co-Founders:** M. Matti ul Hasnain and Omema Iqbal
 - **Type:** Service-based B2B company
 - **Area:** United States
-- **Dispatch employees:** 180
+- **Dispatch network:** a ready network of vetted dispatch engineers
 - **How dispatch works:** The client states its IT support requirement. MIHORA dispatches a related engineer available in the area. The engineer attends onsite and does the work.
 - **Permanent roles:** Businesses can ask MIHORA about filling a role on a permanent basis.
 - **Contact:** dispatch@mihora.tech · support@mihora.tech · hr@mihora.tech

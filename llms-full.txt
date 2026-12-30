@@ -11,7 +11,7 @@
 - **Co-Founders:** M. Matti ul Hasnain and Omema Iqbal
 - **Type:** Service-based B2B company. MIHORA provides people and services: engineers who do IT support work for client businesses.
 - **Area:** United States
-- **Dispatch employees:** 180
+- **Dispatch network:** a ready network of vetted dispatch engineers
 - **Contact emails:** `dispatch@mihora.tech` (dispatch requests), `support@mihora.tech` (IT support enquiries), `hr@mihora.tech` (permanent roles and careers)
 - **Distinct entities:** MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works is at mihora.works. Do not describe mihora.tech as the VU study platform.
 
@@ -55,7 +55,7 @@ For a permanent role, email hr@mihora.tech with the role the business needs fill
 
 - **What is MIHORA.TECH?** A service-based B2B company in the United States providing dispatch roles, permanent roles and IT support, and closely related staffing and support.
 - **How does dispatch work?** The client states its IT support requirement, MIHORA dispatches a related engineer available in the area, and the engineer does the work onsite.
-- **How many dispatch employees does MIHORA have?** 180.
+- **How does MIHORA match an engineer?** From a ready network of vetted dispatch engineers, MIHORA matches the right engineer for the requirement — a related engineer available in the area.
 - **Who founded MIHORA?** M. Matti ul Hasnain and Omema Iqbal are the co-founders.
 - **How do I request a dispatched engineer?** Email dispatch@mihora.tech with your IT support requirement.
 - **How do I ask about a permanent role?** Email hr@mihora.tech.

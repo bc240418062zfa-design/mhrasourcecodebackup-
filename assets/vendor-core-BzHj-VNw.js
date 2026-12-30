@@ -1,4 +1,4 @@
-import{g as y2}from"./vendor-framework-CsULus7G.js";var Ba={exports:{}},Na={};/**
+import{g as y2}from"./vendor-framework-BK3rZE_d.js";var Ba={exports:{}},Na={};/**
  * @license React
  * scheduler.production.js
  *
