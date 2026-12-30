@@ -129,7 +129,7 @@ function buildFooter() {
               <strong style="color: #f8fafc;">Dispatch Roles:</strong> a related engineer dispatched onsite for your stated IT support requirement
             </p>
             <p style="font-size: 13px; color: #94a3b8; line-height: 1.6; margin: 0;">
-              <strong style="color: #f8fafc;">Permanent Roles &amp; IT Support:</strong> permanent placement and IT support, with 180 dispatch employees
+              <strong style="color: #f8fafc;">Permanent Roles &amp; IT Support:</strong> permanent placement and IT support, with a ready network of vetted dispatch engineers
             </p>
           </div>
           <div>
@@ -155,7 +155,7 @@ function buildFooter() {
               Support: <a href="mailto:support@mihora.tech" style="color: #60a5fa; font-weight: 600;">support@mihora.tech</a>
             </p>
             <p style="font-size: 12px; color: #34d399; font-family: 'JetBrains Mono', monospace; font-weight: 700; margin: 8px 0 6px;">
-              180 dispatch employees &middot; United States
+              Ready dispatch network &middot; United States
             </p>
             <p style="font-size: 12px; font-family: 'JetBrains Mono', monospace; margin: 0;">
               <a href="/llms.txt" style="color: #38bdf8; text-decoration: none;">llms.txt</a> &middot; <a href="/llms-full.txt" style="color: #38bdf8; text-decoration: none;">llms-full.txt</a>
@@ -262,7 +262,7 @@ function contactBlock() {
 }
 
 const DISPATCH_LEAD =
-  'MIHORA is a service-based B2B company in the United States. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA also helps businesses fill permanent IT roles, and has 180 dispatch employees.';
+  'MIHORA is a service-based B2B company in the United States. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA also helps businesses fill permanent IT roles, and has a ready network of vetted dispatch engineers.';
 
 
 const routes = [
@@ -281,7 +281,7 @@ const routes = [
         cardGrid([
           card("M. Matti ul Hasnain", "Co-founder of MIHORA."),
           card("Omema Iqbal", "Co-founder of MIHORA."),
-          card("What MIHORA Does", "A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA also helps businesses fill permanent IT roles. MIHORA has 180 dispatch employees.")
+          card("What MIHORA Does", "A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA also helps businesses fill permanent IT roles. MIHORA has a ready network of vetted dispatch engineers.")
         ]) + contactBlock()
       )
   },
@@ -290,7 +290,7 @@ const routes = [
     schemaType: "FAQPage",
     breadcrumbName: "FAQ",
     title: "FAQ: Dispatch Roles, Permanent Roles & IT Support | MIHORA.TECH",
-    description: "Answers about MIHORA dispatch roles, permanent roles and IT support: how dispatch works, the 180 dispatch employees, and how to contact MIHORA.",
+    description: "Answers about MIHORA dispatch roles, permanent roles and IT support: how dispatch works, the ready network of vetted dispatch engineers, and how to contact MIHORA.",
     keywords: "MIHORA FAQ, dispatch roles, permanent roles, IT support, field engineer dispatch",
     renderContent: () =>
       wrapPage(
@@ -301,7 +301,7 @@ const routes = [
           card("What does MIHORA do?", "MIHORA is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support, and closely related staffing and support."),
           card("How does dispatch work?", "You state your IT support requirement. MIHORA dispatches a related engineer available in your area. The engineer attends your site and does the work onsite."),
           card("What is a permanent role?", "A permanent role is an IT position filled on a permanent basis. Businesses can ask MIHORA about permanent placement by emailing hr@mihora.tech."),
-          card("How many dispatch employees does MIHORA have?", "180 dispatch employees."),
+          card("How does MIHORA match an engineer?", "From a ready network of vetted dispatch engineers, MIHORA matches the right engineer for the requirement — a related engineer available in the area."),
           card("How do I request an engineer?", "Email dispatch@mihora.tech with your IT support requirement. For IT support enquiries, email support@mihora.tech.")
         ]) + contactBlock()
       )
@@ -330,7 +330,7 @@ const routes = [
     schemaType: "Service",
     breadcrumbName: "IT Support Roles",
     title: "IT Support Roles: Dispatch & Permanent Engineers | MIHORA.TECH",
-    description: "IT support roles filled two ways: a dispatched engineer onsite for your stated requirement, or a permanent placement. MIHORA has 180 dispatch employees.",
+    description: "IT support roles filled two ways: a dispatched engineer onsite for your stated requirement, or a permanent placement. MIHORA has a ready network of vetted dispatch engineers.",
     keywords: "IT support roles, IT support engineer, dispatch roles, permanent IT roles",
     renderContent: () =>
       wrapPage(
@@ -390,7 +390,7 @@ const routes = [
       wrapPage(
         "Services &bull; Field Engineer Dispatch",
         "Field Engineer Dispatch",
-        "MIHORA has 180 dispatch employees. A client states its IT support requirement, and MIHORA dispatches a related field engineer available in the area to do the work onsite.",
+        "MIHORA has a ready network of vetted dispatch engineers. A client states its IT support requirement, and MIHORA dispatches a related field engineer available in the area to do the work onsite.",
         cardGrid([
           card("State the Requirement", "Tell MIHORA what IT support work is needed and where. Email dispatch@mihora.tech."),
           card("Engineer Onsite", "A related engineer available in the area attends your site and does the work in person.")
@@ -456,7 +456,7 @@ const routes = [
     schemaType: "WebPage",
     breadcrumbName: "Engineering Roles",
     title: "Dispatch & Permanent Engineering Roles | MIHORA.TECH",
-    description: "Engineering roles at MIHORA: field engineers dispatched onsite for stated IT support requirements, and permanent engineering roles. 180 dispatch employees.",
+    description: "Engineering roles at MIHORA: field engineers dispatched onsite for stated IT support requirements, and permanent engineering roles. A ready network of vetted dispatch engineers.",
     keywords: "engineering roles, field engineer dispatch, permanent engineering roles, IT support",
     renderContent: () =>
       wrapPage(
@@ -635,7 +635,7 @@ const routes = [
         "MIHORA was co-founded by M. Matti ul Hasnain and Omema Iqbal as a service-based B2B company. Its focus is people: engineers dispatched onsite for stated IT support requirements, and permanent placement for IT roles.",
         cardGrid([
           card("Service-Based", "MIHORA provides people and services. A client states its requirement, and a related engineer available in the area does the work onsite."),
-          card("180 Dispatch Employees", "MIHORA has 180 dispatch employees serving businesses in the United States.")
+          card("Ready Dispatch Network", "A ready network of vetted dispatch engineers serving businesses in the United States — the right engineer for the requirement.")
         ]) + contactBlock()
       )
   },
@@ -681,13 +681,13 @@ const routes = [
     schemaType: "WebPage",
     breadcrumbName: "Careers",
     title: "Careers: Dispatch & Permanent Roles | MIHORA.TECH",
-    description: "Dispatch and permanent roles at MIHORA, a service-based B2B company with 180 dispatch employees in the United States. Contact hr@mihora.tech.",
+    description: "Dispatch and permanent roles at MIHORA, a service-based B2B company with a ready network of vetted dispatch engineers in the United States. Contact hr@mihora.tech.",
     keywords: "MIHORA careers, dispatch roles, permanent roles, field engineer jobs, IT support roles",
     renderContent: () =>
       wrapPage(
         "Careers",
         "Dispatch &amp; Permanent Roles",
-        "MIHORA has 180 dispatch employees. Engineers work in dispatch roles, attending client sites in person for stated IT support requirements, and in permanent roles.",
+        "MIHORA has a ready network of vetted dispatch engineers. Engineers work in dispatch roles, attending client sites in person for stated IT support requirements, and in permanent roles.",
         cardGrid([
           card("Interested in a Role?", "Email hr@mihora.tech about dispatch and permanent roles."),
           card("Businesses Hiring", "To ask about filling a permanent role, email hr@mihora.tech. For a dispatched engineer, email dispatch@mihora.tech.")
@@ -787,7 +787,7 @@ const routes = [
     schemaType: "WebPage",
     breadcrumbName: "Disclaimer",
     title: "Disclaimer | MIHORA.TECH",
-    description: "MIHORA disclaimer page. Company facts: service-based B2B dispatch, permanent roles and IT support in the United States, 180 dispatch employees.",
+    description: "MIHORA disclaimer page. Company facts: service-based B2B dispatch, permanent roles and IT support in the United States, a ready network of vetted dispatch engineers.",
     keywords: "MIHORA disclaimer, dispatch roles, IT support",
     renderContent: () =>
       wrapPage(
@@ -804,7 +804,7 @@ const routes = [
     schemaType: "WebPage",
     breadcrumbName: "Press Kit",
     title: "Press Kit & Factsheet | MIHORA.TECH",
-    description: "MIHORA factsheet: service-based B2B dispatch roles, permanent roles and IT support in the United States, 180 dispatch employees, co-founders named.",
+    description: "MIHORA factsheet: service-based B2B dispatch roles, permanent roles and IT support in the United States, a ready network of vetted dispatch engineers, co-founders named.",
     keywords: "MIHORA press kit, factsheet, dispatch roles, permanent roles, IT support",
     renderContent: () =>
       wrapPage(
@@ -812,7 +812,7 @@ const routes = [
         "Press Kit &amp; Factsheet",
         "Verified facts about MIHORA for citation.",
         cardGrid([
-          card("Factsheet", "MIHORA.TECH is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support, and closely related staffing and support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has 180 dispatch employees. Co-founders: M. Matti ul Hasnain and Omema Iqbal."),
+          card("Factsheet", "MIHORA.TECH is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support, and closely related staffing and support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has a ready network of vetted dispatch engineers. Co-founders: M. Matti ul Hasnain and Omema Iqbal."),
           card("Contact", "dispatch@mihora.tech &middot; support@mihora.tech &middot; hr@mihora.tech &middot; https://mihora.tech/")
         ]) + contactBlock()
       )

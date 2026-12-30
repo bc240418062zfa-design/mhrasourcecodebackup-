@@ -257,7 +257,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
     shortTitle: 'Dispatch Roles',
     tagline: 'State the IT support requirement; a related engineer available in the area attends onsite.',
     summary:
-      'The core MIHORA service: service-based B2B field engineer dispatch across the United States, backed by 180 dispatch employees. Break-fix visits, smart-hands tasks, and onsite IT support matched to your stated requirement.',
+      'The core MIHORA service: service-based B2B field engineer dispatch across the United States, backed by a ready network of vetted dispatch engineers. Break-fix visits, smart-hands tasks, and onsite IT support matched to your stated requirement.',
     overview:
       'You state the IT support requirement and the site location. MIHORA checks for a related engineer available in the area and dispatches them onsite to carry out the work — desktop, network, or general IT support tasks that need a person present.',
     heroImage: VISUAL_ASSETS.fieldEngineeringEdge,
@@ -286,7 +286,7 @@ export const SERVICE_DIVISIONS: ServiceDivisionDetail[] = [
       }
     ],
     benchmarks: [
-      { label: 'Dispatch Team', value: '180', note: 'Dispatch employees' },
+      { label: 'Dispatch Network', value: 'Ready', note: 'Vetted dispatch engineers' },
       { label: 'Engagement Type', value: 'Dispatch', note: 'Engineer attends your site' },
       { label: 'Contact', value: 'dispatch@mihora.tech', note: 'State the requirement and location' }
     ],

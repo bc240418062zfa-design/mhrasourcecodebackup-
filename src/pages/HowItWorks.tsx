@@ -48,7 +48,7 @@ const PHASES: DeliveryPhase[] = [
     title: 'We Match a Related Engineer',
     duration: 'Matching',
     summary:
-      'MIHORA matches your requirement with a related engineer available in the area. With 180 dispatch employees, the focus is on the right skills for the work you described.',
+      'MIHORA matches your requirement with a related engineer available in the area. With a ready network of vetted dispatch engineers, the focus is on the right skills for the work you described.',
     deliverables: [
       'Engineer matched to the skills your requirement calls for',
       'Availability in the area checked for onsite work',

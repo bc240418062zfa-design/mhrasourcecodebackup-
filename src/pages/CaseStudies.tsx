@@ -131,9 +131,9 @@ export default function CaseStudies() {
           {/* Summary Hairline Strip */}
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 border border-white/15 bg-black/35 rounded-xl overflow-hidden">
             <div className="p-5 space-y-1">
-              <div className="text-xs font-mono uppercase text-slate-400">Dispatch Employees</div>
+              <div className="text-xs font-mono uppercase text-slate-400">Dispatch Network</div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">
-                <AnimatedCounter target={180} />
+                <span>Ready</span>
               </div>
             </div>
             <div className="p-5 space-y-1">

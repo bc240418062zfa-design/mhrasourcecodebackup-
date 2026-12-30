@@ -56,7 +56,7 @@ const nodeData: Record<string, NodeInfo> = {
     desc: 'State the IT support requirement and MIHORA dispatches a related engineer available in the area to do the work onsite.',
     area: 'United States',
     contact: 'dispatch@mihora.tech',
-    badge: '180 dispatch employees',
+    badge: 'Ready dispatch network',
     steps: ['Requirement stated', 'Engineer matched', 'Engineer onsite', 'Follow-up'],
     role: 'Dispatched engineer',
     cx: 590,
@@ -137,7 +137,7 @@ const MARQUEE_SPECS = [
   { label: 'Dispatch Roles', metric: 'Field Engineers Onsite' },
   { label: 'Permanent Roles', metric: 'IT Placement' },
   { label: 'IT Support', metric: 'Support Staffing' },
-  { label: 'Dispatch Employees', metric: '180' },
+  { label: 'Dispatch Network', metric: 'Ready Network' },
   { label: 'Help Desk & Desktop', metric: 'Onsite Engineers' },
   { label: 'Network Support', metric: 'Site Engineers' },
   { label: 'Contract & Project', metric: 'Extra Engineers' },
@@ -162,7 +162,7 @@ const SCROLL_STAGES = [
     num: '02',
     kicker: 'Step 2 · Matching',
     title: 'We Match a Related Engineer',
-    body: 'With 180 dispatch employees, MIHORA matches your requirement with a related engineer available in the area — help desk, desktop, network, break-fix, or install support.',
+    body: 'With a ready network of vetted dispatch engineers, MIHORA matches your requirement with a related engineer available in the area — help desk, desktop, network, break-fix, or install support.',
     spec: 'Related engineer, available in the area',
     image: VISUAL_ASSETS.commandStudio,
     alt: 'MIHORA matching an engineer to a stated IT support requirement',
@@ -206,7 +206,7 @@ const serviceTabs = [
     points: [
       { k: 'Onsite Work', v: 'Break-fix, install, and site-visit support' },
       { k: 'Engineer Match', v: 'Related engineer available in the area' },
-      { k: 'Team', v: '180 dispatch employees' },
+      { k: 'Dispatch Network', v: 'Ready network of vetted engineers' },
       { k: 'Contact', v: 'dispatch@mihora.tech' },
     ],
     bar1: '100%',
@@ -383,7 +383,7 @@ export default function Home() {
     <div className="flex flex-col w-full">
       <SEOHead
         title="MIHORA | Dispatch Roles, Permanent Roles & IT Support Engineers"
-        description="MIHORA is a service-based B2B staffing and support company in the United States. State the IT support requirement and a related engineer available in the area is dispatched onsite, placed permanently, or staffed on contract. 180 dispatch employees."
+        description="MIHORA is a service-based B2B staffing and support company in the United States. State the IT support requirement and a related engineer available in the area is dispatched onsite, placed permanently, or staffed on contract. A ready network of vetted dispatch engineers."
         keywords="MIHORA, dispatch roles, field engineer dispatch, permanent IT placement, IT support engineers, help desk, desktop support, network support, United States"
         canonicalPath="/"
       />
@@ -409,7 +409,7 @@ export default function Home() {
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
                   MIHORA is a service-based B2B company in the{' '}
                   <strong className="text-white font-semibold">United States</strong> with{' '}
-                  <strong className="text-white font-semibold">180 dispatch employees</strong>. You state the IT support requirement, and a related engineer available in the area does the work onsite — or joins your team permanently.
+                  <strong className="text-white font-semibold">a ready network of vetted dispatch engineers</strong>. You state the IT support requirement, and a related engineer available in the area does the work onsite — or joins your team permanently.
                 </p>
               </Reveal>
 
@@ -461,7 +461,7 @@ export default function Home() {
                             Requirement &rarr; Engineer Onsite
                           </span>
                           <span className="text-slate-200 font-semibold tabular-nums">
-                            180 Dispatch Employees
+                            Ready Dispatch Network
                           </span>
                         </div>
                       </div>
@@ -541,10 +541,10 @@ export default function Home() {
 
             <Link data-gsap-stat to="/services/field-engineering" className="px-6 py-4 flex flex-col justify-between gap-1.5 hover:bg-white/[0.04] transition-colors cursor-pointer">
               <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
-                Dispatch Employees
+                Dispatch Network
               </div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
-                <AnimatedCounter target={180} />
+                <span>Ready</span>
               </div>
               <div className="font-mono text-xs text-emerald-400">Engineers dispatched onsite</div>
             </Link>
@@ -656,7 +656,7 @@ export default function Home() {
 
               <div className="flex items-center justify-between pt-2 border-t border-outline/15">
                 <div className="font-mono text-xs text-on-surface-variant">
-                  <span className="text-on-surface font-bold"><span data-gsap-counter="180">180</span> Dispatch Employees</span> · United States
+                  <span className="text-on-surface font-bold"><span>Ready Dispatch Network</span></span> · United States
                 </div>
                 <Link
                   to="/services/"
@@ -1129,7 +1129,7 @@ export default function Home() {
                   <div data-photo-overlay="true" className="contents">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                     <div className="absolute bottom-3 left-6 font-mono text-[11px] uppercase tracking-widest text-amber-400 font-bold">
-                      Dispatch Roles · 180 Dispatch Employees
+                      Dispatch Roles · Ready Dispatch Network
                     </div>
                   </div>
                 </div>
@@ -1560,7 +1560,7 @@ export default function Home() {
                     id: 9,
                     title: 'Dispatch Roles',
                     desc: 'Field engineers dispatched onsite to the requirement you state.',
-                    spec: 'dispatch@mihora.tech · 180 dispatch employees',
+                    spec: 'dispatch@mihora.tech · ready dispatch network',
                   },
                   {
                     id: 8,

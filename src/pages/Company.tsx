@@ -39,7 +39,7 @@ export default function Company() {
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  MIHORA at mihora.tech is a service-based B2B dispatch, staffing, and IT support company in the United States, distinct from MIHORA VU Study at study.mihora.tech and MIHORA Works at mihora.works. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, with 180 dispatch employees.
+                  MIHORA at mihora.tech is a service-based B2B dispatch, staffing, and IT support company in the United States, distinct from MIHORA VU Study at study.mihora.tech and MIHORA Works at mihora.works. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, with a ready network of vetted dispatch engineers.
                 </p>
               </Reveal>
 
@@ -76,9 +76,9 @@ export default function Company() {
           {/* Company Focus Strip */}
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 border border-white/15 bg-black/35 rounded-xl overflow-hidden">
             <div className="p-5 space-y-1">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Dispatch Employees</div>
+              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Dispatch Network</div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">
-                <AnimatedCounter target={180} />
+                <span>Ready</span>
               </div>
             </div>
             <div className="p-5 space-y-1">

@@ -243,9 +243,9 @@ Contact: dispatch@mihora.tech`;
               </div>
               <div className="grid grid-cols-2 divide-x divide-white/15 border border-white/15 bg-black/30 rounded-xl font-mono overflow-hidden">
                 <div className="p-3.5">
-                  <div className="text-[11px] text-slate-400">Dispatch Employees</div>
+                  <div className="text-[11px] text-slate-400">Dispatch Network</div>
                   <div className="font-headline text-2xl font-extrabold text-white mt-0.5">
-                    <AnimatedCounter target={180} />
+                    <span>Ready</span>
                   </div>
                 </div>
                 <div className="p-3.5">

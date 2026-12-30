@@ -38,7 +38,7 @@ const CHAPTERS = [
     summary:
       'For dispatch roles, MIHORA dispatches a related engineer available in the area onsite to the client site to work on the stated requirement.',
     detail:
-      'With 180 dispatch employees, dispatch is the core of the service. When a need is ongoing rather than a single visit, permanent placement is the alternative route.',
+      'With a ready network of vetted dispatch engineers, dispatch is the core of the service. When a need is ongoing rather than a single visit, permanent placement is the alternative route.',
     link: { label: 'How Dispatch Works', path: '/how-it-works/' },
   },
   {
@@ -59,7 +59,7 @@ const SCHEMA_OUR_STORY = {
   url: 'https://mihora.tech/our-story/',
   name: 'Our Story — MIHORA Dispatch, Permanent Placement & IT Support',
   description:
-    'MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States with 180 dispatch employees.',
+    'MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States with a ready network of vetted dispatch engineers.',
   mainEntity: {
     '@id': 'https://mihora.tech/#organization',
   },
@@ -99,7 +99,7 @@ export default function OurStory() {
                   <strong className="text-on-surface font-semibold">M. Matti ul Hasnain</strong> and{' '}
                   <strong className="text-on-surface font-semibold">Omema Iqbal</strong>, MIHORA is a
                   service-based B2B dispatch, staffing, and IT support company in the United States
-                  with 180 dispatch employees. A client states an IT support requirement, and MIHORA
+                  with a ready network of vetted dispatch engineers. A client states an IT support requirement, and MIHORA
                   dispatches a related engineer available in the area onsite.
                 </p>
               </Reveal>
@@ -283,7 +283,7 @@ export default function OurStory() {
                   Dispatch Employees
                 </div>
                 <div className="font-headline text-3xl font-extrabold text-primary">
-                  <AnimatedCounter target={180} />
+                  <span>Ready</span>
                 </div>
                 <div className="text-xs text-on-surface-variant">Field engineers for dispatch roles</div>
               </div>

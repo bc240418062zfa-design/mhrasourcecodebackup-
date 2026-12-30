@@ -29,7 +29,7 @@ const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: 'Dispatch',
     definition:
       'An engineer who works at client sites in person rather than only remotely, handling the physical and hands-on side of IT support tasks.',
-    mihoraNote: 'MIHORA has 180 dispatch employees; the engineer matched to a request depends on location, timing, and skills.',
+    mihoraNote: 'MIHORA has a ready network of vetted dispatch engineers; the engineer matched to a request depends on location, timing, and skills.',
     relatedPath: '/docs/',
     relatedLabel: 'How Dispatch Works',
   },

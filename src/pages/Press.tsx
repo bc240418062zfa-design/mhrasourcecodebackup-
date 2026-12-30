@@ -10,7 +10,7 @@ const OFFICIAL_CITATIONS = [
   {
     id: 'company-description',
     title: 'Standard Company Description (For Directories & Press)',
-    text: 'MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States, co-founded by M. Matti ul Hasnain and Omema Iqbal. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, including help desk, desktop, and network support, with 180 dispatch employees. Dispatch requests: dispatch@mihora.tech. Support: support@mihora.tech. HR: hr@mihora.tech.',
+    text: 'MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States, co-founded by M. Matti ul Hasnain and Omema Iqbal. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, including help desk, desktop, and network support, with a ready network of vetted dispatch engineers. Dispatch requests: dispatch@mihora.tech. Support: support@mihora.tech. HR: hr@mihora.tech.',
   },
   {
     id: 'company-focus',
@@ -96,7 +96,7 @@ export default function Press() {
                   { k: 'Co-Founder & Operations Director', v: 'Omema Iqbal' },
                   { k: 'Focus', v: 'Dispatch Roles, Permanent Placement & IT Support' },
                   { k: 'Service Area', v: 'United States' },
-                  { k: 'Dispatch Employees', v: '180' },
+                  { k: 'Dispatch Network', v: 'Ready network of vetted engineers' },
                   { k: 'Dispatch Contact', v: 'dispatch@mihora.tech' },
                   { k: 'Support Contact', v: 'support@mihora.tech' },
                   { k: 'HR Contact', v: 'hr@mihora.tech' },

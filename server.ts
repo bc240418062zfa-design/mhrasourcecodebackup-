@@ -18,7 +18,7 @@ const FALLBACK_DISPATCHES = [
     category: 'DISPATCH ROLES',
     publishedDate: '',
     summary: 'A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite.',
-    keyFinding: 'MIHORA has 180 dispatch employees',
+    keyFinding: 'A ready network of vetted dispatch engineers',
     relevance: 'For businesses in the United States that need an engineer in person for a stated piece of IT support work.',
     url: 'https://mihora.tech/services/field-engineering/'
   },

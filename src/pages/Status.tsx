@@ -136,8 +136,8 @@ export default function Status() {
           {/* Channel Quick Ticker */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-4 font-mono">
             <div className="p-3.5 bg-black/45 rounded-xl border border-white/15 space-y-1">
-              <div className="text-[10px] text-slate-400 uppercase font-semibold">Dispatch Employees</div>
-              <div className="text-lg font-extrabold text-emerald-400 tabular-nums">180</div>
+              <div className="text-[10px] text-slate-400 uppercase font-semibold">Dispatch Network</div>
+              <div className="text-lg font-extrabold text-emerald-400">Ready</div>
               <div className="text-[10px] text-slate-400">Field engineers</div>
             </div>
 

@@ -36,7 +36,7 @@ const ROLE_AREAS: RoleArea[] = [
     availability: 'Confirmed per request',
     typicalTasks: ['Break-fix visits', 'Smart-hands tasks', 'Equipment swaps', 'Site IT checks'],
     categoryLabel: 'Dispatch Roles',
-    description: 'The core MIHORA service, backed by 180 dispatch employees. You state the IT support requirement and site location, and MIHORA dispatches a related engineer who is available in the area.',
+    description: 'The core MIHORA service, backed by a ready network of vetted dispatch engineers. You state the IT support requirement and site location, and MIHORA dispatches a related engineer who is available in the area.',
     primaryUseCase: 'Onsite IT issues and hands-on tasks that need a person at the site. Email dispatch@mihora.tech.'
   },
   {

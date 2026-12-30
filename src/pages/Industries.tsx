@@ -151,7 +151,7 @@ export default function Industries() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/85 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between font-mono text-[11px]">
                     <span className="text-amber-400 font-bold uppercase">7 Sectors</span>
-                    <span className="text-slate-200">180 Dispatch Employees · United States</span>
+                    <span className="text-slate-200">Ready Dispatch Network · United States</span>
                   </div>
                 </div>
               </div>

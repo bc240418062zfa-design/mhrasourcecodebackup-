@@ -258,7 +258,7 @@ A brief MIHORA can match against available engineers`,
       { label: 'Skill', value: 'Related', delta: 'Matched to requirement' },
       { label: 'Location Area', value: 'In the Area', delta: 'Engineer availability' },
       { label: 'Urgency', value: 'Stated Honestly', delta: 'Prioritisation in discussion' },
-      { label: 'Dispatch Team', value: '180', delta: 'Dispatch employees' },
+      { label: 'Dispatch Network', value: 'Ready', delta: 'Vetted dispatch engineers' },
     ],
     sections: [
       {

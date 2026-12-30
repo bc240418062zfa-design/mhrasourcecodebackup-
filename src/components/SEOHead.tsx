@@ -14,7 +14,7 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/': {
     label: 'Home',
     title: 'MIHORA.TECH — Field Engineer Dispatch, Permanent IT Roles & IT Support',
-    description: 'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees. State your IT support requirement and a related engineer available in the area attends onsite.',
+    description: 'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with a ready network of vetted dispatch engineers. State your IT support requirement and a related engineer available in the area attends onsite.',
     keywords: 'MIHORA, MIHORA.TECH, field engineer dispatch, permanent IT roles, IT support staffing, desktop support, help desk, network support',
   },
   '/company': {
@@ -81,7 +81,7 @@ const ROUTE_SEO: Record<string, { label: string; title: string; description: str
   '/services/field-engineering': {
     label: 'Dispatch Roles',
     title: 'Field Engineer Dispatch — Onsite IT Support | MIHORA.TECH',
-    description: 'State the IT support requirement and site location; MIHORA dispatches a related engineer available in the area onsite. 180 dispatch employees. Contact dispatch@mihora.tech.',
+    description: 'State the IT support requirement and site location; MIHORA dispatches a related engineer available in the area onsite. A ready network of vetted dispatch engineers. Contact dispatch@mihora.tech.',
   },
   '/services/managed-sre': {
     label: 'IT Support',
@@ -178,7 +178,7 @@ export function SEOHead({ title, description, keywords, canonicalPath, ogType = 
     label: 'Dispatch Roles',
     title: 'MIHORA.TECH — Field Engineer Dispatch, Permanent IT Roles & IT Support',
     description:
-      'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with 180 dispatch employees.',
+      'MIHORA is a service-based B2B company in the United States: field engineer dispatch, permanent IT role placement, and IT support staffing, with a ready network of vetted dispatch engineers.',
   };
 
   const finalTitle = title || config.title;
