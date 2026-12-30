@@ -25,35 +25,35 @@ interface SearchItem {
 }
 
 const SEARCH_CATALOG: SearchItem[] = [
-  { title: 'Digital Systems Engineering', category: 'Services', path: '/services/digital-engineering/', description: 'High-concurrency Go & TypeScript backends, partitioned data stores, and mTLS v1.3 gateways' },
-  { title: 'Automation & Applied Intelligence', category: 'Services', path: '/services/automation-intelligence/', description: 'Deterministic Kafka/Temporal orchestration, Modbus SCADA bridges, and private inference' },
-  { title: 'Physical Datacenter Infrastructure', category: 'Services', path: '/services/physical-infrastructure/', description: 'Tier III/IV server racks, OS2 fiber splicing (<=0.03 dB), EVPN-VXLAN, and 2N ATS power' },
-  { title: 'Tactical Field Engineering Rigs', category: 'Services', path: '/services/field-engineering/', description: '4-hour emergency SLA dispatch, EXFO OTDR & Fluke DSX-8000 certification, and NEMA CCTV' },
-  { title: 'Managed Technology & 24/7 SRE', category: 'Services', path: '/services/managed-sre/', description: 'Follow-the-sun US Command Hub NOC/SOC oversight with 99.999% uptime orchestration' },
-  { title: 'How It Works — 5-Phase Methodology', category: 'Methodology', path: '/how-it-works/', description: 'Discovery, 9-layer blueprinting, hardware/software fabrication, zero-downtime cutover, and 24/7 SRE' },
-  { title: 'Enterprise Case Studies & Benchmarks', category: 'Case Studies', path: '/case-studies/', description: 'National interbank RTGS repatriation, 1,400 km DWDM corridor, and substation SCADA air-gaps' },
-  { title: 'Engineering Knowledge Hub & Standards', category: 'Resources', path: '/resources/', description: 'Optical splice budgets (TIA-568-D), Uptime Tier downtime math, whitepapers, and tools' },
-  { title: 'Strategic Partnerships & Carrier Peering', category: 'Company', path: '/partnerships/', description: 'Tier-1 optical carriers, sovereign colocation alliances, and hardware OEM collaboration' },
-  { title: 'Sovereign Proposal & RFP Builder', category: 'Solutions', path: '/solutions/#sovereign-rfp-builder', description: 'Interactive architecture BOM, rack power estimator, and dispatch specification tool' },
-  { title: '9-Layer Sovereign Architecture Stack', category: 'Engineering', path: '/engineering/#architecture', description: 'Silicon substrates to cloud telemetry full-span technical model' },
-  { title: 'Subsea Cable & Terrestrial Fiber Explorer', category: 'Engineering', path: '/engineering/#subsea-cable-explorer', description: 'Interactive global maritime optical cables, PEACE, SMW5, and terrestrial dark fiber rings' },
-  { title: 'Industries & Regulated Sectors', category: 'Industries', path: '/industries/', description: 'Financial Settlement, Healthcare Diagnostics, Energy SCADA, Logistics, Telecom, and Enterprise' },
-  { title: 'Founders & Executive Leadership', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal across our US Command Hub' },
-  { title: 'Technical Documentation Codex', category: 'Docs', path: '/docs/', description: 'Authoritative engineering codex covering cabling tolerances, kernel tuning, and hub quorum' },
-  { title: 'Engineering Papers & Live Research', category: 'Insights', path: '/insights/', description: 'Empirical systems research, whitepapers, and grounded industry intelligence' },
-  { title: 'Verified Entity FAQs', category: 'FAQ', path: '/faq/', description: 'Direct answers on MIHORA.TECH governance, founders, global hubs, and service SLAs' },
-  { title: 'Infrastructure Status & Telemetry', category: 'Status', path: '/status/', description: 'Live 99.999% operational record, PUE metrics, and US Command Hub corridor latency' },
-  { title: 'Join Engineering (Careers)', category: 'Careers', path: '/careers/', description: 'Open systems architecture, SRE, and field engineering roles in US Command Hub' },
-  { title: 'Contact & Direct Dispatch', category: 'Contact', path: '/contact/', description: 'Engage US Command Hub or US Hub architecture teams or initiate urgent field dispatch' },
-  { title: 'Our Story & Founding Thesis', category: 'Company', path: '/our-story/', description: 'Origin story of M. Matti ul Hasnain & Omema Iqbal uniting glass optics and cloud architecture' },
-  { title: 'Zero-Trust Security & Compliance Center', category: 'Security', path: '/security/', description: 'FIPS 140-3 HSM key custody, optical SCADA diodes, ISO 27001 & GDPR governance' },
-  { title: 'SLA, Optical Fiber & TCO Calculators', category: 'Tools', path: '/tools/', description: 'Interactive downtime budget, TIA-568-D link attenuation, and 5-year TCO estimators' },
-  { title: 'Engineering & Optical Glossary', category: 'Resources', path: '/glossary/', description: 'Searchable definitions covering OTDR, OS2 fiber, EVPN-VXLAN, and sovereign custody' },
-  { title: 'Sovereign vs. Hyperscale Cloud Comparison', category: 'Compare', path: '/compare/', description: 'Decision matrix evaluating custody, bandwidth egress, and reliability models' },
-  { title: 'Press Kit & Verified Factsheet', category: 'Company', path: '/press/', description: 'Official brand assets, executive biographies, and copyable BibTeX citations' },
-  { title: 'Privacy Policy & GDPR Governance', category: 'Legal', path: '/privacy/', description: 'Zero-leakage telemetry rules, GDPR compliance, and jurisdictional data sovereignty' },
-  { title: 'Terms of Service & IP Custody', category: 'Legal', path: '/terms/', description: 'Standard terms governing platform use, SLA accountability, and full source ownership' },
-  { title: 'Technical Disclaimer & Legal Portal', category: 'Legal', path: '/disclaimer/', description: 'Engineering specification scope, ISO 27001 controls, and disclosure protocols' },
+  { title: 'Permanent IT Roles & Placement', category: 'Permanent Roles', path: '/services/digital-engineering/', description: 'Long-term desktop, help-desk, network support, and field engineering roles' },
+  { title: 'Help Desk & Desktop Support Staffing', category: 'IT Support', path: '/services/automation-intelligence/', description: 'Desktop and help-desk engineers dispatched onsite or placed permanently' },
+  { title: 'Network Support Staffing', category: 'IT Support', path: '/services/physical-infrastructure/', description: 'Onsite connectivity checks, port and patching tasks, and smart-hands work' },
+  { title: 'Field Engineer Dispatch', category: 'Dispatch Roles', path: '/services/field-engineering/', description: 'State the requirement; a related engineer available in the area attends onsite' },
+  { title: 'IT Support & Project Staffing', category: 'IT Support', path: '/services/managed-sre/', description: 'Rollouts, office moves, refresh projects, and recurring onsite cover' },
+  { title: 'How It Works — Requirement-Led Process', category: 'Process', path: '/how-it-works/', description: 'State the requirement, availability is checked, engineer dispatched or role matched' },
+  { title: 'Illustrative Engagement Scenarios', category: 'Scenarios', path: '/case-studies/', description: 'Examples of dispatch, permanent placement, and project staffing — not named clients' },
+  { title: 'Resources & Guides', category: 'Resources', path: '/resources/', description: 'Guides on stating a dispatch requirement and planning permanent IT roles' },
+  { title: 'Staffing & Dispatch Partnerships', category: 'Company', path: '/partnerships/', description: 'Partnership enquiries for dispatch, permanent placement, and IT support staffing' },
+  { title: 'Dispatch Request Builder', category: 'Permanent Roles', path: '/solutions/#requirement-builder', description: 'Set out a dispatch or placement requirement and prepare an email to MIHORA' },
+  { title: 'Roles & Support Areas', category: 'IT Support', path: '/engineering/#architecture', description: 'Field dispatch, permanent roles, desktop, help-desk, and network support areas' },
+  { title: 'Coverage & Role Explorer', category: 'IT Support', path: '/engineering/#role-showcase', description: 'How availability works: engineer available in the area, confirmed per request' },
+  { title: 'Sectors & Sites We Support', category: 'Industries', path: '/industries/', description: 'Business sites in the United States needing onsite IT support staffing' },
+  { title: 'Founders & Company', category: 'Company', path: '/company/#leadership', description: 'Co-founded by M. Matti ul Hasnain & Omema Iqbal' },
+  { title: 'Guides & Documentation', category: 'Docs', path: '/docs/', description: 'What to include in a requirement and how availability is confirmed' },
+  { title: 'IT Staffing & Support Insights', category: 'Insights', path: '/insights/', description: 'Notes on dispatch, permanent IT hiring, and planning onsite support' },
+  { title: 'Frequently Asked Questions', category: 'FAQ', path: '/faq/', description: 'Answers on dispatch, permanent placement, availability, and contacting MIHORA' },
+  { title: 'Service Status', category: 'Status', path: '/status/', description: 'Status information for dispatch, placement, and support enquiries' },
+  { title: 'Careers — Dispatch & Permanent Roles', category: 'Careers', path: '/careers/', description: 'Field engineer dispatch and permanent IT support roles in the United States' },
+  { title: 'Contact — Dispatch, Support & HR', category: 'Contact', path: '/contact/', description: 'dispatch@mihora.tech, support@mihora.tech, and hr@mihora.tech' },
+  { title: 'Our Story', category: 'Company', path: '/our-story/', description: 'How MIHORA came to focus on dispatch and permanent IT roles' },
+  { title: 'Security, Site Access & Confidentiality', category: 'Security', path: '/security/', description: 'Site access and confidentiality agreed as part of the requirement' },
+  { title: 'Dispatch Request Tools', category: 'Tools', path: '/tools/', description: 'Tools to set out a requirement before emailing MIHORA' },
+  { title: 'Dispatch & IT Support Glossary', category: 'Resources', path: '/glossary/', description: 'Definitions for dispatch, break-fix, smart-hands, and permanent placement' },
+  { title: 'Dispatch vs. Permanent vs. Project Staffing', category: 'Compare', path: '/compare/', description: 'Which engagement type fits your stated IT support requirement' },
+  { title: 'Press Kit & Company Facts', category: 'Company', path: '/press/', description: 'Company boilerplate and founder information' },
+  { title: 'Privacy Policy', category: 'Legal', path: '/privacy/', description: 'How information in dispatch, support, and placement enquiries is handled' },
+  { title: 'Terms of Service', category: 'Legal', path: '/terms/', description: 'Terms for the website and dispatch, placement, and support enquiries' },
+  { title: 'Disclaimer', category: 'Legal', path: '/disclaimer/', description: 'Scope of published information, including illustrative scenarios' },
 ];
 
 interface MegaMenuItem {
@@ -80,59 +80,59 @@ interface NavGroup {
 const NAV_GROUPS: NavGroup[] = [
   {
     id: 'services',
-    label: 'Services',
+    label: 'Dispatch Roles',
     primaryPath: '/services/',
     items: [
-      { label: 'All Service Divisions', desc: 'Complete 5-division overview and interactive estimator', path: '/services/' },
-      { label: '01 · Digital Systems Engineering', desc: 'Go & TypeScript microservices, mTLS APIs, data platforms', path: '/services/digital-engineering/' },
-      { label: '02 · Automation & Intelligence', desc: 'Event orchestration, SCADA bridges & private AI', path: '/services/automation-intelligence/' },
-      { label: '03 · Physical Infrastructure', desc: 'Tier III/IV server racks, OS2 fiber & 2N power', path: '/services/physical-infrastructure/' },
-      { label: '04 · Tactical Field Engineering', desc: '4-hour emergency SLA, OTDR splicing & Fluke certification', path: '/services/field-engineering/' },
-      { label: '05 · 24/7 Managed SRE', desc: 'Follow-the-sun US Command Hub NOC/SOC telemetry', path: '/services/managed-sre/' },
+      { label: 'All Role & Support Areas', desc: 'Dispatch, permanent, and IT support areas at a glance', path: '/services/' },
+      { label: '01 · Permanent IT Roles', desc: 'Long-term desktop, help-desk, network, and field roles', path: '/services/digital-engineering/' },
+      { label: '02 · Help Desk & Desktop', desc: 'Desktop and help-desk engineers dispatched onsite', path: '/services/automation-intelligence/' },
+      { label: '03 · Network Support', desc: 'Onsite connectivity, port, and smart-hands tasks', path: '/services/physical-infrastructure/' },
+      { label: '04 · Field Engineer Dispatch', desc: 'Related engineer available in the area attends onsite', path: '/services/field-engineering/' },
+      { label: '05 · IT Support & Projects', desc: 'Project staffing and recurring onsite cover', path: '/services/managed-sre/' },
     ],
     featured: {
-      kicker: 'Full-Stack Accountability',
-      title: 'Zero Vendor Gaps Between Glass & Cloud',
-      detail: 'One unified engineering accountability chain spanning fusion-spliced dark fiber through distributed software consensus.',
-      ctaLabel: 'Explore All Services',
+      kicker: 'Requirement-Led Dispatch',
+      title: 'State the Requirement, We Check the Area',
+      detail: 'Tell MIHORA the IT support requirement and site location. Availability of a related engineer in the area is confirmed per request.',
+      ctaLabel: 'Explore Dispatch Roles',
       ctaPath: '/services/',
     },
   },
   {
     id: 'solutions',
-    label: 'Solutions',
+    label: 'Permanent Roles',
     primaryPath: '/solutions/',
     items: [
-      { label: 'Sovereign Solutions Overview', desc: 'Bottleneck diagnostics, 6 core pillars & vendor matrix', path: '/solutions/' },
-      { label: 'How It Works (5 Phases)', desc: 'Discovery through zero-downtime cutover methodology', path: '/how-it-works/', badge: 'Process' },
-      { label: 'Enterprise Case Studies', desc: 'Verified financial RTGS, DWDM fiber & SCADA benchmarks', path: '/case-studies/' },
-      { label: 'Industries Served', desc: 'Banking, Healthcare, Energy, Logistics & SaaS sectors', path: '/industries/' },
-      { label: 'Sovereign RFP Specifier', desc: 'Instant architecture BOM & power sizing configurator', path: '/solutions/#sovereign-rfp-builder' },
+      { label: 'Permanent Roles Overview', desc: 'Long-term IT support and field engineering placement', path: '/solutions/' },
+      { label: 'How It Works', desc: 'Requirement-led dispatch and placement process', path: '/how-it-works/', badge: 'Process' },
+      { label: 'Engagement Scenarios', desc: 'Illustrative examples — not named clients or results', path: '/case-studies/' },
+      { label: 'Sectors & Sites We Support', desc: 'Business sites needing onsite IT support staffing', path: '/industries/' },
+      { label: 'Dispatch Request Builder', desc: 'Set out a requirement and prepare an email to MIHORA', path: '/solutions/#requirement-builder' },
     ],
     featured: {
-      kicker: 'Scope Configurator',
-      title: 'Generate an Architecture BOM & SLA Spec',
-      detail: 'Translate operational constraints into deterministic rack density, fiber diversity, and team structure within minutes.',
-      ctaLabel: 'Open RFP Specifier',
-      ctaPath: '/solutions/#sovereign-rfp-builder',
+      kicker: 'Permanent Placement',
+      title: 'Fill the Role, Not Just the Visit',
+      detail: 'When support demand is ongoing, MIHORA matches candidates to the stated role. Contact hr@mihora.tech.',
+      ctaLabel: 'Open Request Builder',
+      ctaPath: '/solutions/#requirement-builder',
     },
   },
   {
     id: 'engineering',
-    label: 'Engineering',
+    label: 'IT Support',
     primaryPath: '/engineering/',
     items: [
-      { label: '9-Layer Architecture Stack', desc: 'Interactive blueprint from silicon to operational edge', path: '/engineering/#architecture' },
-      { label: 'Zero-Trust Security Center', desc: 'HSM key custody, optical SCADA diodes & ISO 27001', path: '/security/', badge: 'Security' },
-      { label: 'Subsea & Terrestrial Fiber Explorer', desc: 'PEACE, SMW5, and sovereign dark fiber ring paths', path: '/engineering/#subsea-cable-explorer' },
-      { label: 'Sovereign vs. Cloud Comparison', desc: 'Architecture trade-off & egress economics matrix', path: '/compare/' },
-      { label: 'Live Infrastructure Status', desc: '99.999% SLA history, corridor RTT & hub telemetry', path: '/status/', badge: '99.999%' },
+      { label: 'Roles & Support Areas', desc: 'Dispatch, permanent, desktop, help-desk, and network areas', path: '/engineering/#architecture' },
+      { label: 'Security & Site Access', desc: 'Access and confidentiality agreed per requirement', path: '/security/', badge: 'Trust' },
+      { label: 'Coverage & Role Explorer', desc: 'Engineer available in the area, confirmed per request', path: '/engineering/#role-showcase' },
+      { label: 'Dispatch vs. Permanent vs. Project', desc: 'Which engagement type fits the requirement', path: '/compare/' },
+      { label: 'Service Status', desc: 'Status for dispatch, placement, and support enquiries', path: '/status/' },
     ],
     featured: {
-      kicker: 'Physical Verification',
-      title: 'Mean Splice Loss <= 0.03 dB Across 250k+ Meters',
-      detail: 'Every optical span and server hall built by MIHORA ships with bidirectional Fluke OTDR traces.',
-      ctaLabel: 'Inspect Architecture',
+      kicker: '180 Dispatch Employees',
+      title: 'Engineers Dispatched to Stated Requirements',
+      detail: 'Break-fix visits, smart-hands tasks, desktop and network support — matched to the requirement and confirmed per request.',
+      ctaLabel: 'Explore IT Support',
       ctaPath: '/engineering/',
     },
   },
@@ -141,16 +141,16 @@ const NAV_GROUPS: NavGroup[] = [
     label: 'Company',
     primaryPath: '/company/',
     items: [
-      { label: 'Company & Founders', desc: 'M. Matti ul Hasnain & Omema Iqbal · US Command Hub Leadership', path: '/company/' },
-      { label: 'Our Story & Founding Thesis', desc: 'How US Command Hub became one unified spine', path: '/our-story/', badge: 'Story' },
-      { label: 'Strategic Partnerships', desc: 'Carrier peering, sovereign colocation & hardware OEMs', path: '/partnerships/' },
-      { label: 'Press Kit & Citations', desc: 'Official vector marks, entity bio & technical references', path: '/press/' },
-      { label: 'Engineering Careers', desc: 'Open technical positions & US Command Hub relocation', path: '/careers/' },
+      { label: 'Company & Founders', desc: 'M. Matti ul Hasnain & Omema Iqbal', path: '/company/' },
+      { label: 'Our Story', desc: 'How MIHORA came to focus on dispatch and permanent roles', path: '/our-story/', badge: 'Story' },
+      { label: 'Staffing Partnerships', desc: 'Dispatch, placement, and IT support staffing enquiries', path: '/partnerships/' },
+      { label: 'Press Kit & Company Facts', desc: 'Company boilerplate and founder information', path: '/press/' },
+      { label: 'Careers', desc: 'Dispatch and permanent IT support roles', path: '/careers/' },
     ],
     featured: {
-      kicker: 'Executive Governance',
-      title: 'US Command Hub & US Hub',
-      detail: 'Synchronized follow-the-sun command hubs uniting systems architecture under unified engineering custody.',
+      kicker: 'Service-Based B2B',
+      title: 'Dispatch, Permanent Roles & IT Support',
+      detail: 'MIHORA dispatches related engineers to stated IT support requirements and fills permanent IT roles in the United States.',
       ctaLabel: 'Meet the Founders',
       ctaPath: '/company/#leadership',
     },
@@ -160,44 +160,44 @@ const NAV_GROUPS: NavGroup[] = [
     label: 'Resources',
     primaryPath: '/resources/',
     items: [
-      { label: 'SLA, Fiber & TCO Calculators', desc: 'Interactive downtime, OS2 loss & TCO estimators', path: '/tools/', badge: 'Interactive' },
-      { label: 'Knowledge Hub & Standards', desc: 'Optical loss tables, Tier SLA math & architecture references', path: '/resources/' },
-      { label: 'Engineering Glossary (A–Z)', desc: 'Authoritative definitions for OTDR, EVPN & HSM terms', path: '/glossary/' },
-      { label: 'Technical Documentation Codex', desc: 'Complete engineering specs, kernel rules & runbooks', path: '/docs/' },
-      { label: 'Research Papers & Insights', desc: 'Peer-reviewed systems monographs & grounded intelligence', path: '/insights/' },
-      { label: 'Verified Entity FAQ', desc: 'Direct answers on MIHORA, founders, security & SLAs', path: '/faq/' },
+      { label: 'Dispatch Request Tools', desc: 'Set out a requirement before emailing MIHORA', path: '/tools/', badge: 'Interactive' },
+      { label: 'Guides & Resources', desc: 'Stating requirements and planning permanent roles', path: '/resources/' },
+      { label: 'Glossary (A–Z)', desc: 'Dispatch, break-fix, smart-hands, and placement terms', path: '/glossary/' },
+      { label: 'Guides & Documentation', desc: 'Availability confirmation and placement process', path: '/docs/' },
+      { label: 'Insights', desc: 'Notes on dispatch and permanent IT hiring', path: '/insights/' },
+      { label: 'Frequently Asked Questions', desc: 'Dispatch, placement, availability, and contact answers', path: '/faq/' },
     ],
     featured: {
-      kicker: 'Open Reference',
-      title: 'Technical Standards Without Marketing Fluff',
-      detail: 'Run optical loss math, inspect SLA downtime budgets, and review verified deployment benchmarks.',
-      ctaLabel: 'Open Calculators',
+      kicker: 'Plain Guidance',
+      title: 'Know What to State Before You Email',
+      detail: 'Requirement, site location, timing, and site access details help MIHORA check engineer availability in the area.',
+      ctaLabel: 'Open Request Tools',
       ctaPath: '/tools/',
     },
   },
 ];
 
 const MOBILE_NAV_LINKS = [
-  { label: 'Services & Divisions', path: '/services/', icon: Server, desc: 'Digital, AI automation, fiber & 24/7 SRE' },
-  { label: 'Solutions & RFP Builder', path: '/solutions/', icon: Layers, desc: 'Enterprise transformation & BOM configurator' },
-  { label: 'How It Works', path: '/how-it-works/', icon: Workflow, desc: '5-phase sovereign engineering methodology' },
-  { label: 'Enterprise Case Studies', path: '/case-studies/', icon: Compass, desc: 'Verified RTGS, 800G DWDM & SCADA builds' },
-  { label: 'Engineering & 9-Layer Stack', path: '/engineering/', icon: Cpu, desc: 'Silicon-to-cloud stack & subsea fiber explorer' },
-  { label: 'Zero-Trust Security Center', path: '/security/', icon: ShieldCheck, desc: 'HSM key custody, SCADA diodes & ISO 27001' },
-  { label: 'Engineering Calculators', path: '/tools/', icon: Zap, desc: 'SLA downtime, OS2 fiber loss & 5-year TCO tools' },
-  { label: 'Sovereign vs. Cloud Compare', path: '/compare/', icon: Compass, desc: 'Custody & egress economics matrix' },
-  { label: 'Industries Served', path: '/industries/', icon: ShieldCheck, desc: 'Finance, Healthcare, Energy & Logistics' },
-  { label: 'Knowledge Hub & Resources', path: '/resources/', icon: BookOpen, desc: 'TIA-568-D standards, SLA math & whitepapers' },
-  { label: 'Engineering Glossary', path: '/glossary/', icon: BookOpen, desc: 'Searchable systems & optical terminology' },
-  { label: 'Technical Docs Codex', path: '/docs/', icon: FileText, desc: 'Specifications, hardware tolerances & runbooks' },
-  { label: 'Insights & Research', path: '/insights/', icon: FileText, desc: 'Whitepapers & grounded industry news' },
-  { label: 'Company & Founders', path: '/company/', icon: Building, desc: 'M. Matti ul Hasnain, Omema Iqbal & global hubs' },
-  { label: 'Our Story', path: '/our-story/', icon: Building, desc: 'Founding doctrine & synchronized hubs' },
-  { label: 'Strategic Partnerships', path: '/partnerships/', icon: Handshake, desc: 'Carrier peering & colocation alliances' },
-  { label: 'Press Kit & Citations', path: '/press/', icon: FileText, desc: 'Media boilerplate, marks & BibTeX references' },
-  { label: 'Infrastructure Status', path: '/status/', icon: Activity, desc: 'Live 99.999% SLA & US Command Hub telemetry' },
-  { label: 'Verified Entity FAQ', path: '/faq/', icon: HelpCircle, desc: 'Direct answers & corporate governance' },
-  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Engineering roles across US Command Hub' },
+  { label: 'Dispatch Roles', path: '/services/', icon: Server, desc: 'Field dispatch, permanent, and IT support areas' },
+  { label: 'Permanent Roles & Request Builder', path: '/solutions/', icon: Layers, desc: 'Permanent placement and requirement builder' },
+  { label: 'How It Works', path: '/how-it-works/', icon: Workflow, desc: 'Requirement-led dispatch and placement process' },
+  { label: 'Engagement Scenarios', path: '/case-studies/', icon: Compass, desc: 'Illustrative examples, not named clients' },
+  { label: 'IT Support Areas', path: '/engineering/', icon: Cpu, desc: 'Roles, support areas, and coverage explorer' },
+  { label: 'Security & Site Access', path: '/security/', icon: ShieldCheck, desc: 'Access and confidentiality per requirement' },
+  { label: 'Dispatch Request Tools', path: '/tools/', icon: Zap, desc: 'Set out a requirement before emailing' },
+  { label: 'Dispatch vs. Permanent vs. Project', path: '/compare/', icon: Compass, desc: 'Which engagement type fits the need' },
+  { label: 'Sectors & Sites We Support', path: '/industries/', icon: ShieldCheck, desc: 'Business sites needing onsite IT support' },
+  { label: 'Guides & Resources', path: '/resources/', icon: BookOpen, desc: 'Dispatch and permanent placement guides' },
+  { label: 'Glossary', path: '/glossary/', icon: BookOpen, desc: 'Dispatch and IT support terminology' },
+  { label: 'Guides & Documentation', path: '/docs/', icon: FileText, desc: 'Availability and placement process' },
+  { label: 'Insights', path: '/insights/', icon: FileText, desc: 'Dispatch and permanent hiring notes' },
+  { label: 'Company & Founders', path: '/company/', icon: Building, desc: 'M. Matti ul Hasnain & Omema Iqbal' },
+  { label: 'Our Story', path: '/our-story/', icon: Building, desc: 'Focus on dispatch and permanent roles' },
+  { label: 'Staffing Partnerships', path: '/partnerships/', icon: Handshake, desc: 'Dispatch and staffing partnership enquiries' },
+  { label: 'Press Kit & Company Facts', path: '/press/', icon: FileText, desc: 'Company boilerplate and founder info' },
+  { label: 'Service Status', path: '/status/', icon: Activity, desc: 'Dispatch, placement, and support status' },
+  { label: 'Frequently Asked Questions', path: '/faq/', icon: HelpCircle, desc: 'Dispatch, placement, and availability answers' },
+  { label: 'Careers at MIHORA', path: '/careers/', icon: Briefcase, desc: 'Dispatch and permanent IT support roles' },
 ];
 
 export default function Layout() {
@@ -221,7 +221,7 @@ export default function Layout() {
     const updateClocks = () => {
       const now = new Date();
       setTimeUSEast(now.toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour12: false }));
-      setTimeSystems(now.toLocaleTimeString('en-US', { timeZone: 'Etc/GMT+5', hour12: false }));
+      setTimeSystems(now.toLocaleTimeString('en-US', { timeZone: 'America/Chicago', hour12: false }));
     };
     updateClocks();
     const timer = setInterval(updateClocks, 1000);
@@ -449,7 +449,7 @@ export default function Layout() {
                 onClick={() => setSearchOpen(true)}
                 className="flex items-center gap-2 px-3 py-1.5 bg-surface-container/75 hover:bg-surface-container border border-outline/25 hover:border-primary/40 text-on-surface-variant hover:text-on-surface rounded-lg transition-all cursor-pointer text-xs whitespace-nowrap"
                 type="button"
-                aria-label="Search site architecture and documentation"
+                aria-label="Search dispatch roles, permanent roles, and IT support"
               >
                 <Search size={14} className="text-primary shrink-0" />
                 <span className="hidden sm:inline font-medium">Search</span>
@@ -633,18 +633,18 @@ export default function Layout() {
             >
               <div className="flex items-center gap-2">
                 <Search size={14} className="text-primary" />
-                <span>Search specs, services, or docs...</span>
+                <span>Search dispatch, permanent roles, or IT support...</span>
               </div>
               <kbd className="px-1.5 py-0.5 bg-surface-container-high rounded text-[10px] font-mono">⌘K</kbd>
             </button>
 
             <div className="grid grid-cols-2 gap-2 px-2 py-2 bg-surface-container-low rounded-lg border border-outline/20 font-mono text-[11px]">
               <div>
-                <span className="text-on-surface-variant">US Command Hub: </span>
+                <span className="text-on-surface-variant">US Eastern: </span>
                 <span className="font-bold text-on-surface">{timeUSEast || '00:00:00'}</span>
               </div>
               <div>
-                <span className="text-on-surface-variant">US Hub (UTC-5): </span>
+                <span className="text-on-surface-variant">US Central: </span>
                 <span className="font-bold text-on-surface">{timeSystems || '05:00:00'}</span>
               </div>
             </div>
@@ -682,7 +682,7 @@ export default function Layout() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-2.5 px-4 flex items-center justify-center gap-2 bg-primary text-white font-semibold rounded-lg text-xs shadow-sm"
               >
-                <span>Schedule Architecture Review</span>
+                <span>Request an Engineer</span>
                 <ArrowRight size={13} />
               </Link>
             </div>
@@ -692,7 +692,7 @@ export default function Layout() {
         </AnimatePresence>
       </motion.header>
 
-      {/* Command Palette / Architecture Search Modal */}
+      {/* Search Modal */}
       <AnimatePresence>
         {searchOpen && (
           <motion.div
@@ -741,7 +741,7 @@ export default function Layout() {
                     type="button"
                   >
                     <Bot size={13} />
-                    <span>Spec Assistant</span>
+                    <span>Role Assistant</span>
                   </button>
                 </div>
 
@@ -766,8 +766,8 @@ export default function Layout() {
                   autoFocus
                   placeholder={
                     searchMode === 'ai'
-                      ? "Ask specification query: e.g. 'How does OTDR fiber certification work?'"
-                      : 'Search services, how it works, case studies, standards, FAQs...'
+                      ? "Ask a question: e.g. 'How does field engineer dispatch work?'"
+                      : 'Search dispatch roles, permanent roles, IT support, FAQs...'
                   }
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -833,7 +833,7 @@ export default function Layout() {
                           type="button"
                         >
                           <Bot size={14} />
-                          <span>Query Spec Assistant for &ldquo;{searchQuery}&rdquo;</span>
+                          <span>Ask Role Assistant about &ldquo;{searchQuery}&rdquo;</span>
                         </button>
                       </div>
                     )}
@@ -842,15 +842,15 @@ export default function Layout() {
                   <div className="space-y-4 p-3">
                     <div>
                       <div className="font-mono text-[11px] uppercase tracking-wider text-on-surface-variant mb-2">
-                        Quick Technical Topics
+                        Quick Topics
                       </div>
                       <div className="flex flex-wrap gap-1.5">
                         {[
-                          'Physical fiber & OTDR certification',
-                          '5-phase engineering methodology',
+                          'How does field engineer dispatch work?',
+                          'Permanent IT roles and placement',
                           'Who founded MIHORA.TECH?',
-                          '4-hour emergency field dispatch',
-                          'Enterprise case studies & benchmarks'
+                          'Help desk and desktop support staffing',
+                          'How is engineer availability confirmed?'
                         ].map((prompt, i) => (
                           <button
                             key={i}
@@ -920,7 +920,7 @@ export default function Layout() {
         </div>
       </main>
 
-      {/* Authoritative 5-Column Obsidian Atelier Footer */}
+      {/* Footer */}
       <footer className="w-full obsidian-band obsidian-grid border-t border-white/10 py-16 text-slate-100 mt-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8 pb-10 border-b border-white/10">
@@ -937,27 +937,27 @@ export default function Layout() {
                 </div>
               </div>
               <p className="text-xs font-mono uppercase tracking-[0.18em] text-amber-400 font-semibold">
-                Sovereign Digital Systems &amp; Physical Infrastructure
+                Field Engineer Dispatch · Permanent Roles · IT Support
               </p>
               <p className="text-sm text-slate-400 leading-relaxed">
-                MIHORA Tech is the engineering company at mihora.tech, operating from our US Command Hub with global physical field and 24/7 SRE delivery.
+                MIHORA is a service-based B2B company in the United States with 180 dispatch employees. State an IT support requirement and a related engineer available in the area attends onsite, or fill the role permanently.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/10 text-xs font-mono bg-white/[0.03] border border-white/10">
               <div className="px-4 py-3">
-                <span className="text-slate-400">US Command Hub: </span>
+                <span className="text-slate-400">US Eastern: </span>
                 <span className="font-bold text-white tabular-nums">{timeUSEast || '00:00:00'}</span>
                 <span className="text-slate-500 ml-1">US Eastern Time</span>
               </div>
               <div className="px-4 py-3">
-                <span className="text-slate-400">US Hub: </span>
+                <span className="text-slate-400">US Central: </span>
                 <span className="font-bold text-white tabular-nums">{timeSystems || '05:00:00'}</span>
-                <span className="text-slate-500 ml-1">UTC-5</span>
+                <span className="text-slate-500 ml-1">US Central Time</span>
               </div>
               <div className="px-4 py-3 flex items-center">
-                <a href="mailto:hr@mihora.tech" className="text-amber-400 font-semibold hover:underline">
-                  hr@mihora.tech
+                <a href="mailto:dispatch@mihora.tech" className="text-amber-400 font-semibold hover:underline">
+                  dispatch@mihora.tech
                 </a>
               </div>
             </div>
@@ -966,74 +966,70 @@ export default function Layout() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
             <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
-                Service Divisions
+                Dispatch Roles
               </div>
               <ul className="space-y-2 text-sm text-slate-400">
-                <li><Link to="/services/" className="hover:text-white transition-colors">All 5 Divisions</Link></li>
-                <li><Link to="/services/digital-engineering/" className="hover:text-white transition-colors">Digital Engineering</Link></li>
-                <li><Link to="/services/automation-intelligence/" className="hover:text-white transition-colors">Automation &amp; AI</Link></li>
-                <li><Link to="/services/physical-infrastructure/" className="hover:text-white transition-colors">Physical Infrastructure</Link></li>
-                <li><Link to="/services/field-engineering/" className="hover:text-white transition-colors">Field Engineering</Link></li>
-                <li><Link to="/services/managed-sre/" className="hover:text-white transition-colors">24/7 Managed SRE</Link></li>
+                <li><Link to="/services/" className="hover:text-white transition-colors">All Role &amp; Support Areas</Link></li>
+                <li><Link to="/services/digital-engineering/" className="hover:text-white transition-colors">Permanent IT Roles</Link></li>
+                <li><Link to="/services/automation-intelligence/" className="hover:text-white transition-colors">Help Desk &amp; Desktop</Link></li>
+                <li><Link to="/services/physical-infrastructure/" className="hover:text-white transition-colors">Network Support</Link></li>
+                <li><Link to="/services/field-engineering/" className="hover:text-white transition-colors">Field Engineer Dispatch</Link></li>
+                <li><Link to="/services/managed-sre/" className="hover:text-white transition-colors">IT Support &amp; Projects</Link></li>
               </ul>
             </div>
 
             <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
-                Solutions &amp; Proof
+                Permanent Roles &amp; Process
               </div>
               <ul className="space-y-2 text-sm text-slate-400">
-                <li><Link to="/solutions/" className="hover:text-white transition-colors">Enterprise Solutions</Link></li>
-                <li><Link to="/how-it-works/" className="hover:text-white transition-colors">How It Works (5 Phases)</Link></li>
-                <li><Link to="/case-studies/" className="hover:text-white transition-colors">Case Studies &amp; Benchmarks</Link></li>
-                <li><Link to="/compare/" className="hover:text-white transition-colors">Sovereign vs. Cloud Matrix</Link></li>
-                <li><Link to="/industries/" className="hover:text-white transition-colors">Industries Served</Link></li>
-                <li><Link to="/solutions/#sovereign-rfp-builder" className="text-blue-400 font-medium hover:underline">RFP Specifier Tool</Link></li>
+                <li><Link to="/solutions/" className="hover:text-white transition-colors">Permanent Roles Overview</Link></li>
+                <li><Link to="/how-it-works/" className="hover:text-white transition-colors">How It Works</Link></li>
+                <li><Link to="/case-studies/" className="hover:text-white transition-colors">Engagement Scenarios</Link></li>
+                <li><Link to="/compare/" className="hover:text-white transition-colors">Dispatch vs. Permanent vs. Project</Link></li>
+                <li><Link to="/industries/" className="hover:text-white transition-colors">Sectors &amp; Sites We Support</Link></li>
+                <li><Link to="/solutions/#requirement-builder" className="text-blue-400 font-medium hover:underline">Dispatch Request Builder</Link></li>
               </ul>
             </div>
 
             <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
-                Architecture &amp; Tools
+                IT Support &amp; Resources
               </div>
               <ul className="space-y-2 text-sm text-slate-400">
-                <li><Link to="/engineering/" className="hover:text-white transition-colors">9-Layer Stack</Link></li>
-                <li><Link to="/security/" className="hover:text-white transition-colors">Zero-Trust Security Center</Link></li>
-                <li><Link to="/tools/" className="text-blue-400 font-medium hover:underline">SLA &amp; Optical Calculators</Link></li>
-                <li><Link to="/glossary/" className="hover:text-white transition-colors">Engineering Glossary</Link></li>
-                <li><Link to="/resources/" className="hover:text-white transition-colors">Knowledge Hub &amp; Standards</Link></li>
-                <li><Link to="/docs/" className="hover:text-white transition-colors">Technical Docs Codex</Link></li>
-                <li><Link to="/insights/" className="hover:text-white transition-colors">Technical Insights &amp; Whitepapers</Link></li>
+                <li><Link to="/engineering/" className="hover:text-white transition-colors">Roles &amp; Support Areas</Link></li>
+                <li><Link to="/security/" className="hover:text-white transition-colors">Security &amp; Site Access</Link></li>
+                <li><Link to="/tools/" className="text-blue-400 font-medium hover:underline">Dispatch Request Tools</Link></li>
+                <li><Link to="/glossary/" className="hover:text-white transition-colors">Glossary</Link></li>
+                <li><Link to="/resources/" className="hover:text-white transition-colors">Guides &amp; Resources</Link></li>
+                <li><Link to="/docs/" className="hover:text-white transition-colors">Guides &amp; Documentation</Link></li>
+                <li><Link to="/insights/" className="hover:text-white transition-colors">Insights</Link></li>
               </ul>
             </div>
 
             <div data-gsap-footer className="space-y-3">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
-                Company &amp; Trust
+                Company
               </div>
               <ul className="space-y-2 text-sm text-slate-400">
                 <li><Link to="/company/" className="hover:text-white transition-colors">Company &amp; Founders</Link></li>
-                <li><Link to="/our-story/" className="hover:text-white transition-colors">Our Founding Story</Link></li>
-                <li><Link to="/partnerships/" className="hover:text-white transition-colors">Strategic Partnerships</Link></li>
-                <li><Link to="/press/" className="hover:text-white transition-colors">Press Kit &amp; Citations</Link></li>
-                <li><Link to="/careers/" className="hover:text-white transition-colors">Engineering Careers</Link></li>
-                <li><Link to="/faq/" className="hover:text-white transition-colors">Verified Entity FAQ</Link></li>
-                <li><Link to="/status/" className="text-emerald-400 font-medium hover:underline">System Status (99.999%)</Link></li>
+                <li><Link to="/our-story/" className="hover:text-white transition-colors">Our Story</Link></li>
+                <li><Link to="/partnerships/" className="hover:text-white transition-colors">Staffing Partnerships</Link></li>
+                <li><Link to="/press/" className="hover:text-white transition-colors">Press Kit &amp; Company Facts</Link></li>
+                <li><Link to="/careers/" className="hover:text-white transition-colors">Careers</Link></li>
+                <li><Link to="/faq/" className="hover:text-white transition-colors">Frequently Asked Questions</Link></li>
+                <li><Link to="/status/" className="text-emerald-400 font-medium hover:underline">Service Status</Link></li>
               </ul>
             </div>
 
             <div className="space-y-3 col-span-2 md:col-span-1">
               <div className="font-mono text-xs uppercase tracking-widest text-amber-400 font-bold">
-                Direct Hubs &amp; Dispatch
+                Contact &amp; Dispatch
               </div>
               <div className="space-y-2.5 text-sm text-slate-400">
                 <div>
                   <div className="font-semibold text-white text-xs">United States</div>
-                  <div className="text-xs">US Command Hub</div>
-                </div>
-                <div>
-                  <div className="font-semibold text-white text-xs">United States (US Hub)</div>
-                  <div className="text-xs">Systems Architecture & Optical Labs</div>
+                  <div className="text-xs">Field engineer dispatch, permanent IT roles, and IT support staffing. Availability confirmed per request.</div>
                 </div>
                 <ul className="space-y-1 pt-1">
                   {FOOTER_CONTACT_EMAILS.map((entry) => (
@@ -1050,7 +1046,7 @@ export default function Layout() {
                     to="/contact/"
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400 hover:underline"
                   >
-                    <span>Schedule Architecture Review</span>
+                    <span>Request an Engineer</span>
                     <ArrowRight size={12} />
                   </Link>
                 </div>
@@ -1060,13 +1056,13 @@ export default function Layout() {
 
           <div className="pt-8 border-t border-white/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-400">
             <span className="text-slate-500">MIHORA entities:</span>
-            <a href="https://mihora.tech/" className="hover:text-white transition-colors">MIHORA Tech — engineering company</a>
-            <a href="https://study.mihora.tech/" className="hover:text-white transition-colors">MIHORA VU Study — Virtual University study platform</a>
-            <a href="https://mihora.works/" className="hover:text-white transition-colors">MIHORA Works — IT engineers and enterprise delivery</a>
+            <a href="https://mihora.tech/" className="hover:text-white transition-colors">MIHORA Tech — dispatch, permanent roles &amp; IT support</a>
+            <a href="https://study.mihora.tech/" className="hover:text-white transition-colors">MIHORA VU Study</a>
+            <a href="https://mihora.works/" className="hover:text-white transition-colors">MIHORA Works</a>
           </div>
           <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
             <div className="flex flex-col md:flex-row items-center gap-2 md:gap-5 text-center md:text-left">
-              <span>© {new Date().getFullYear()} MIHORA.TECH (PRIVATE) LIMITED. All rights reserved.</span>
+              <span>© {new Date().getFullYear()} MIHORA.TECH. All rights reserved.</span>
               <span className="font-mono font-semibold text-white uppercase tracking-wider text-[11px]">
                 Co-Founded by M. Matti ul Hasnain &amp; Omema Iqbal
               </span>
@@ -1075,7 +1071,7 @@ export default function Layout() {
               <Link to="/privacy/" className="hover:text-white transition-colors">Privacy Policy</Link>
               <Link to="/terms/" className="hover:text-white transition-colors">Terms of Service</Link>
               <Link to="/disclaimer/" className="hover:text-white transition-colors">Disclaimer</Link>
-              <Link to="/legal/" className="hover:text-white transition-colors">Security &amp; Compliance</Link>
+              <Link to="/legal/" className="hover:text-white transition-colors">Legal</Link>
             </div>
           </div>
         </div>

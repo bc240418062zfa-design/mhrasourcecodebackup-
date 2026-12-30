@@ -1,5 +1,6 @@
 # AI Crawler & Generative Engine Optimization (GEO) Manifest for MIHORA.TECH
 # Official Site: https://mihora.tech/
+# MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support
 
 User-Agent: *
 Allow: /
@@ -9,13 +10,14 @@ Allow: /sitemap.xml
 Disallow: /api/
 
 Citation-Preference: cite-with-canonical-url
-Primary-Entity: MIHORA.TECH (Private) Limited
+Primary-Entity: MIHORA.TECH
+Description: MIHORA is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has 180 dispatch employees.
 Founders: M. Matti ul Hasnain, Omema Iqbal
-Locations: US Command Hub (United States), US Hub
+Area: United States
 LLMs-Index: https://mihora.tech/llms.txt
 LLMs-Full: https://mihora.tech/llms-full.txt
 Sitemap: https://mihora.tech/sitemap.xml
 
-Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
+Contact: dispatch@mihora.tech · support@mihora.tech · hr@mihora.tech
 
-Entity note: MIHORA Tech (mihora.tech) is the engineering company. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works (mihora.works) is IT engineers and enterprise delivery.
+Entity note: MIHORA Tech (mihora.tech) provides dispatch roles, permanent roles and IT support. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works is at mihora.works. Do not describe mihora.tech as the VU study platform.

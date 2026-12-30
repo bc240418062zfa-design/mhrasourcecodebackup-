@@ -17,46 +17,46 @@ import { playUiChime } from '../utils/audio';
 const ALLIANCE_TRACKS = [
   {
     icon: Globe,
-    title: 'Carrier & IXP Optical Peering',
+    title: 'Staffing & Recruitment Partners',
     description:
-      'Direct cross-connect provisioning, BGP Anycast wavelength diversity, and dark fiber backhaul partnerships linking subsea cable landing stations to metropolitan PoPs.',
+      'Staffing and recruitment firms can work with MIHORA on dispatch and permanent IT roles for business clients in the United States.',
     points: [
-      '400G/800G DWDM wavelength transit coordination',
-      'Co-engineered redundant ring failover across North America',
-      'Joint bidirectional EXFO OTDR splice maintenance agreements',
+      'Role type, skill, location area, and urgency stated upfront',
+      'Dispatch roles and permanent placement enquiries',
+      'Clear requirement briefs before any matching begins',
     ],
   },
   {
     icon: Server,
-    title: 'Sovereign Colocation Facilities',
+    title: 'IT Support Service Partners',
     description:
-      'Partnering with Tier III and Tier IV datacenter operators to equip private isolated security cages, 2N ATS busbars, and hot-aisle containment.',
+      'IT support providers can partner with MIHORA where a client requirement calls for help desk, desktop support, or network support.',
     points: [
-      'Turnkey 42U/48U high-density rack & PDU commissioning',
-      'Out-of-band IPMI management network isolation',
-      'On-site smart-hands escalation backed by MIHORA field teams',
+      'Help desk, desktop, and network support requirements',
+      'Onsite support at client sites in the United States',
+      'Support enquiries routed to support@mihora.tech',
     ],
   },
   {
     icon: Cpu,
-    title: 'Industrial Hardware & Silicon OEMs',
+    title: 'Field Engineer Partners',
     description:
-      'Co-qualifying ruggedized edge compute boxes, optical isolation diodes, FIPS 140-3 HSM modules, and calibrated surveillance hardware for harsh field environments.',
+      'Field engineers and engineer teams interested in dispatch assignments can connect with MIHORA about roles matched to their skill and area.',
     points: [
-      'Joint thermal, EMI, and power-draw laboratory validation',
-      'Custom SCADA & Modbus RTU/TCP firmware bridge integration',
-      'Pre-staged hot-swap spares stocking across regional hubs',
+      'Dispatch assignments onsite at client sites',
+      'Roles matched on skill and location area',
+      'Careers and HR enquiries routed to hr@mihora.tech',
     ],
   },
   {
     icon: ShieldCheck,
-    title: 'System Integrators & Advisory Firms',
+    title: 'Business Clients & Referral Partners',
     description:
-      'White-label or co-branded physical infrastructure and distributed software engineering delivery for global consultancies requiring verified execution capability.',
+      'Businesses that need dispatch engineers, permanent IT placement, or IT support — or that refer clients who do — can start with a requirement brief.',
     points: [
-      'Clear non-compete governance overseen by Executive Operations',
-      'Shared US (US Command Hub) and US Hub follow-the-sun shifts',
-      'Strict NDA containment and full client source ownership handoffs',
+      'Dispatch requests routed to dispatch@mihora.tech',
+      'Permanent and IT support requirements welcome',
+      'Requirement discussed before any engagement is arranged',
     ],
   },
 ];
@@ -80,17 +80,17 @@ export default function Partnerships() {
             <div className="lg:col-span-7 space-y-5">
               <Reveal>
                 <div className="text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
-                  Infrastructure &amp; Ecosystem Alliances
+                  Staffing &amp; Support Partnerships
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-[1.08]">
-                  Strategic Carrier, Colocation &amp; Hardware Partnerships
+                  Partner With MIHORA on Dispatch &amp; IT Support
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                  Directed by Co-Founders M. Matti ul Hasnain and Omema Iqbal, MIHORA.TECH builds direct technical alliances with optical carriers, sovereign colocation operators, OEM manufacturers, and enterprise transformation consultancies from our US Command Hub, Europe, the Middle East, and North America.
+                  MIHORA is a service-based B2B dispatch, staffing, and IT support company in the United States with 180 dispatch employees. We welcome partnerships with staffing firms, IT support providers, field engineers, and businesses that need dispatch, permanent placement, or IT support.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
@@ -100,7 +100,7 @@ export default function Partnerships() {
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-6 py-3 btn-primary-gradient font-semibold rounded-lg text-sm transition-all cursor-pointer"
                   >
-                    <span>Propose Technical Alliance</span>
+                    <span>Propose a Partnership</span>
                     <ArrowRight size={16} />
                   </Link>
                   <Link
@@ -119,8 +119,8 @@ export default function Partnerships() {
                 <div className="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                   <ParallaxFrame offset={18} className="aspect-[4/3] w-full">
                     <img
-                      src={VISUAL_ASSETS.sovereignCommandHub}
-                      alt="MIHORA.TECH systems command operations center coordinating international partner deployments"
+                      src={VISUAL_ASSETS.fieldEngineeringEdge}
+                      alt="MIHORA dispatch field engineer supporting a client onsite in the United States"
                       className="w-full h-full object-cover"
                     />
                   </ParallaxFrame>
@@ -131,7 +131,7 @@ export default function Partnerships() {
         </div>
       </section>
 
-      {/* Alliance Tracks */}
+      {/* Partnership Tracks */}
       <section className="w-full bg-surface py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Reveal>
@@ -140,7 +140,7 @@ export default function Partnerships() {
                 Collaboration Tracks
               </div>
               <h2 className="font-headline text-2xl sm:text-4xl font-extrabold text-on-surface tracking-tight">
-                Four Ways Infrastructure Partners Work With MIHORA.TECH
+                Four Ways Partners Work With MIHORA
               </h2>
             </div>
           </Reveal>
@@ -174,21 +174,22 @@ export default function Partnerships() {
         </div>
       </section>
 
-      {/* Obsidian Partner CTA */}
+      {/* Partner CTA */}
       <section className="w-full obsidian-band obsidian-grid py-16 lg:py-22 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <Reveal>
             <h2 className="font-headline text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Initiate a Peering, Colocation, or OEM Qualification Review
+              Discuss a Staffing or Support Partnership
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
             <p className="text-base text-slate-300 max-w-2xl mx-auto">
-              Connect directly with our US Command Hub partner operations teams at{' '}
-              <a href="mailto:hr@mihora.tech" className="text-amber-400 font-semibold hover:underline">
-                hr@mihora.tech
-              </a>{' '}
-              or submit project parameters through our dispatch desk.
+              For dispatch and staffing partnerships, email{' '}
+              <a href="mailto:dispatch@mihora.tech" className="text-amber-400 font-semibold hover:underline">
+                dispatch@mihora.tech
+              </a>
+              . For IT support partnerships, email support@mihora.tech, and for careers or HR
+              enquiries, email hr@mihora.tech — or submit a requirement brief through our contact page.
             </p>
           </Reveal>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
@@ -201,11 +202,11 @@ export default function Partnerships() {
               <ArrowRight size={16} />
             </Link>
             <Link
-              to="/engineering/#subsea-cable-explorer"
+              to="/careers/"
               onClick={() => playUiChime('click')}
               className="px-6 py-3 bg-white/[0.06] border border-white/20 hover:bg-white/[0.12] text-white font-semibold rounded-lg text-sm transition-colors"
             >
-              Inspect Subsea Optical Routes
+              Careers in Dispatch &amp; IT Support
             </Link>
           </div>
         </div>

@@ -1,4 +1,7 @@
 // Instant IndexNow submission script for Microsoft Bing, Yandex & Global Search Engines
+// MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support
+// Service-based B2B IT support in the United States. State your requirement and MIHORA dispatches a related engineer available in your area to work onsite.
+// Note: existing route URLs are submitted unchanged; page titles/descriptions carry the dispatch/permanent/IT-support framing.
 import https from 'https';
 
 const urlList = [

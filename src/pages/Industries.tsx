@@ -3,113 +3,120 @@ import {
   Factory, Hospital, Store, GraduationCap, Server, Building, Globe, ArrowRight, CheckCircle2
 } from 'lucide-react';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { SEOHead } from '../components/SEOHead';
 import { VISUAL_ASSETS } from '../assets/visuals';
 import { Reveal, StaggerGrid, StaggerItem, MaskTextReveal, SpotlightSurface } from '../components/MotionPrimitives';
 
 const INDUSTRY_SECTORS = [
   {
     id: 'enterprise',
-    code: 'Sector 01 · Financial & Enterprise',
-    title: 'Banking, Clearing & Enterprise',
+    code: 'Sector 01 · Offices & Enterprise',
+    title: 'Corporate Offices & Enterprise Teams',
     icon: Building,
-    compliance: 'FIPS 140-3 · ISO 27001 · Data Localization',
-    desc: 'Air-gapped Tier IV datacenter repatriation, hardware HSM signing modules, low-latency RTGS settlement rings, and biometric access governance.',
+    focus: 'Desktop Support · Help Desk · Onsite Engineers',
+    desc: 'Office teams that need an engineer onsite for workstation, peripheral, and meeting-room issues, or a permanent IT support hire for the team.',
     highlights: [
-      'Sub-2ms synchronous dark fiber database replication',
-      'On-premise repatriation removing foreign public-cloud risk',
+      'Dispatched engineers for onsite desktop and peripheral support',
+      'Permanent placement for in-house IT support roles',
     ],
-    servicePath: '/services/physical-infrastructure',
-    serviceLabel: 'Physical Infrastructure',
+    servicePath: '/services/field-engineering',
+    serviceLabel: 'Dispatch Roles',
   },
   {
     id: 'healthcare',
-    code: 'Sector 02 · Clinical Infrastructure',
-    title: 'Healthcare & Medical Diagnostics',
+    code: 'Sector 02 · Healthcare Settings',
+    title: 'Healthcare & Clinical Sites',
     icon: Hospital,
-    compliance: 'HIPAA · HL7/FHIR · DICOM PACS',
-    desc: 'Redundant hospital fiber backbones, zero-latency radiology PACS imaging storage arrays, VLAN-segmented biomedical sensors, and failsafe power routing.',
+    focus: 'Onsite IT Support · Device & Workstation Help',
+    desc: 'Clinical and administrative sites where staff need hands-on help with workstations, printers, and everyday IT equipment at the location.',
     highlights: [
-      '40G multi-wing optical cores preventing workstation congestion',
-      'Isolated clinical device networks separated from guest Wi-Fi',
+      'Onsite engineers dispatched to the site that needs support',
+      'Contract support engineers for project and rollout work',
     ],
-    servicePath: '/services/digital-engineering',
-    serviceLabel: 'Digital Engineering',
+    servicePath: '/services/managed-sre',
+    serviceLabel: 'IT Support',
   },
   {
     id: 'logistics',
-    code: 'Sector 03 · Supply Chain & Freight',
-    title: 'Logistics, Ports & Cold-Chain Fleet',
+    code: 'Sector 03 · Warehouses & Logistics',
+    title: 'Logistics, Warehouses & Distribution',
     icon: Factory,
-    compliance: 'NEMA-4X · TIA-568-D · 24/7 Edge Continuity',
-    desc: 'High-density warehouse wireless surveys, ruggedized conveyor PLC bridges, solar perimeter camera telemetry, and automated dock dispatch dashboards.',
+    focus: 'Field Engineers · Install Support · Break-Fix',
+    desc: 'Warehouses and distribution sites that need field engineers onsite for equipment installs, replacements, and break-fix support.',
     highlights: [
-      'LTE/5G out-of-band failover during regional ISP outages',
-      'Sub-10ms barcode scanning to ERP stock ledger updates',
+      'Field engineer dispatch for installs and hardware swaps',
+      'Project staffing for site rollouts and refresh work',
     ],
     servicePath: '/services/field-engineering',
-    serviceLabel: 'Field Engineering',
+    serviceLabel: 'Field Engineer Dispatch',
   },
   {
     id: 'technology',
-    code: 'Sector 04 · Cloud & Telecom',
-    title: 'Technology Providers & Telecom Carriers',
+    code: 'Sector 04 · Technology & IT Providers',
+    title: 'Technology Companies & IT Providers',
     icon: Server,
-    compliance: 'EVPN-VXLAN · 800G DWDM · SRE',
-    desc: 'Coherent optical fiber re-splicing, BGP Anycast edge cores, distributed Go/Rust backend clusters, and follow-the-sun SRE custody.',
+    focus: 'Network Support · Contract Engineers',
+    desc: 'Technology teams and IT providers that need additional engineers in the area — dispatched for a requirement, on contract, or placed permanently.',
     highlights: [
-      'Core-alignment fusion splicing <= 0.03 dB mean loss',
-      'Multi-region Kubernetes orchestration with OpenTelemetry',
+      'Network and desktop support engineers matched to the requirement',
+      'Contract and project staffing alongside your own team',
     ],
     servicePath: '/services/managed-sre',
-    serviceLabel: '24/7 Managed SRE',
+    serviceLabel: 'Contract & Project Staffing',
   },
   {
     id: 'retail',
-    code: 'Sector 05 · Distributed Commerce',
-    title: 'Multi-Site Retail & Flagship Commerce',
+    code: 'Sector 05 · Retail & Multi-Site',
+    title: 'Retail & Multi-Site Operations',
     icon: Store,
-    compliance: 'PCI-DSS Segmentation · SD-WAN',
-    desc: 'Distributed POS resilience across hundreds of retail branches, centralized NVR surveillance archiving, and real-time omnichannel inventory sync.',
+    focus: 'Onsite Support · Store Equipment Help',
+    desc: 'Retail and multi-site businesses where each location needs an engineer who can attend onsite when store IT equipment needs attention.',
     highlights: [
-      'Zero-downtime WireGuard branch VPN provisioning',
-      'Offline-first local checkout reconciliation queues',
+      'Dispatched engineers for onsite store IT support',
+      'Install support for new equipment at a location',
     ],
-    servicePath: '/services/automation-intelligence',
-    serviceLabel: 'Automation & AI',
+    servicePath: '/services/field-engineering',
+    serviceLabel: 'Dispatch Roles',
   },
   {
     id: 'education',
-    code: 'Sector 06 · Universities & Research',
-    title: 'Higher Education & Research Campuses',
+    code: 'Sector 06 · Education',
+    title: 'Schools, Colleges & Campuses',
     icon: GraduationCap,
-    compliance: 'High-Density Wi-Fi 6/7 · 100G Optical Backbones',
-    desc: 'Campus-wide optical ring topologies, localized research GPU clusters, sovereign student records custody, and automated access governance.',
+    focus: 'IT Support Engineers · Permanent Roles',
+    desc: 'Education sites that need IT support engineers onsite for staff and classroom equipment, or a permanent support hire for the institution.',
     highlights: [
-      'Multi-building single-mode OS2 conduit trunks',
-      'Air-gapped AI compute pools keeping research IP local',
+      'Onsite IT support engineers for campus locations',
+      'Permanent placement for education IT support roles',
     ],
-    servicePath: '/services/physical-infrastructure',
-    serviceLabel: 'Physical Infrastructure',
+    servicePath: '/services/digital-engineering',
+    serviceLabel: 'Permanent Roles',
   },
   {
     id: 'hospitality',
-    code: 'Sector 07 · Commercial Venues',
-    title: 'Hospitality & Smart Commercial Venues',
+    code: 'Sector 07 · Hospitality & Venues',
+    title: 'Hospitality & Commercial Venues',
     icon: Globe,
-    compliance: 'NDAA Surveillance · Property PMS Bridges',
-    desc: 'Property-wide high-availability networking, keyless access integration, isolated guest captive portals, and centralized operations monitoring.',
+    focus: 'Onsite Engineers · Break-Fix Support',
+    desc: 'Hotels and commercial venues that need an engineer onsite when guest-facing or back-office IT equipment needs hands-on support.',
     highlights: [
-      'Unified multi-property uptime visibility from US Command Hubs',
-      '4-hour regional break-fix field maintenance coverage',
+      'Break-fix engineers dispatched to the venue',
+      'Help desk and desktop support staffing for busy periods',
     ],
     servicePath: '/services/managed-sre',
-    serviceLabel: '24/7 Managed SRE',
+    serviceLabel: 'IT Support',
   },
 ];
 
 export default function Industries() {
   return (
     <div className="flex flex-col w-full">
+      <SEOHead
+        title="Industries | Dispatched & Permanent IT Support Engineers | MIHORA"
+        description="MIHORA is a service-based B2B staffing and support company. Sectors that use dispatched field engineers, permanent IT placements, and IT support engineers across the United States."
+        keywords="MIHORA, dispatch roles, field engineer dispatch, permanent IT placement, IT support engineers, United States"
+        canonicalPath="/industries"
+      />
       {/* Header */}
       <section className="w-full obsidian-band obsidian-grid border-b border-white/10 py-14 lg:py-22 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-6">
@@ -119,17 +126,17 @@ export default function Industries() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Globe size={14} />
-                  <span>Mission-Critical Industry Verticals</span>
+                  <span>Industries That Use IT Support Engineers</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-tight">
-                  Engineered for Regulated, Uptime-Critical Industries
+                  Dispatched &amp; Permanent IT Support Engineers, Sector by Sector
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-                  From sovereign financial settlement and national energy grids to automated cold-chain warehouses, MIHORA.TECH adapts hardware containment and distributed software to strict sector rules.
+                  MIHORA is a service-based B2B company: you state the IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite — or places an engineer with you permanently. These are the kinds of sectors that use that support.
                 </p>
               </Reveal>
             </div>
@@ -137,14 +144,14 @@ export default function Industries() {
               <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-white/15 shadow-2xl">
                 <img
                   src={VISUAL_ASSETS.fieldEngineeringEdge}
-                  alt="Hardened industrial NEMA-4X SCADA and optical edge containment unit"
+                  alt="Field engineer providing onsite IT support at a client location"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/85 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between font-mono text-[11px]">
-                    <span className="text-amber-400 font-bold uppercase">7 Vertical Architectures</span>
-                    <span className="text-slate-200">ISO 27001 / FIPS 140-3</span>
+                    <span className="text-amber-400 font-bold uppercase">7 Sectors</span>
+                    <span className="text-slate-200">180 Dispatch Employees · United States</span>
                   </div>
                 </div>
               </div>
@@ -177,7 +184,7 @@ export default function Industries() {
                         <div className="space-y-1">
                           <h2 className="font-headline text-xl font-bold text-on-surface">{ind.title}</h2>
                           <div className="font-mono text-[11px] text-on-surface-variant uppercase tracking-wider">
-                            {ind.compliance}
+                            {ind.focus}
                           </div>
                         </div>
 
@@ -198,8 +205,8 @@ export default function Industries() {
                           <span>{ind.serviceLabel}</span>
                           <ArrowRight size={13} />
                         </Link>
-                        <Link to="/case-studies/" className="text-on-surface-variant hover:text-on-surface">
-                          Benchmarks →
+                        <Link to="/how-it-works/" className="text-on-surface-variant hover:text-on-surface">
+                          How it works →
                         </Link>
                       </div>
                     </article>
@@ -215,23 +222,23 @@ export default function Industries() {
       <section className="w-full bg-surface-container-low py-14 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <h2 className="font-headline text-2xl font-extrabold text-on-surface">
-            Operating in a Specialized or Air-Gapped Environment?
+            Need an Engineer Onsite, or a Permanent IT Hire?
           </h2>
           <p className="text-sm sm:text-base text-on-surface-variant">
-            Share your compliance mandates and latency constraints with our systems engineering leads.
+            Tell us the requirement and the location. Email dispatch@mihora.tech for dispatched engineers, or hr@mihora.tech for permanent roles.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-3">
             <Link
-              to="/solutions/#sovereign-rfp-builder"
+              to="/solutions/#requirement-builder"
               className="px-5 py-2.5 bg-surface-container border border-outline/30 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg"
             >
-              Configure System BOM
+              Describe Your Requirement
             </Link>
             <Link
               to="/contact/"
               className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white text-xs font-semibold rounded-lg inline-flex items-center gap-1.5"
             >
-              <span>Request Technical Scoping</span>
+              <span>Contact MIHORA</span>
               <ArrowRight size={14} />
             </Link>
           </div>

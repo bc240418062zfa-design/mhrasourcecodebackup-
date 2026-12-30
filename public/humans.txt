@@ -1,13 +1,13 @@
 /* TEAM */
-  Co-Founder & Principal Systems Architect: M. Matti ul Hasnain
-  Co-Founder & Operations Director: Omema Iqbal
-  Organization: MIHORA.TECH (PRIVATE) LIMITED
-  Command Hubs: US Command Hub & United States (US Hub)
-  Contact: hello@mihora.tech | info@mihora.tech | contact@mihora.tech | support@mihora.tech
-  Careers: careers@mihora.tech | Sales: sales@mihora.tech | Marketing: marketing@mihora.tech
-  HR: hr@mihora.tech | Dispatch: dispatch@mihora.tech
+  Co-Founder: M. Matti ul Hasnain
+  Co-Founder: Omema Iqbal
+  Organization: MIHORA.TECH
+  Focus: Dispatch Roles, Permanent Roles and IT Support (service-based B2B, United States)
+  Dispatch: dispatch@mihora.tech
+  Support: support@mihora.tech
+  HR: hr@mihora.tech
 
 /* SITE */
   Canonical URL: https://mihora.tech/
-  Standards: TypeScript, React 19, Schema.org JSON-LD, TIA-568-D, ISO 27001
-  Last Updated: 2026-11-17
+  Standards: TypeScript, React 19, Schema.org JSON-LD
+  Last Updated: 2026-12-30

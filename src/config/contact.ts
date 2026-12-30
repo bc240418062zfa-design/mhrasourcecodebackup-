@@ -1,7 +1,7 @@
 /**
  * Central public contact directory for mihora.tech.
- * Add a new published address here once; footer/contact/company/careers
- * surfaces read from this list. Internal-only mailboxes are not listed.
+ * Only these three addresses are published: dispatch, support, and HR.
+ * Internal-only mailboxes are not listed.
  */
 export interface ContactEmail {
   label: string;
@@ -10,31 +10,40 @@ export interface ContactEmail {
 }
 
 export const CONTACT_EMAILS: ContactEmail[] = [
-  { label: 'General', address: 'hello@mihora.tech', purpose: 'General enquiries' },
-  { label: 'Information', address: 'info@mihora.tech', purpose: 'Company information' },
-  { label: 'Contact', address: 'contact@mihora.tech', purpose: 'Contact the team' },
-  { label: 'Support', address: 'support@mihora.tech', purpose: 'Support and help' },
-  { label: 'Careers', address: 'careers@mihora.tech', purpose: 'Roles and applications' },
-  { label: 'Sales', address: 'sales@mihora.tech', purpose: 'Sales and new engagements' },
-  { label: 'Marketing', address: 'marketing@mihora.tech', purpose: 'Marketing and partnerships' },
-  { label: 'HR', address: 'hr@mihora.tech', purpose: 'Human resources and legal notices' },
+  { label: 'Dispatch', address: 'dispatch@mihora.tech', purpose: 'Field engineer dispatch and staffing requirements' },
+  { label: 'Support', address: 'support@mihora.tech', purpose: 'IT support enquiries' },
+  { label: 'HR', address: 'hr@mihora.tech', purpose: 'Permanent roles, applications, and human resources' },
 ];
 
-export const contactByLabel = (label: string): ContactEmail =>
-  CONTACT_EMAILS.find((entry) => entry.label === label) ?? CONTACT_EMAILS[0];
+/**
+ * Older pages may still ask for legacy labels (General, Careers, Sales, …).
+ * Map them onto the three published addresses so no page breaks or shows a
+ * retired mailbox.
+ */
+const LEGACY_LABEL_MAP: Record<string, string> = {
+  General: 'Dispatch',
+  Information: 'Dispatch',
+  Contact: 'Dispatch',
+  Sales: 'Dispatch',
+  Marketing: 'Dispatch',
+  Careers: 'HR',
+};
+
+export const contactByLabel = (label: string): ContactEmail => {
+  const resolved = LEGACY_LABEL_MAP[label] ?? label;
+  return CONTACT_EMAILS.find((entry) => entry.label === resolved) ?? CONTACT_EMAILS[0];
+};
 
 /** Compact set shown in the site footer. */
 export const FOOTER_CONTACT_EMAILS: ContactEmail[] = [
-  contactByLabel('General'),
-  contactByLabel('Contact'),
+  contactByLabel('Dispatch'),
   contactByLabel('Support'),
-  contactByLabel('Sales'),
+  contactByLabel('HR'),
 ];
 
 /** Set shown in company/about contexts. */
 export const COMPANY_CONTACT_EMAILS: ContactEmail[] = [
-  contactByLabel('General'),
-  contactByLabel('Information'),
-  contactByLabel('Contact'),
-  contactByLabel('Careers'),
+  contactByLabel('Dispatch'),
+  contactByLabel('Support'),
+  contactByLabel('HR'),
 ];

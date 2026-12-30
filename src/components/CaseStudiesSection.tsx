@@ -19,84 +19,84 @@ interface CaseStudy {
 
 const CASE_STUDIES: CaseStudy[] = [
   {
-    id: 'case-banking-settlement',
-    tag: 'Banking & Financial Infrastructure',
-    title: 'National Interbank Real-Time Gross Settlement (RTGS) Sovereign Transition',
-    clientSector: 'Central Banking Consortium & Tier-1 Financial Institution',
-    image: VISUAL_ASSETS.securityHsmVault,
-    imageAlt: 'Hardened cryptographic HSM server cage housing active-active RTGS clusters',
-    summary:
-      'Complete repatriation of core clearing transactions from offshore public cloud back into an air-gapped, high-availability on-premise datacenter ring.',
-    challenge:
-      'Offshore public cloud latency averaged 340 ms, violating national regulatory data localization laws and exposing the clearing backbone to geopolitical disruption and submarine cable bottlenecks.',
-    solution:
-      'Engineered a dual-site synchronous active-active Tier IV datacenter cluster across dual sites. Deployed dedicated physical FIPS 140-3 HSM hardware, sub-1ms deterministic database consensus, and dual-homed dark fiber links.',
-    architecture: [
-      'Active-Active Synchronous Replication across 1,200 km Protected Dark Fiber',
-      'Hardware-Enforced Microsecond Cryptographic Signing with Thales HSMs',
-      'Autonomous BGP Anycast Ingress with sub-18ms Failover Switching',
-      'Zero Foreign Cloud Vendor Dependencies (Fully Air-Gapped Stack)',
-    ],
-    metrics: [
-      { label: 'Settlement Latency', value: '0.8 ms', desc: 'Down from 340 ms on offshore cloud' },
-      { label: 'Annual Uptime', value: '99.9999%', desc: 'Zero unmanaged downtime in 24 months' },
-      { label: 'Transaction Throughput', value: '45,000 TPS', desc: 'Deterministic sub-millisecond finality' },
-    ],
-  },
-  {
-    id: 'case-dwdm-backbone',
-    tag: 'Physical Datacenter & Optical Fiber',
-    title: '1,400 km Trans-Continental 800G DWDM Coherent Optical Backbone',
-    clientSector: 'National Telecommunications Carrier & Enterprise Carrier Transport',
-    image: VISUAL_ASSETS.opticalLabSplicing,
-    imageAlt: 'Core-alignment single-mode fusion splicing bench achieving sub-0.03 dB attenuation',
-    summary:
-      'Physical restoration and core-alignment re-splicing of national long-haul dark fiber routes to enable coherent 800G PAM4 wave division multiplexing.',
-    challenge:
-      'Existing legacy fiber suffered from micro-bending, poor mechanical splices (>0.15 dB loss), and optical return loss (ORL) preventing modern 800G coherent transceivers from maintaining stable constellation locking.',
-    solution:
-      'MIHORA kinetic field engineering crews deployed with Fujikura 90S+ core-alignment fusion splicers and EXFO bidirectional OTDR testing units. Re-spliced over 2,800 joints to achieve verified average splice loss <= 0.028 dB.',
-    architecture: [
-      'Core-Alignment Arc Fusion Splicing across 1,400 km Single-Mode G.652D Fiber',
-      'Bidirectional High-Resolution OTDR Testing at 1310nm, 1550nm, and 1625nm',
-      '64-Channel C-Band DWDM ROADM Optical Amplification Nodes',
-      'Sub-0.03 dB Mean Loss per Splice across All Terminations',
-    ],
-    metrics: [
-      { label: 'Mean Splice Loss', value: '0.028 dB', desc: 'Surpasses TIA/EIA standard by 72%' },
-      { label: 'Aggregate Capacity', value: '51.2 Tbps', desc: 'Full 64-channel 800G wave stability' },
-      { label: 'Optical Return Loss', value: '> 68 dB', desc: 'Zero reflection penalty across span' },
-    ],
-  },
-  {
-    id: 'case-defense-scada',
-    tag: 'Energy Grid & Industrial SCADA',
-    title: 'Sovereign Electrical Grid SCADA Telemetry & EMP-Resistant Command Bus',
-    clientSector: 'National Energy Grid & Critical Industrial Infrastructure Authority',
+    id: 'scenario-dispatch-visit',
+    tag: 'Illustrative Scenario · Dispatch Roles',
+    title: 'A Site States a Desktop Support Requirement and an Engineer Attends Onsite',
+    clientSector: 'Illustrative example — not a named client or measured result',
     image: VISUAL_ASSETS.fieldEngineeringEdge,
-    imageAlt: 'Industrial edge NEMA-4X optical diode enclosure for electrical substations',
+    imageAlt: 'Field engineer providing onsite desktop support',
     summary:
-      'Hardware-level cyber-hardening, physical air-gap containment, and unidirectional data diode engineering for high-voltage power substations.',
+      'Example of how a dispatch engagement works: a business states an IT support requirement and site location, MIHORA checks for a related engineer available in the area, and the engineer attends onsite.',
     challenge:
-      'Substation automated RTUs (Remote Terminal Units) were exposed to legacy Modbus/DNP3 protocols vulnerable to remote malware injection and telemetry spoofing.',
+      'In this illustrative scenario, several workstations at a site need hands-on attention and the internal team cannot be there in person. The requirement, location, and timing are stated up front so the right engineer can be matched.',
     solution:
-      'Installed hardware-enforced optical data diodes allowing strictly one-way outward telemetry streaming. Out-of-band management buses were isolated behind Faraday-shielded enclosures with physical cryptographic key interlocks.',
+      'MIHORA checks availability of a related desktop support engineer in the area, confirms the visit, and dispatches the engineer onsite to work through the stated issues with the site team.',
     architecture: [
-      'Hardware-Based Optical Data Diodes (Physically Isolated Ingress Path)',
-      'RISC-V Cryptographic Telemetry Signing Proxies at Substation Edge',
-      'Dual-Loop Isolated RS-485 and Fiber-Optic SCADA Interconnects',
-      'EMP/HEMP Shielded Server & Switch Enclosures',
+      'Requirement stated: issue, site location, timing, and site access details',
+      'Availability checked for a related engineer in the area',
+      'Visit confirmed before dispatch — no blanket coverage promise',
+      'Engineer attends onsite and works to the stated requirement',
     ],
     metrics: [
-      { label: 'External Attack Surface', value: '0.00%', desc: 'Physically air-gapped galvanic isolation' },
-      { label: 'Telemetry Mirror Latency', value: '< 2.4 ms', desc: 'Real-time state-of-charge synchronization' },
-      { label: 'Compliance Rating', value: 'NIST SP 800-82', desc: 'Critical infrastructure security alignment' },
+      { label: 'Engagement Type', value: 'Dispatch', desc: 'Engineer attends the client site' },
+      { label: 'Matching Basis', value: 'Requirement-led', desc: 'Skills matched to the stated issue' },
+      { label: 'Contact', value: 'dispatch@', desc: 'dispatch@mihora.tech' },
+    ],
+  },
+  {
+    id: 'scenario-permanent-role',
+    tag: 'Illustrative Scenario · Permanent Roles',
+    title: 'A Recurring Help-Desk Need Becomes a Permanent Role',
+    clientSector: 'Illustrative example — not a named client or measured result',
+    image: VISUAL_ASSETS.commandStudio,
+    imageAlt: 'MIHORA coordinating permanent IT role placement',
+    summary:
+      'Example of permanent placement: when IT support demand is ongoing rather than a single visit, the requirement is set out as a long-term role and candidates are matched to it.',
+    challenge:
+      'In this illustrative scenario, help-desk demand has become a permanent workload. The duties, location, working pattern, and must-have skills are recorded before matching begins.',
+    solution:
+      'MIHORA matches engineers suited to permanent placement against the stated role and coordinates introductions. Dispatched cover can be discussed while the hire is arranged, subject to availability in the area.',
+    architecture: [
+      'Role stated: duties, location, working pattern, must-have skills',
+      'Candidates matched to the role, not sent as a generic list',
+      'Introductions coordinated between the business and candidates',
+      'Interim dispatched cover discussed if needed while hiring',
+    ],
+    metrics: [
+      { label: 'Engagement Type', value: 'Permanent', desc: 'Long-term role placement' },
+      { label: 'Role Areas', value: 'IT Support', desc: 'Desktop, help-desk, network, field' },
+      { label: 'Contact', value: 'hr@', desc: 'hr@mihora.tech' },
+    ],
+  },
+  {
+    id: 'scenario-project-staffing',
+    tag: 'Illustrative Scenario · IT Support',
+    title: 'Project Staffing for a Workstation Refresh Across Stated Sites',
+    clientSector: 'Illustrative example — not a named client or measured result',
+    image: VISUAL_ASSETS.fieldEngineeringEdge,
+    imageAlt: 'Engineer supporting a workstation refresh onsite',
+    summary:
+      'Example of project staffing: engineers matched to a defined project and sites for the period stated, such as a workstation refresh, office move support, or busy-period help-desk cover.',
+    challenge:
+      'In this illustrative scenario, a refresh project creates more onsite support work than the permanent team can absorb at the stated sites and dates.',
+    solution:
+      'The project, sites, skills, and period are stated, availability is checked per location, and engineers are staffed to the project. If the need continues, permanent placement can be discussed.',
+    architecture: [
+      'Project stated: scope, sites, skills, and period',
+      'Availability checked and confirmed per location',
+      'Engineers staffed to the project for the stated period',
+      'Permanent placement discussed if the need continues',
+    ],
+    metrics: [
+      { label: 'Engagement Type', value: 'Project', desc: 'Staffing for a defined period' },
+      { label: 'Setting', value: 'Onsite', desc: 'Matched per site location' },
+      { label: 'Contact', value: 'support@', desc: 'support@mihora.tech' },
     ],
   },
 ];
 
 export function CaseStudiesSection() {
-  const [activeCaseId, setActiveCaseId] = useState<string>('case-banking-settlement');
+  const [activeCaseId, setActiveCaseId] = useState<string>('scenario-dispatch-visit');
   const activeCase = CASE_STUDIES.find((c) => c.id === activeCaseId) || CASE_STUDIES[0];
 
   return (
@@ -109,13 +109,13 @@ export function CaseStudiesSection() {
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-primary font-semibold">
               <Building2 size={14} />
-              <span>Field Post-Mortems · Verified Sovereign Missions</span>
+              <span>Illustrative Engagement Scenarios</span>
             </div>
             <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface tracking-tight">
-              Enterprise Field Deployments &amp; Case Studies
+              How Dispatch, Permanent &amp; Project Engagements Work
             </h2>
             <p className="text-sm sm:text-base text-on-surface-variant max-w-3xl">
-              Architectural blueprints, quantitative telemetry, and execution logs from mission-critical physical datacenter and sovereign systems deployments.
+              Illustrative examples of the engagement process. These scenarios explain how MIHORA works — they are not named clients, testimonials, or measured results.
             </p>
           </div>
         </div>
@@ -163,7 +163,7 @@ export function CaseStudiesSection() {
                 {activeCase.title}
               </h3>
               <p className="font-mono text-xs text-on-surface-variant font-medium">
-                Engagement Sector: {activeCase.clientSector}
+                {activeCase.clientSector}
               </p>
               <p className="text-sm sm:text-base text-on-surface-variant pt-1 leading-relaxed">
                 {activeCase.summary}
@@ -189,14 +189,14 @@ export function CaseStudiesSection() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-on-surface-variant">
             <div className="p-5 bg-surface-container-low rounded-xl border border-outline/20 space-y-2">
               <div className="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold uppercase tracking-wider">
-                Mission Challenge &amp; Bottleneck
+                The Stated Requirement
               </div>
               <p className="leading-relaxed">{activeCase.challenge}</p>
             </div>
 
             <div className="p-5 bg-surface-container-low rounded-xl border border-outline/20 space-y-2">
               <div className="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-bold uppercase tracking-wider">
-                MIHORA Architectural Solution
+                How MIHORA Handles It
               </div>
               <p className="leading-relaxed">{activeCase.solution}</p>
             </div>
@@ -204,7 +204,7 @@ export function CaseStudiesSection() {
 
           <div className="space-y-3">
             <div className="font-mono text-xs text-on-surface-variant font-bold uppercase tracking-wider">
-              Deployed Infrastructure Pillars
+              How the Engagement Is Structured
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {activeCase.architecture.map((arch) => (
@@ -221,7 +221,7 @@ export function CaseStudiesSection() {
 
           <div className="pt-4 border-t border-outline/15 space-y-3">
             <div className="font-mono text-xs text-on-surface-variant font-bold uppercase tracking-wider">
-              Verified Post-Deployment Benchmarks
+              Engagement at a Glance
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {activeCase.metrics.map((m) => (

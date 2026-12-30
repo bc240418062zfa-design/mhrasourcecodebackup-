@@ -1,21 +1,10 @@
-import heroDatacenterHall from './images/hero_datacenter_hall_1794895612050.jpg';
-import fiberOpticsHardware from './images/fiber_optics_hardware_1794895612330.jpg';
-import sovereignCommandHub from './images/sovereign_command_hub_1794895613080.jpg';
 import fieldEngineeringEdge from './images/field_engineering_edge_1794895613931.jpg';
 import commandStudio from './images/london_command_studio_1794897030026.jpg';
-import opticalLabSplicing from './images/optical_lab_splicing_1794897031188.jpg';
-import securityHsmVault from './images/security_hsm_vault_1794897030837.jpg';
-// US Hub visual reuses the sovereign command hub image; the former
-// location-named asset was removed in the US location update.
-const systemsEngineeringHub = sovereignCommandHub;
 
+// Dispatch / permanent / IT support positioning: only role-appropriate
+// imagery is used across the site.
 export const VISUAL_ASSETS = {
-  heroDatacenterHall,
-  fiberOpticsHardware,
-  sovereignCommandHub,
   fieldEngineeringEdge,
   commandStudio,
-  opticalLabSplicing,
-  securityHsmVault,
-  systemsEngineeringHub,
+  systemsEngineeringHub: commandStudio,
 } as const;

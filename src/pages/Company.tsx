@@ -15,12 +15,11 @@ import {
   AnimatedCounter,
 } from '../components/MotionPrimitives';
 import { playUiChime } from '../utils/audio';
-import { COMPANY_CONTACT_EMAILS } from '../config/contact';
 
 export default function Company() {
   return (
     <div className="flex flex-col w-full">
-      {/* Obsidian Atelier Hero */}
+      {/* Company Hero */}
       <section id="about" className="w-full obsidian-band obsidian-grid border-b border-white/10 py-14 lg:py-22 px-4 sm:px-6 lg:px-8 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Breadcrumbs items={[{ label: 'Company & Founders' }]} />
@@ -30,17 +29,17 @@ export default function Company() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Building size={14} />
-                  <span>About MIHORA.TECH (Private) Limited</span>
+                  <span>About MIHORA · United States</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-[1.08]">
-                  One Engineering Organization From Optical Fiber to Cloud Software
+                  Dispatch Engineers, Permanent Placement &amp; IT Support
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  MIHORA Tech is the engineering company at mihora.tech, operating from our US Command Hub. It is distinct from MIHORA VU Study at study.mihora.tech and MIHORA Works at mihora.works. MIHORA.TECH was founded on a straightforward premise: critical systems only remain sovereign and reliable when software architecture and physical infrastructure are engineered together.
+                  MIHORA at mihora.tech is a service-based B2B dispatch, staffing, and IT support company in the United States, distinct from MIHORA VU Study at study.mihora.tech and MIHORA Works at mihora.works. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. MIHORA also supports permanent placement and IT support roles, with 180 dispatch employees.
                 </p>
               </Reveal>
 
@@ -54,7 +53,7 @@ export default function Company() {
                       Founded by M. Matti ul Hasnain &amp; Omema Iqbal
                     </p>
                     <p className="font-mono text-[11px] text-slate-400 mt-0.5">
-                      Sovereign Systems Architecture · Global Delivery Operations
+                      Dispatch Roles · Permanent Roles · IT Support
                     </p>
                   </div>
                 </div>
@@ -65,8 +64,8 @@ export default function Company() {
               <Tilt3DFrame maxTilt={4}>
                 <div className="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                   <img
-                    src={VISUAL_ASSETS.sovereignCommandHub}
-                    alt="MIHORA.TECH engineering operations studio across our US Command Hub"
+                    src={VISUAL_ASSETS.fieldEngineeringEdge}
+                    alt="MIHORA dispatch field engineer supporting a client onsite in the United States"
                     className="w-full aspect-[4/3] object-cover"
                   />
                 </div>
@@ -74,29 +73,27 @@ export default function Company() {
             </div>
           </div>
 
-          {/* Razor Hairline Corporate Telemetry Strip */}
+          {/* Company Focus Strip */}
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 border border-white/15 bg-black/35 rounded-xl overflow-hidden">
             <div className="p-5 space-y-1">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Command Hubs</div>
-              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">LON + SYS</div>
-            </div>
-            <div className="p-5 space-y-1">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Architectural Span</div>
+              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Dispatch Employees</div>
               <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">
-                <AnimatedCounter target={9} suffix=" Layers" />
+                <AnimatedCounter target={180} />
               </div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Core Availability</div>
-              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-amber-400">
-                <AnimatedCounter target={99.999} decimals={3} suffix="%" />
+              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Service Lines</div>
+              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-white">
+                <AnimatedCounter target={3} />
               </div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Client IP Custody</div>
-              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-emerald-400">
-                <AnimatedCounter target={100} suffix="%" />
-              </div>
+              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Focus</div>
+              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-amber-400">United States</div>
+            </div>
+            <div className="p-5 space-y-1">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400">Model</div>
+              <div className="font-headline text-2xl sm:text-3xl font-extrabold text-emerald-400">Service-Based B2B</div>
             </div>
           </div>
         </div>
@@ -108,14 +105,14 @@ export default function Company() {
           <Reveal>
             <div className="text-center space-y-2 max-w-3xl mx-auto">
               <div className="font-mono text-xs text-primary uppercase tracking-widest font-semibold">
-                Founders &amp; Executive Accountability
+                Founders &amp; Leadership
               </div>
               <h2 className="font-headline text-3xl sm:text-4xl text-on-surface font-extrabold tracking-tight">
                 Founded by M. Matti ul Hasnain &amp; Omema Iqbal
               </h2>
               <p className="text-base text-on-surface-variant">
-                MIHORA.TECH was established by <strong className="text-on-surface">M. Matti ul Hasnain</strong> and{' '}
-                <strong className="text-on-surface">Omema Iqbal</strong> to combine deep systems engineering with structured international delivery.
+                MIHORA was established by <strong className="text-on-surface">M. Matti ul Hasnain</strong> and{' '}
+                <strong className="text-on-surface">Omema Iqbal</strong> as a service-based B2B company focused on dispatch roles, permanent placement, and IT support in the United States.
               </p>
             </div>
           </Reveal>
@@ -128,14 +125,14 @@ export default function Company() {
                     <div className="flex items-center justify-between gap-4">
                       <img
                         src="/founder-matti.jpg"
-                        alt="M. Matti ul Hasnain, Co-Founder and Principal Systems Architect of MIHORA.TECH"
+                        alt="M. Matti ul Hasnain, Co-Founder of MIHORA"
                         width={80}
                         height={80}
                         className="w-20 h-20 rounded-2xl object-cover border border-outline/25 shrink-0 shadow-md"
                       />
                       <div className="text-right font-mono text-xs">
-                        <div className="text-primary font-bold uppercase tracking-wider">Co-Founder · Principal Architect</div>
-                        <div className="text-on-surface-variant mt-1">US Command Hub Engineering Labs</div>
+                        <div className="text-primary font-bold uppercase tracking-wider">Co-Founder</div>
+                        <div className="text-on-surface-variant mt-1">United States</div>
                       </div>
                     </div>
                     <div>
@@ -143,17 +140,17 @@ export default function Company() {
                         M. Matti ul Hasnain
                       </h3>
                       <p className="font-mono text-xs text-primary font-semibold mt-1">
-                        Systems &amp; Physical Infrastructure Architecture
+                        Dispatch &amp; IT Support
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA.TECH&apos;s systems engineering doctrine, sovereign datacenter hardware design, OTDR-verified fiber builds, and low-latency software architecture across the US, global, and US Hub.
+                      <strong className="text-on-surface">M. Matti ul Hasnain</strong> leads MIHORA&apos;s dispatch, permanent placement, and IT support focus: understanding each client requirement and matching it to a related engineer or role.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
-                    <span>Sovereign Systems · Datacenter Hardware · Distributed SRE</span>
+                    <span>Dispatch Roles · Permanent Roles · IT Support</span>
                     <Link to="/our-story/" onClick={() => playUiChime('click')} className="text-primary font-semibold hover:underline shrink-0 ml-2">
-                      Origin →
+                      Our Story →
                     </Link>
                   </div>
                 </div>
@@ -167,14 +164,14 @@ export default function Company() {
                     <div className="flex items-center justify-between gap-4">
                       <img
                         src="/founder-omema.jpg"
-                        alt="Omema Iqbal, Co-Founder and Operations Director of MIHORA.TECH"
+                        alt="Omema Iqbal, Co-Founder and Operations Director of MIHORA"
                         width={80}
                         height={80}
                         className="w-20 h-20 rounded-2xl object-cover border border-outline/25 shrink-0 shadow-md"
                       />
                       <div className="text-right font-mono text-xs">
                         <div className="text-primary font-bold uppercase tracking-wider">Co-Founder · Operations Director</div>
-                        <div className="text-on-surface-variant mt-1">Enterprise Governance &amp; Delivery</div>
+                        <div className="text-on-surface-variant mt-1">Operations &amp; Staffing Coordination</div>
                       </div>
                     </div>
                     <div>
@@ -182,17 +179,17 @@ export default function Company() {
                         Omema Iqbal
                       </h3>
                       <p className="font-mono text-xs text-primary font-semibold mt-1">
-                        Enterprise Strategy &amp; Global Operations
+                        Operations &amp; Client Coordination
                       </p>
                     </div>
                     <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                      <strong className="text-on-surface">Omema Iqbal</strong> directs MIHORA.TECH&apos;s US Command Hub operational governance, multi-jurisdiction SLA alignment, strategic partner coordination, and cross-border engineering workforce logistics.
+                      <strong className="text-on-surface">Omema Iqbal</strong> directs MIHORA&apos;s operations, staffing coordination, and client requirement intake for dispatch, permanent, and IT support roles.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-outline/15 flex items-center justify-between font-mono text-xs text-on-surface-variant">
-                    <span>Global Operations · US Command Hub Governance · Client Delivery</span>
+                    <span>Client Requirements · Engineer Dispatch · Support Coordination</span>
                     <Link to="/partnerships/" onClick={() => playUiChime('click')} className="text-primary font-semibold hover:underline shrink-0 ml-2">
-                      Alliances →
+                      Partnerships →
                     </Link>
                   </div>
                 </div>
@@ -208,10 +205,10 @@ export default function Company() {
                 </div>
                 <div>
                   <h3 className="font-headline text-lg font-bold text-white">
-                    Deterministic Governance &amp; Direct Founder Engagement
+                    Direct, Service-Based Engagement
                   </h3>
                   <p className="text-sm text-slate-300">
-                    Registered private engineering enterprise serving regulated financial, health, energy, and technology organizations.
+                    Business clients state an IT support requirement — role type, skill, location area, and urgency — and MIHORA responds with a dispatch, permanent placement, or IT support option.
                   </p>
                 </div>
               </div>
@@ -220,7 +217,7 @@ export default function Company() {
                 onClick={() => playUiChime('click')}
                 className="px-6 py-3 btn-primary-gradient text-xs font-semibold rounded-lg transition-all shrink-0 inline-flex items-center gap-2 whitespace-nowrap"
               >
-                <span>Executive Consultation</span>
+                <span>Request Dispatch or Staffing</span>
                 <ArrowRight size={14} />
               </Link>
             </div>
@@ -234,13 +231,13 @@ export default function Company() {
           <Reveal>
             <div className="space-y-2 max-w-3xl">
               <div className="font-mono text-xs text-primary uppercase tracking-widest font-semibold">
-                Core Engineering Doctrine
+                How We Work
               </div>
               <h2 className="font-headline text-3xl sm:text-4xl text-on-surface font-extrabold tracking-tight">
-                Engineering Philosophy
+                Our Approach
               </h2>
               <p className="text-base text-on-surface-variant">
-                We build deterministic systems free of fragile external lock-in—verified mathematically across silicon, fiber, and code.
+                We start from the client requirement and match people to it: the right skill, in the right area, for the type of role needed.
               </p>
             </div>
           </Reveal>
@@ -249,27 +246,27 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <Target className="text-primary" size={26} />
-                <h3 className="font-headline text-xl text-on-surface font-bold">Precision Over Shortcuts</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Clear Requirements First</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Taking the time to model power, thermal margin, and database quorum prevents cascading 3:00 AM production failures.
+                  Role type, skill, location area, and urgency are stated upfront, so the engineer or candidate matched to a requirement fits what was actually asked for.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <ShieldCheck className="text-primary" size={26} />
-                <h3 className="font-headline text-xl text-on-surface font-bold">Zero-Trust by Default</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Onsite Where Needed</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Every microservice socket, management VLAN, and physical rack cabinet is authenticated and encrypted at the foundation layer.
+                  For dispatch roles, a related engineer available in the area attends the client site onsite to work on the stated IT support requirement.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <Zap className="text-primary" size={26} />
-                <h3 className="font-headline text-xl text-on-surface font-bold">Hardware Accountability</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Engineers Are People</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Software patches ship remotely, but failed optics require on-site discipline. We engineer physical layers with true 2N redundancy.
+                  MIHORA is a staffing and support service. Engineers are people matched to roles, and every engagement is arranged around the client requirement.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -277,19 +274,19 @@ export default function Company() {
         </div>
       </section>
 
-      {/* US Command Hub Operating Model */}
-      <section id="global-operating-model" className="w-full bg-surface py-16 lg:py-24 px-4 sm:px-6 lg:px-8 scroll-mt-20">
+      {/* Service Lines */}
+      <section id="service-lines" className="w-full bg-surface py-16 lg:py-24 px-4 sm:px-6 lg:px-8 scroll-mt-20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Reveal>
             <div className="text-center space-y-2 max-w-3xl mx-auto">
               <div className="font-mono text-xs text-primary uppercase font-semibold tracking-widest">
-                Synchronized Footprint
+                Service Lines
               </div>
               <h2 className="font-headline text-3xl sm:text-4xl text-on-surface font-extrabold tracking-tight">
-                Global Operating Model
+                What MIHORA Does
               </h2>
               <p className="text-base text-on-surface-variant">
-                Our US Command Hub coordinates engineering design, continuous monitoring, and global field dispatch.
+                Three closely related service lines for business clients in the United States.
               </p>
             </div>
           </Reveal>
@@ -298,12 +295,12 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <div className="flex items-center justify-between font-mono text-xs text-primary font-bold uppercase">
-                  <span>US · Command Headquarters</span>
+                  <span>United States · Dispatch</span>
                   <MapPin size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">US Command Hub</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Dispatch Roles</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  the US Command Hub. Strategic architecture alignment, GDPR compliance governance, and international enterprise delivery.
+                  Field engineer dispatch: a client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -311,12 +308,12 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <div className="flex items-center justify-between font-mono text-xs text-primary font-bold uppercase">
-                  <span>SYS · Systems &amp; R&amp;D Labs</span>
+                  <span>United States · Permanent</span>
                   <MapPin size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">US Hub (UTC-5)</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">Permanent Roles</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Core systems R&amp;D, distributed backend engineering, hardware burn-in testing, and 24/7 watchdesk operations.
+                  Permanent placement for IT roles, matched to the role, skill, and location area a client requirement describes.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -324,64 +321,70 @@ export default function Company() {
             <StaggerItem>
               <SpotlightSurface className="surface-card p-7 rounded-2xl space-y-3 h-full">
                 <div className="flex items-center justify-between font-mono text-xs text-primary font-bold uppercase">
-                  <span>Global Field Forces</span>
+                  <span>United States · IT Support</span>
                   <Globe size={14} />
                 </div>
-                <h3 className="font-headline text-xl text-on-surface font-bold">Worldwide Dispatch</h3>
+                <h3 className="font-headline text-xl text-on-surface font-bold">IT Support</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  BICSI-trained optical splicing engineers and datacenter technicians deploying across APAC, and international enterprise sites.
+                  Help desk, desktop support, and network support for business clients, arranged around the stated requirement.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
           </StaggerGrid>
 
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 pt-2 text-sm">
-            {COMPANY_CONTACT_EMAILS.map((entry) => (
-              <span key={entry.address}>
-                <span className="text-on-surface-variant">{entry.label}: </span>
-                <a href={`mailto:${entry.address}`} className="text-primary font-semibold hover:underline">{entry.address}</a>
-              </span>
-            ))}
+            <span>
+              <span className="text-on-surface-variant">Dispatch: </span>
+              <a href="mailto:dispatch@mihora.tech" className="text-primary font-semibold hover:underline">dispatch@mihora.tech</a>
+            </span>
+            <span>
+              <span className="text-on-surface-variant">Support: </span>
+              <a href="mailto:support@mihora.tech" className="text-primary font-semibold hover:underline">support@mihora.tech</a>
+            </span>
+            <span>
+              <span className="text-on-surface-variant">HR: </span>
+              <a href="mailto:hr@mihora.tech" className="text-primary font-semibold hover:underline">hr@mihora.tech</a>
+            </span>
           </div>
           <div className="flex flex-wrap justify-center gap-3 pt-4">
             <Link
               to="/our-story/"
               className="px-5 py-2.5 bg-surface-container-lowest border border-outline/25 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg inline-flex items-center gap-1.5 transition-colors"
             >
-              <span>Read Our Founding Story</span>
+              <span>Read Our Story</span>
             </Link>
             <Link
               to="/security/"
               className="px-5 py-2.5 bg-surface-container-lowest border border-outline/25 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg inline-flex items-center gap-1.5 transition-colors"
             >
               <ShieldCheck size={14} className="text-primary" />
-              <span>Zero-Trust Security Center</span>
+              <span>Security</span>
             </Link>
             <Link
               to="/press/"
               className="px-5 py-2.5 bg-surface-container-lowest border border-outline/25 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg inline-flex items-center gap-1.5 transition-colors"
             >
-              <span>Press Kit &amp; Citations</span>
+              <span>Press &amp; Company Information</span>
             </Link>
             <Link
               to="/partnerships/"
               className="px-5 py-2.5 bg-surface-container-lowest border border-outline/25 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg inline-flex items-center gap-1.5 transition-colors"
             >
               <Globe size={14} className="text-primary" />
-              <span>Strategic Partnerships</span>
+              <span>Staffing &amp; Support Partnerships</span>
             </Link>
             <Link
               to="/careers/"
               className="px-5 py-2.5 bg-surface-container-lowest border border-outline/25 hover:border-primary/50 text-on-surface text-xs font-semibold rounded-lg inline-flex items-center gap-1.5 transition-colors"
             >
               <Users size={14} className="text-primary" />
-              <span>Open Engineering Careers</span>
+              <span>Careers in Dispatch &amp; IT Support</span>
             </Link>
             <Link
               to="/how-it-works/"
               className="px-5 py-2.5 btn-primary-gradient text-xs font-semibold rounded-lg inline-flex items-center gap-1.5"
             >
-              <span>How We Deliver</span>
+              <span>How Dispatch Works</span>
               <ArrowRight size={14} />
             </Link>
           </div>

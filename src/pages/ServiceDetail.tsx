@@ -39,7 +39,7 @@ export default function ServiceDetail() {
       provider: {
         '@id': 'https://mihora.tech/#organization',
       },
-      areaServed: ['United States', 'Europe', 'Middle East', 'Global'],
+      areaServed: ['United States'],
       serviceType: service.shortTitle,
       url: `https://mihora.tech/services/${service.slug}/`,
     },
@@ -60,11 +60,14 @@ export default function ServiceDetail() {
   return (
     <div className="flex flex-col w-full">
       <SEOHead
+        title={`${service.name} | MIHORA`}
+        description={service.summary}
+        keywords="MIHORA, dispatch roles, field engineer dispatch, permanent IT placement, IT support engineers, United States"
         canonicalPath={`/services/${service.slug}`}
         schemaData={serviceSchema}
       />
 
-      {/* Obsidian Cinema Division Hero */}
+      {/* Service hero: dispatch roles, permanent roles, and IT support */}
       <section className="w-full obsidian-band obsidian-grid border-b border-white/10 py-14 lg:py-22 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-10">
           <Breadcrumbs
@@ -79,7 +82,7 @@ export default function ServiceDetail() {
               <Reveal>
                 <div className="flex items-center gap-2.5 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <DivisionIcon size={15} />
-                  <span>Division {service.num} · {service.shortTitle}</span>
+                  <span>Service {service.num} · {service.shortTitle}</span>
                 </div>
               </Reveal>
 
@@ -103,21 +106,21 @@ export default function ServiceDetail() {
                   <div className="p-4">
                     <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <Clock size={12} className="text-amber-400" />
-                      <span>Target SLA</span>
+                      <span>How It Starts</span>
                     </div>
                     <div className="text-sm font-bold text-white mt-1">{service.responseSla}</div>
                   </div>
                   <div className="p-4">
                     <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <ShieldCheck size={12} className="text-emerald-400" />
-                      <span>Reliability</span>
+                      <span>Engineer Match</span>
                     </div>
                     <div className="text-sm font-bold text-white mt-1">{service.availabilityTarget}</div>
                   </div>
                   <div className="p-4">
                     <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                       <Globe size={12} className="text-blue-400" />
-                      <span>Delivery Hubs</span>
+                      <span>Service Area</span>
                     </div>
                     <div className="text-sm font-bold text-white mt-1">{service.deliveryHubs}</div>
                   </div>
@@ -131,7 +134,7 @@ export default function ServiceDetail() {
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-6 py-3 btn-primary-gradient font-semibold rounded-lg text-sm transition-all cursor-pointer"
                   >
-                    <span>Scope This Division</span>
+                    <span>State Your Requirement</span>
                     <ArrowRight size={16} />
                   </Link>
                   <Link
@@ -139,7 +142,7 @@ export default function ServiceDetail() {
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-5 py-3 bg-white/[0.06] border border-white/20 hover:bg-white/[0.12] text-white font-semibold rounded-lg text-sm transition-all cursor-pointer"
                   >
-                    <span>See 5-Phase Delivery</span>
+                    <span>See How It Works</span>
                   </Link>
                 </div>
               </Reveal>
@@ -172,7 +175,7 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      {/* Benchmarks Strip */}
+      {/* Engagement facts strip */}
       <section className="w-full bg-surface py-14 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
         <div className="max-w-7xl mx-auto">
           <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -193,16 +196,16 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      {/* Core Architectural Deliverables */}
+      {/* What this service covers */}
       <section className="w-full bg-surface-container-low py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
         <div className="max-w-7xl mx-auto space-y-10">
           <Reveal>
             <div className="max-w-3xl space-y-2">
               <div className="text-xs font-mono uppercase tracking-widest text-primary font-semibold">
-                Engineering Deliverables
+                What This Covers
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface tracking-tight">
-                What MIHORA.TECH Designs &amp; Ships in {service.shortTitle}
+                What {service.shortTitle} Means at MIHORA
               </h2>
             </div>
           </Reveal>
@@ -223,16 +226,16 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      {/* Vendor vs MIHORA Comparison Matrix */}
+      {/* Comparison matrix */}
       <section className="w-full bg-surface py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
         <div className="max-w-5xl mx-auto space-y-8">
           <Reveal>
             <div className="space-y-2">
               <div className="text-xs font-mono uppercase tracking-widest text-primary font-semibold">
-                Architectural Comparison
+                A Clear Comparison
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface tracking-tight">
-                Conventional Vendors vs. MIHORA Sovereign Standard
+                The Usual Route vs. the MIHORA Route
               </h2>
             </div>
           </Reveal>
@@ -243,8 +246,8 @@ export default function ServiceDetail() {
                 <thead>
                   <tr className="border-b border-outline/20 bg-surface-container-low text-xs font-mono uppercase tracking-wider text-on-surface-variant">
                     <th className="p-4">Dimension</th>
-                    <th className="p-4">Conventional Contractors</th>
-                    <th className="p-4 text-primary">MIHORA.TECH Engineering</th>
+                    <th className="p-4">The Usual Route</th>
+                    <th className="p-4 text-primary">MIHORA</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-outline/15 text-sm">
@@ -262,13 +265,13 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      {/* Division AEO FAQs */}
+      {/* Service FAQs */}
       <section className="w-full bg-surface-container-low py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b border-outline/20">
         <div className="max-w-4xl mx-auto space-y-8">
           <Reveal>
             <div className="space-y-2">
               <div className="text-xs font-mono uppercase tracking-widest text-primary font-semibold">
-                Direct Technical Answers
+                Direct Answers
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface tracking-tight">
                 Frequently Asked Questions: {service.shortTitle}
@@ -321,20 +324,20 @@ export default function ServiceDetail() {
         </div>
       </section>
 
-      {/* Connected Divisions & Internal Architecture Links */}
+      {/* Related services */}
       <section className="w-full bg-surface py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-1">
               <div className="text-xs font-mono uppercase tracking-widest text-primary font-semibold">
-                Integrated Divisions
+                Related Services
               </div>
               <h2 className="font-headline text-2xl sm:text-3xl font-extrabold text-on-surface">
-                Related Engineering Capabilities &amp; Resources
+                Dispatch Roles, Permanent Roles &amp; IT Support
               </h2>
             </div>
             <Link to="/services/" className="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
-              <span>View all 5 divisions</span>
+              <span>View all services</span>
               <ArrowUpRight size={15} />
             </Link>
           </div>
@@ -352,7 +355,7 @@ export default function ServiceDetail() {
                     <div className="flex items-center justify-between text-xs font-mono text-primary font-semibold">
                       <span className="flex items-center gap-2">
                         <RelIcon size={15} />
-                        <span>Division {rel.num}</span>
+                        <span>Service {rel.num}</span>
                       </span>
                       <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                     </div>
@@ -361,31 +364,31 @@ export default function ServiceDetail() {
                     </h3>
                     <p className="text-sm text-on-surface-variant leading-relaxed">{rel.tagline}</p>
                   </div>
-                  <span className="text-xs font-semibold text-primary pt-1">Inspect Division →</span>
+                  <span className="text-xs font-semibold text-primary pt-1">View service →</span>
                 </Link>
               );
             })}
 
             <Link
-              to="/case-studies/"
+              to="/how-it-works/"
               className="surface-card p-6 rounded-2xl transition-all group space-y-3 cursor-pointer flex flex-col justify-between"
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between text-xs font-mono text-primary font-semibold">
                   <span className="flex items-center gap-2">
                     <Layers size={15} />
-                    <span>Field Verification</span>
+                    <span>How It Works</span>
                   </span>
                   <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                 </div>
                 <h3 className="font-headline text-lg font-bold text-on-surface group-hover:text-primary transition-colors">
-                  Inspect Verified Case Studies
+                  From Requirement to Engineer Onsite
                 </h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Review production telemetry across interbank RTGS repatriation, 800G DWDM fiber corridors, and SCADA protection.
+                  State the IT support requirement, MIHORA matches a related engineer available in the area, then dispatches the engineer onsite or places them permanently.
                 </p>
               </div>
-              <span className="text-xs font-semibold text-primary pt-2">Read field benchmarks →</span>
+              <span className="text-xs font-semibold text-primary pt-2">See the five steps →</span>
             </Link>
           </div>
         </div>

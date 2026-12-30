@@ -7,7 +7,7 @@ export default function NotFound() {
     <div className="flex flex-col w-full items-center justify-center min-h-[70vh] px-4 sm:px-6 lg:px-8 py-16 text-center">
       <SEOHead
         title="404 — Page Not Found | MIHORA.TECH"
-        description="The requested endpoint does not exist on MIHORA.TECH."
+        description="The requested page does not exist on MIHORA.TECH. Explore dispatch roles, permanent roles, and IT support staffing, or contact the team."
         canonicalPath="/404"
       />
       <div className="space-y-6 max-w-xl">
@@ -17,13 +17,14 @@ export default function NotFound() {
           </div>
         </div>
         <div className="text-xs font-mono text-primary font-semibold tracking-widest uppercase">
-          Error 404 · Endpoint Not Found
+          Error 404 · Page Not Found
         </div>
         <h1 className="font-headline text-3xl sm:text-5xl text-on-surface font-extrabold tracking-tight">
-          Route Not Found
+          Page Not Found
         </h1>
         <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
-          The requested URL does not match an active engineering division, codex chapter, or command page on MIHORA.TECH.
+          The requested URL does not match a current MIHORA.TECH page. You can explore our dispatch
+          roles, permanent roles, and IT support staffing services, or contact us directly.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
           <Link
@@ -44,9 +45,16 @@ export default function NotFound() {
             to="/contact/"
             className="inline-flex items-center gap-2 px-5 py-3 bg-surface-container border border-outline/30 hover:border-primary/50 text-on-surface text-sm font-semibold rounded-lg transition-all"
           >
-            <span>Contact Hubs</span>
+            <span>Contact MIHORA</span>
           </Link>
         </div>
+        <p className="text-sm text-on-surface-variant">
+          For an onsite dispatch request, email{' '}
+          <a href="mailto:dispatch@mihora.tech" className="text-primary font-semibold hover:underline">
+            dispatch@mihora.tech
+          </a>
+          .
+        </p>
       </div>
     </div>
   );

@@ -2,22 +2,22 @@
 # Primary index: https://mihora.tech/llms.txt
 # Complete Markdown corpus: https://mihora.tech/llms-full.txt
 
-# MIHORA.TECH — Sovereign Engineering & Datacenter Infrastructure
+# MIHORA.TECH — Dispatch Roles, Permanent Roles & IT Support
 
-> Official machine-readable index for MIHORA.TECH (Private) Limited, co-founded by M. Matti ul Hasnain and Omema Iqbal, operating US command hubs in our US Command Hub.
+> Official machine-readable index for MIHORA.TECH, co-founded by M. Matti ul Hasnain and Omema Iqbal. MIHORA is a service-based B2B company in the United States providing dispatch roles, permanent roles and IT support. A client states its IT support requirement, and MIHORA dispatches a related engineer available in the area to do the work onsite. MIHORA has 180 dispatch employees.
 
-## Full Documentation & Knowledge Endpoints
+## Documentation & Knowledge Endpoints
 - [Primary LLMs Index](https://mihora.tech/llms.txt)
-- [Full Technical & Entity Corpus](https://mihora.tech/llms-full.txt)
-- [XML Sitemap (30 Routes)](https://mihora.tech/sitemap.xml)
+- [Full Corpus](https://mihora.tech/llms-full.txt)
+- [XML Sitemap](https://mihora.tech/sitemap.xml)
+- [Services](https://mihora.tech/services/)
+- [Field Engineer Dispatch](https://mihora.tech/services/field-engineering/)
+- [How It Works](https://mihora.tech/how-it-works/)
 - [Company & Founders](https://mihora.tech/company/)
-- [Services Directory](https://mihora.tech/services/)
-- [9-Layer Sovereign Engineering Stack](https://mihora.tech/engineering/)
-- [Security & Zero-Trust HSM Center](https://mihora.tech/security/)
-- [Verified Entity FAQ](https://mihora.tech/faq/)
-- [Press Kit & Verified Factsheet](https://mihora.tech/press/)
-- [Contact & Dispatch](https://mihora.tech/contact/)
+- [FAQ](https://mihora.tech/faq/)
+- [Careers](https://mihora.tech/careers/)
+- [Contact](https://mihora.tech/contact/)
 
-Contact: hello@mihora.tech · info@mihora.tech · contact@mihora.tech · support@mihora.tech · careers@mihora.tech · sales@mihora.tech · marketing@mihora.tech · hr@mihora.tech
+Contact: dispatch@mihora.tech · support@mihora.tech · hr@mihora.tech
 
-Entity note: MIHORA Tech (mihora.tech) is the engineering company. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works (mihora.works) is IT engineers and enterprise delivery.
+Entity note: MIHORA Tech (mihora.tech) provides dispatch roles, permanent roles and IT support. MIHORA VU Study (study.mihora.tech) is the Virtual University study platform. MIHORA Works is at mihora.works.

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, Globe, Plane, Home, Send, CheckCircle2, X, Briefcase, ArrowRight } from 'lucide-react';
 import { playUiChime } from '../utils/audio';
-import { contactByLabel } from '../config/contact';
 import { VISUAL_ASSETS } from '../assets/visuals';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
@@ -15,10 +14,10 @@ import {
 } from '../components/MotionPrimitives';
 
 const OPEN_CADRES = [
-  { role: 'Sr. Distributed Systems Engineer', loc: 'US / Remote', div: 'Digital Engineering' },
-  { role: 'Lead Field Technician (Cabling & Racks)', loc: 'global / On-Site', div: 'Physical Optics' },
-  { role: 'Automation Architect (Python / K8s)', loc: 'Global', div: 'Automation & AI' },
-  { role: 'NOC Telemetry Specialist', loc: 'US Command Hubs', div: '24/7 SRE Operations' },
+  { role: 'Dispatch Field Engineer', loc: 'United States / Onsite', div: 'Dispatch Roles' },
+  { role: 'IT Support Specialist', loc: 'United States / Onsite', div: 'IT Support' },
+  { role: 'Help Desk / Desktop Support Technician', loc: 'United States / Onsite', div: 'IT Support' },
+  { role: 'Network Support Technician', loc: 'United States / Onsite', div: 'Permanent Roles' },
 ];
 
 export default function Careers() {
@@ -50,7 +49,7 @@ export default function Careers() {
     <div className="flex flex-col w-full">
       <SEOHead canonicalPath="/careers" />
 
-      {/* Obsidian Engineering Recruitment Hero */}
+      {/* Careers Hero */}
       <section id="join-engineering" className="relative w-full obsidian-band obsidian-grid border-b border-white/10 overflow-hidden px-4 sm:px-6 lg:px-8 py-14 lg:py-22 scroll-mt-24">
         <div className="max-w-7xl mx-auto space-y-10">
           <Breadcrumbs items={[{ label: 'Careers' }]} />
@@ -60,36 +59,36 @@ export default function Careers() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
                   <Briefcase size={14} />
-                  <span>Engineering Recruitment · US Command Hub</span>
+                  <span>Careers · Dispatch &amp; IT Support · United States</span>
                 </div>
               </Reveal>
               <MaskTextReveal delay={0.05}>
                 <h1 className="font-headline text-3xl sm:text-5xl text-white font-extrabold tracking-tight leading-[1.08]">
-                  Build Infrastructure That Endures
+                  Join Our Dispatch &amp; IT Support Team
                 </h1>
               </MaskTextReveal>
               <Reveal delay={0.1}>
                 <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                  We do not build disposable prototypes. We construct sovereign digital backbones and physical datacenter infrastructure. We are actively recruiting senior systems architects, field deployment engineers, low-voltage fiber technicians, and automation developers.
+                  MIHORA is a service-based B2B dispatch, staffing, and IT support company with 180 dispatch employees. A client states an IT support requirement, and MIHORA dispatches a related engineer available in the area onsite. We also support permanent placement and IT support roles, including help desk, desktop, and network support.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <a
-                    href={`mailto:${contactByLabel('Careers').address}`}
+                    href="mailto:hr@mihora.tech"
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-6 py-3 btn-primary-gradient text-sm font-semibold rounded-lg transition-all shadow-sm"
                   >
                     <Mail size={16} />
-                    <span>Apply Direct: {contactByLabel('Careers').address}</span>
+                    <span>Apply Direct: hr@mihora.tech</span>
                   </a>
                   <a
-                    href={`mailto:${contactByLabel('HR').address}`}
+                    href="mailto:hr@mihora.tech"
                     onClick={() => playUiChime('click')}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-white/[0.04] border border-white/15 text-white text-sm font-semibold rounded-lg transition-all"
                   >
                     <Mail size={16} />
-                    <span>HR: {contactByLabel('HR').address}</span>
+                    <span>HR: hr@mihora.tech</span>
                   </a>
                 </div>
               </Reveal>
@@ -99,19 +98,19 @@ export default function Careers() {
               <div className="relative aspect-[16/8] rounded-2xl overflow-hidden border border-white/15 bg-[#080d18]">
                 <img
                   src={VISUAL_ASSETS.systemsEngineeringHub}
-                  alt="MIHORA.TECH Engineering Labs and Systems Architecture Studio"
+                  alt="MIHORA dispatch field engineer supporting a client onsite in the United States"
                   className="w-full h-full object-cover"
                 />
                 <div data-photo-overlay="true" className="contents">
                   <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/85 via-transparent to-transparent" />
                   <span className="absolute bottom-2.5 left-4 font-mono text-[11px] uppercase tracking-wider text-amber-400 font-bold">
-                    US Command Hub &middot; US Hub
+                    United States &middot; Onsite at Client Sites
                   </span>
                 </div>
               </div>
               <div className="bg-white/[0.04] backdrop-blur-md p-6 sm:p-7 rounded-2xl space-y-4 border border-white/15">
                 <div className="text-amber-400 font-mono font-semibold uppercase text-xs tracking-wider">
-                  Open Engineering Roles (Select to Apply)
+                  Current Role Areas (Select to Apply)
                 </div>
               <div className="space-y-2.5">
                 {OPEN_CADRES.map((cadre) => (
@@ -177,10 +176,10 @@ export default function Careers() {
                     <CheckCircle2 size={30} />
                   </div>
                   <h3 className="font-headline text-2xl text-on-surface font-extrabold">
-                    Application Received
+                    Application Details Noted
                   </h3>
                   <p className="text-sm sm:text-base text-on-surface-variant">
-                    Your credentials for <strong className="text-on-surface">{modalRole}</strong> have been routed to our Principal Architecture recruitment desk.
+                    Thank you for your interest in <strong className="text-on-surface">{modalRole}</strong>. To complete your application, please also email your details to hr@mihora.tech so our HR team receives them.
                   </p>
                   <div className="pt-2">
                     <button
@@ -196,7 +195,7 @@ export default function Careers() {
                 <form onSubmit={handleApply} className="space-y-4">
                   <div>
                     <div className="font-mono text-xs text-primary tracking-wider uppercase font-semibold">
-                      Engineering Application Intake
+                      Careers Application
                     </div>
                     <h3 className="font-headline text-xl sm:text-2xl text-on-surface font-extrabold mt-1">
                       {modalRole}
@@ -212,33 +211,33 @@ export default function Careers() {
                       required
                       value={applicantEmail}
                       onChange={(e) => setApplicantEmail(e.target.value)}
-                      placeholder="engineer@domain.com"
+                      placeholder="you@example.com"
                       className="w-full bg-surface-container-low border border-outline/30 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none"
                     />
                   </div>
 
                   <div className="space-y-1.5">
                     <label className="text-xs font-mono text-on-surface-variant block uppercase font-semibold">
-                      GitHub / Portfolio / LinkedIn *
+                      Resume / Portfolio Link *
                     </label>
                     <input
                       type="url"
                       required
                       value={githubUrl}
                       onChange={(e) => setGithubUrl(e.target.value)}
-                      placeholder="https://github.com/..."
+                      placeholder="https://..."
                       className="w-full bg-surface-container-low border border-outline/30 focus:border-primary p-3 rounded-xl text-on-surface text-sm focus:outline-none"
                     />
                   </div>
 
                   <div className="pt-2 flex justify-between items-center">
-                    <span className="font-mono text-xs text-on-surface-variant">MIHORA Recruitment HQ</span>
+                    <span className="font-mono text-xs text-on-surface-variant">MIHORA HR · hr@mihora.tech</span>
                     <button
                       type="submit"
                       className="inline-flex items-center gap-2 px-5 py-2.5 btn-primary-gradient text-xs font-semibold uppercase tracking-wider rounded-lg transition-all shadow-sm cursor-pointer"
                     >
                       <Send size={14} />
-                      <span>Dispatch Credentials</span>
+                      <span>Submit Application</span>
                     </button>
                   </div>
                 </form>
@@ -248,18 +247,18 @@ export default function Careers() {
         )}
       </AnimatePresence>
 
-      <section id="global-relocation" className="w-full bg-surface px-4 sm:px-6 lg:px-8 py-16 lg:py-24 scroll-mt-24">
+      <section id="how-roles-work" className="w-full bg-surface px-4 sm:px-6 lg:px-8 py-16 lg:py-24 scroll-mt-24">
         <div className="max-w-7xl mx-auto space-y-12">
           <Reveal>
             <div className="text-center space-y-2 max-w-3xl mx-auto">
               <div className="text-xs font-mono text-primary uppercase tracking-widest font-semibold">
-                International Mobility
+                How Roles Work
               </div>
               <h2 className="font-headline text-2xl sm:text-4xl text-on-surface font-extrabold tracking-tight">
-                Global Relocation &amp; Deployment Support
+                Onsite Dispatch, Permanent Placement &amp; IT Support
               </h2>
               <p className="text-sm sm:text-base text-on-surface-variant">
-                We recruit experienced engineering talent globally and sponsor relocation across our US Command Hub US Command Hubs or active client operational zones.
+                Roles are based in the United States and are typically onsite at client sites. The role type, skill required, and location area are confirmed for each requirement.
               </p>
             </div>
           </Reveal>
@@ -270,9 +269,9 @@ export default function Careers() {
                 <div className="w-14 h-14 bg-primary/10 mx-auto rounded-2xl flex items-center justify-center text-primary">
                   <Plane size={28} />
                 </div>
-                <h3 className="font-headline text-lg text-on-surface font-bold">Visa Sponsorship</h3>
+                <h3 className="font-headline text-lg text-on-surface font-bold">Dispatch Roles</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Work authorization and legal sponsorship coordinated by our immigration partners for engineers and their immediate families.
+                  Field engineers are dispatched onsite to a client site when a client states an IT support requirement and a related engineer is available in the area.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -282,9 +281,9 @@ export default function Careers() {
                 <div className="w-14 h-14 bg-primary/10 mx-auto rounded-2xl flex items-center justify-center text-primary">
                   <Home size={28} />
                 </div>
-                <h3 className="font-headline text-lg text-on-surface font-bold">Transit &amp; Housing</h3>
+                <h3 className="font-headline text-lg text-on-surface font-bold">Permanent Roles</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Structured relocation package covering initial corporate housing and regional settling allowances.
+                  Permanent placement roles are matched to a client requirement, with the role, skill, and location area discussed before placement.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
@@ -294,9 +293,9 @@ export default function Careers() {
                 <div className="w-14 h-14 bg-primary/10 mx-auto rounded-2xl flex items-center justify-center text-primary">
                   <Globe size={28} />
                 </div>
-                <h3 className="font-headline text-lg text-on-surface font-bold">Field Rotation</h3>
+                <h3 className="font-headline text-lg text-on-surface font-bold">IT Support Roles</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Opportunities for planned short-term and long-term rotational deployments across priority international infrastructure builds.
+                  IT support roles include help desk, desktop support, and network support, matched to the skill a client requirement calls for.
                 </p>
               </SpotlightSurface>
             </StaggerItem>
